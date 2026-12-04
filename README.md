@@ -2,7 +2,7 @@
 
 An organized, automatically refreshed archive for **Gen1Recomp**, **Gen2Recomped**, their public mods, **Pokémon FullDex**, and **PKForge**.
 
-The public catalog and bundle builder live at **https://pokmn.oroapp.us**.
+The public catalog and bundle builder live at **https://pokmn.orosapp.us**.
 
 ## What is here
 

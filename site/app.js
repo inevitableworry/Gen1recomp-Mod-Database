@@ -1,4 +1,8 @@
-const catalog = await fetch('data/catalog.json').then(response => response.json());
+const catalogUrl = 'https://raw.githubusercontent.com/inevitableworry/Gen1recomp-Mod-Database/main/site/data/catalog.json';
+const catalog = await fetch(catalogUrl, { cache: 'no-store' }).then(response => {
+  if (!response.ok) throw new Error(`Catalog request failed: ${response.status}`);
+  return response.json();
+}).catch(() => fetch('data/catalog.json').then(response => response.json()));
 const $ = selector => document.querySelector(selector);
 const formatBytes = bytes => bytes ? `${(bytes / 1048576).toFixed(bytes > 104857600 ? 0 : 1)} MB` : '—';
 const appDescriptions = { gen1recomp: 'Native LÖVE recreation spanning Kanto, Johto, and Hoenn with the broadest mod compatibility.', gen2recomp: 'A focused Gen II build for Gold, Silver, and Crystal with desktop, mobile, and console packages.', fulldex: 'One launcher for supported GBA, DS, and 3DS Pokémon games on modern widescreen devices.', pkforge: 'Android save manager, collection tools, Pokéwalker features, and cross-game utilities.' };

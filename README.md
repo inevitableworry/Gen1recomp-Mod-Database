@@ -10,7 +10,7 @@ The public catalog and bundle builder live at **https://pokmn.orosapp.us**.
 - `gen2recomp/` — Gen2Recomped releases, source snapshot metadata, and mods arranged by supported game.
 - `Pokemon fulldex/` — the current FullDex release and source snapshot metadata.
 - `PKForge/` — the current PKForge release plus its complete published version history.
-- `catalog/` — machine-readable normalized catalog and provenance.
+- `catalog/` — machine-readable normalized catalog, curated community sources, and provenance.
 - `site/` — the static catalog, app guide, mod browser, and client-side ZIP bundler.
 - `tools/update.mjs` — repeatable catalog/mirror updater.
 - `.github/workflows/update-archive.yml` — scheduled updater and archive publisher.
@@ -37,6 +37,6 @@ The first command refreshes manifests and the website catalog. `--download` also
 
 ## Sources and trust
 
-The canonical application sources are [Gen1Recomp](https://github.com/bryanthaboi/gen1recomp), [Gen2Recomped](https://github.com/UNDERdecoded/Gen2Recomped), [FullDex](https://github.com/mamesj/fulldex), and [PKForge](https://github.com/sofianeelhor/PKForge). Mod discovery uses the maintained [Gen1Recomp Mod Index](https://github.com/bryanthaboi/gen1recomp-mod-index). Each item remains the property of its author and retains its upstream license. Review a mod's permissions and license before installing it.
+The canonical application sources are [Gen1Recomp](https://github.com/bryanthaboi/gen1recomp), [Gen2Recomped](https://github.com/UNDERdecoded/Gen2Recomped), [FullDex](https://github.com/mamesj/fulldex), and [PKForge](https://github.com/sofianeelhor/PKForge). Mod discovery merges the maintained [Gen1Recomp Mod Index](https://github.com/bryanthaboi/gen1recomp-mod-index), the broader [Gen2Recomp mod index](https://github.com/DuskPromised/gen2recomp-mod-index), and validated projects in `catalog/community-sources.json`. Each item remains the property of its author and retains its upstream license. Review a mod's permissions and license before installing it.
 
 This archive is an independent fan index. It is not affiliated with Nintendo, Game Freak, Creatures, or The Pokémon Company. Bring your own legally obtained game files.

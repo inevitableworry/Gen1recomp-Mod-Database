@@ -9,3 +9,8 @@ test('every downloadable item has an upstream and stable mirror URL', () => {
   for (const app of catalog.apps) assert.ok(app.assets.every(asset => asset.download && asset.mirror));
 });
 test('bundle catalog does not include ROMs', () => assert.equal(JSON.stringify(catalog).match(/\.(gb|gbc|gba|nds|3ds)(\"|\?)/gi), null));
+test('catalog merges both maintained mod indexes', () => {
+  assert.ok(catalog.mods.some(mod => mod.id === 'FAFF0x@advanced_box_system_gen2'));
+  assert.ok(catalog.mods.some(mod => mod.id === 'absol89@BATTLE_ART_VOXEL_GEN2'));
+  assert.ok(catalog.mods.every(mod => Array.isArray(mod.apps) && mod.apps.length));
+});

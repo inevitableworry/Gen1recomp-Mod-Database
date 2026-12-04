@@ -28,6 +28,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/hydhyro/gen1_pt-br_mod",
     "releasePage": "https://github.com/hydhyro/gen1_pt-br_mod",
     "download": "https://github.com/hydhyro/gen1_pt-br_mod/releases/download/0.1.13/gen1_pt-br_mod-0.1.13.zip",
@@ -35,7 +38,8 @@
     "mirrorName": "mod--hydhyro-gen1_pt-br_mod-0.1.13--gen1_pt-br_mod-0.1.13.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--hydhyro-gen1_pt-br_mod-0.1.13--gen1_pt-br_mod-0.1.13.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "liminal@no_exp_challenge",
@@ -71,6 +75,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/1iminal/gen1recomp-no-exp-challenge",
     "releasePage": "https://github.com/1iminal/gen1recomp-no-exp-challenge",
     "download": "https://github.com/1iminal/gen1recomp-no-exp-challenge/releases/download/v1.0.1/no_exp_challenge-1.0.1.zip",
@@ -78,7 +85,8 @@
     "mirrorName": "mod--liminal-no_exp_challenge-1.0.1--no_exp_challenge-1.0.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--liminal-no_exp_challenge-1.0.1--no_exp_challenge-1.0.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "masterwebx@ACCESS_PC_ANYWHERE",
@@ -113,6 +121,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/masterwebx/gen1recomp-access-pc-anywhere",
     "releasePage": "https://github.com/masterwebx/gen1recomp-access-pc-anywhere",
     "download": "https://github.com/masterwebx/gen1recomp-access-pc-anywhere/releases/download/v1.0.1/ACCESS_PC_ANYWHERE-1.0.1.zip",
@@ -120,7 +131,8 @@
     "mirrorName": "mod--masterwebx-ACCESS_PC_ANYWHERE-1.0.1--ACCESS_PC_ANYWHERE-1.0.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--masterwebx-ACCESS_PC_ANYWHERE-1.0.1--ACCESS_PC_ANYWHERE-1.0.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "ty-mcdk@additional_story_healers",
@@ -154,6 +166,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/ty-mcdk/additional-story-healers",
     "releasePage": "https://github.com/ty-mcdk/additional-story-healers",
     "download": "https://github.com/ty-mcdk/additional-story-healers/releases/download/v0.2.1/additional_story_healers-0.2.1.zip",
@@ -161,7 +176,8 @@
     "mirrorName": "mod--ty-mcdk-additional_story_healers-0.2.1--additional_story_healers-0.2.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--ty-mcdk-additional_story_healers-0.2.1--additional_story_healers-0.2.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Gawd Mode@aquarium_prototype",
@@ -200,6 +216,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/GawdMode/anglers-cove-aquarium",
     "releasePage": "https://github.com/GawdMode/anglers-cove-aquarium",
     "download": "https://github.com/GawdMode/anglers-cove-aquarium/releases/download/v1.4.0/anglers-cove-aquarium-1.4.0.zip",
@@ -207,7 +226,8 @@
     "mirrorName": "mod--Gawd-Mode-aquarium_prototype-1.4.0--anglers-cove-aquarium-1.4.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Gawd-Mode-aquarium_prototype-1.4.0--anglers-cove-aquarium-1.4.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "eduardocalafell@auto_battle",
@@ -247,6 +267,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/eduardocalafell/gen1recomp-auto-battle",
     "releasePage": "https://github.com/eduardocalafell/gen1recomp-auto-battle",
     "download": "https://github.com/eduardocalafell/gen1recomp-auto-battle/releases/download/v0.1.9/auto_battle-0.1.9.zip",
@@ -254,7 +277,8 @@
     "mirrorName": "mod--eduardocalafell-auto_battle-0.1.9--auto_battle-0.1.9.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--eduardocalafell-auto_battle-0.1.9--auto_battle-0.1.9.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "CapnJames95@autobreeder",
@@ -295,6 +319,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/CapnJames95/gen1recomp-auto-breeder",
     "releasePage": "https://github.com/CapnJames95/gen1recomp-auto-breeder",
     "download": "https://github.com/CapnJames95/gen1recomp-auto-breeder/releases/download/v1.1.5/autobreeder-1.1.5.zip",
@@ -302,7 +329,8 @@
     "mirrorName": "mod--CapnJames95-autobreeder-1.1.5--autobreeder-1.1.5.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--CapnJames95-autobreeder-1.1.5--autobreeder-1.1.5.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "CapnJames95@frlg_qol_auto_surf",
@@ -339,6 +367,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "releasePage": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "download": "https://github.com/CapnJames95/gen1recomp-mod-releases/releases/download/v1.0.0/frlg_qol_auto_surf-0.2.0.zip",
@@ -346,7 +377,8 @@
     "mirrorName": "mod--CapnJames95-frlg_qol_auto_surf-0.2.0--frlg_qol_auto_surf-0.2.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--CapnJames95-frlg_qol_auto_surf-0.2.0--frlg_qol_auto_surf-0.2.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "ZyranCZ@a_autofire",
@@ -382,6 +414,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/ZyranCZ/autofire",
     "releasePage": "https://github.com/ZyranCZ/autofire",
     "download": "https://github.com/ZyranCZ/autofire/releases/download/2.0.2/autofire_ab_v2.0.2.zip",
@@ -389,7 +424,8 @@
     "mirrorName": "mod--ZyranCZ-a_autofire-2.0.2--autofire_ab_v2.0.2.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--ZyranCZ-a_autofire-2.0.2--autofire_ab_v2.0.2.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "eduardocalafell@bag_sort",
@@ -428,6 +464,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/eduardocalafell/gen1recomp-bag-sort",
     "releasePage": "https://github.com/eduardocalafell/gen1recomp-bag-sort",
     "download": "https://github.com/eduardocalafell/gen1recomp-bag-sort/releases/download/v0.1.0/bag_sort-0.1.0.zip",
@@ -435,7 +474,8 @@
     "mirrorName": "mod--eduardocalafell-bag_sort-0.1.0--bag_sort-0.1.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--eduardocalafell-bag_sort-0.1.0--bag_sort-0.1.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "absol89@BATTLE_ART_VOXEL_FORK",
@@ -476,6 +516,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/absol89/DramaticShapeVoxelMod",
     "releasePage": "https://github.com/absol89/DramaticShapeVoxelMod",
     "download": null,
@@ -483,7 +526,8 @@
     "mirrorName": "mod--absol89-BATTLE_ART_VOXEL_FORK-1.7.6--BATTLE_ART_VOXEL_FORK-1.7.6.zip",
     "mirror": null,
     "kind": "mod",
-    "available": false
+    "available": false,
+    "catalogSource": "gen1"
   },
   {
     "id": "CapnJames95@frlg_qol_ball_shortcut",
@@ -520,6 +564,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "releasePage": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "download": "https://github.com/CapnJames95/gen1recomp-mod-releases/releases/download/v1.0.0/frlg_qol_ball_shortcut-0.2.2.zip",
@@ -527,7 +574,8 @@
     "mirrorName": "mod--CapnJames95-frlg_qol_ball_shortcut-0.2.2--frlg_qol_ball_shortcut-0.2.2.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--CapnJames95-frlg_qol_ball_shortcut-0.2.2--frlg_qol_ball_shortcut-0.2.2.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "CapnJames95@frlg_qol_battle_pacing",
@@ -564,6 +612,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "releasePage": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "download": "https://github.com/CapnJames95/gen1recomp-mod-releases/releases/download/v1.0.0/frlg_qol_battle_pacing-0.1.1.zip",
@@ -571,7 +622,8 @@
     "mirrorName": "mod--CapnJames95-frlg_qol_battle_pacing-0.1.1--frlg_qol_battle_pacing-0.1.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--CapnJames95-frlg_qol_battle_pacing-0.1.1--frlg_qol_battle_pacing-0.1.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "EnterPlayerOne@BATTLE_CINEMATICS",
@@ -614,6 +666,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/EnterPlayerOne/Battle-Cinematics-Stadium-Camera",
     "releasePage": "https://github.com/EnterPlayerOne/Battle-Cinematics-Stadium-Camera",
     "download": "https://github.com/EnterPlayerOne/Battle-Cinematics-Stadium-Camera/releases/download/v1.5.0/BATTLE_CINEMATICS-1.5.0.zip",
@@ -621,7 +676,8 @@
     "mirrorName": "mod--EnterPlayerOne-BATTLE_CINEMATICS-1.5.0--BATTLE_CINEMATICS-1.5.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--EnterPlayerOne-BATTLE_CINEMATICS-1.5.0--BATTLE_CINEMATICS-1.5.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Gawd Mode@battle_factory_recomp",
@@ -663,6 +719,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/GawdMode/Battle-Factory-Remix",
     "releasePage": "https://github.com/GawdMode/Battle-Factory-Remix",
     "download": "https://github.com/GawdMode/Battle-Factory-Remix/releases/download/v1.2.3/BattleFactoryRemix-v1.2.3-NeoNurseryCompat.zip",
@@ -670,7 +729,8 @@
     "mirrorName": "mod--Gawd-Mode-battle_factory_recomp-1.2.3--BattleFactoryRemix-v1.2.3-NeoNurseryCompat.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Gawd-Mode-battle_factory_recomp-1.2.3--BattleFactoryRemix-v1.2.3-NeoNurseryCompat.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "masterwebx@MOVE_MATCHUP",
@@ -710,6 +770,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/masterwebx/gen1recomp-battle-move-info/tree/main",
     "releasePage": "https://github.com/masterwebx/gen1recomp-battle-move-info/tree/main",
     "download": "https://github.com/masterwebx/gen1recomp-battle-move-info/releases/download/v1.0.7/MOVE_MATCHUP-1.0.7.zip",
@@ -717,7 +780,8 @@
     "mirrorName": "mod--masterwebx-MOVE_MATCHUP-1.0.7--MOVE_MATCHUP-1.0.7.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--masterwebx-MOVE_MATCHUP-1.0.7--MOVE_MATCHUP-1.0.7.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "tebwritescode@battle_pad",
@@ -762,6 +826,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/tebwritescode/battlepad",
     "releasePage": "https://github.com/tebwritescode/battlepad",
     "download": "https://github.com/tebwritescode/battlepad/releases/download/v0.6.3/battle_pad-0.6.3.zip",
@@ -769,7 +836,8 @@
     "mirrorName": "mod--tebwritescode-battle_pad-0.6.3--battle_pad-0.6.3.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--tebwritescode-battle_pad-0.6.3--battle_pad-0.6.3.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "eduardocalafell@better_battle_ui",
@@ -810,6 +878,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/eduardocalafell/gen1recomp-better-battle-ui",
     "releasePage": "https://github.com/eduardocalafell/gen1recomp-better-battle-ui",
     "download": "https://github.com/eduardocalafell/gen1recomp-better-battle-ui/releases/download/v0.2.1/better_battle_ui-0.2.1.zip",
@@ -817,7 +888,8 @@
     "mirrorName": "mod--eduardocalafell-better_battle_ui-0.2.1--better_battle_ui-0.2.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--eduardocalafell-better_battle_ui-0.2.1--better_battle_ui-0.2.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "eduardocalafell@bike_anywhere",
@@ -857,6 +929,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/eduardocalafell/gen1recomp-bike-anywhere",
     "releasePage": "https://github.com/eduardocalafell/gen1recomp-bike-anywhere",
     "download": "https://github.com/eduardocalafell/gen1recomp-bike-anywhere/releases/download/v0.1.1/bike_anywhere-0.1.1.zip",
@@ -864,7 +939,8 @@
     "mirrorName": "mod--eduardocalafell-bike_anywhere-0.1.1--bike_anywhere-0.1.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--eduardocalafell-bike_anywhere-0.1.1--bike_anywhere-0.1.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "martin2844@blackjack_corner",
@@ -908,6 +984,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/martin2844/gen1recomp-blackjack-corner",
     "releasePage": "https://github.com/martin2844/gen1recomp-blackjack-corner",
     "download": "https://github.com/martin2844/gen1recomp-blackjack-corner/releases/download/v0.8.2/blackjack_corner-0.8.2.zip",
@@ -915,7 +994,8 @@
     "mirrorName": "mod--martin2844-blackjack_corner-0.8.2--blackjack_corner-0.8.2.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--martin2844-blackjack_corner-0.8.2--blackjack_corner-0.8.2.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "bryanthaboi@bcr",
@@ -950,6 +1030,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/bryanthaboi/bcr",
     "releasePage": "https://github.com/bryanthaboi/bcr",
     "download": "https://github.com/bryanthaboi/bcr/releases/download/v1.1.0/bcr-1.1.0.zip",
@@ -957,7 +1040,8 @@
     "mirrorName": "mod--bryanthaboi-bcr-1.1.0--bcr-1.1.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--bryanthaboi-bcr-1.1.0--bcr-1.1.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "bryanthaboi@bookers_heaven",
@@ -993,6 +1077,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/bryanthaboi/bookers_heaven",
     "releasePage": "https://github.com/bryanthaboi/bookers_heaven",
     "download": "https://github.com/bryanthaboi/bookers_heaven/releases/download/v1.1.0/bookers_heaven-1.1.0.zip",
@@ -1000,7 +1087,8 @@
     "mirrorName": "mod--bryanthaboi-bookers_heaven-1.1.0--bookers_heaven-1.1.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--bryanthaboi-bookers_heaven-1.1.0--bookers_heaven-1.1.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Yukitty@oak_brief",
@@ -1033,6 +1121,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/Yukitty/gen1mod_oak_brief",
     "releasePage": "https://github.com/Yukitty/gen1mod_oak_brief",
     "download": "https://github.com/Yukitty/gen1mod_oak_brief/releases/download/v1.0.1/oak_brief-1.0.1.zip",
@@ -1040,7 +1131,8 @@
     "mirrorName": "mod--Yukitty-oak_brief-1.0.1--oak_brief-1.0.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Yukitty-oak_brief-1.0.1--oak_brief-1.0.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "TanukiTooks@candy_jar",
@@ -1075,6 +1167,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/TanukiTooks/Candy-Jar",
     "releasePage": "https://github.com/TanukiTooks/Candy-Jar",
     "download": "https://github.com/TanukiTooks/Candy-Jar/releases/download/v1.5.0/CandyJar-1.5.0.zip",
@@ -1082,7 +1177,8 @@
     "mirrorName": "mod--TanukiTooks-candy_jar-1.5.0--CandyJar-1.5.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--TanukiTooks-candy_jar-1.5.0--CandyJar-1.5.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "CapnJames95@capture-assistant",
@@ -1119,6 +1215,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "releasePage": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "download": "https://github.com/CapnJames95/gen1recomp-mod-releases/releases/download/v1.0.0/capture-assistant-0.1.1.zip",
@@ -1126,7 +1225,8 @@
     "mirrorName": "mod--CapnJames95-capture-assistant-0.1.1--capture-assistant-0.1.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--CapnJames95-capture-assistant-0.1.1--capture-assistant-0.1.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "xkrisl@character_select",
@@ -1163,6 +1263,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/xkrisl/Character-Sprite-Selection",
     "releasePage": "https://github.com/xkrisl/Character-Sprite-Selection",
     "download": "https://github.com/xkrisl/Character-Sprite-Selection/releases/download/Release/Character.Sprite.Selection.v1.Release.zip",
@@ -1170,7 +1273,8 @@
     "mirrorName": "mod--xkrisl-character_select-1.0.0--character_select-1.0.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--xkrisl-character_select-1.0.0--character_select-1.0.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "MadeinTaly@childhood_myths_are_real",
@@ -1209,6 +1313,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/MadeinTaly/gen1recomp-childhood-myths-are-real",
     "releasePage": "https://github.com/MadeinTaly/gen1recomp-childhood-myths-are-real",
     "download": "https://github.com/MadeinTaly/gen1recomp-childhood-myths-are-real/releases/download/v0.2.0/childhood_myths_are_real-0.2.0.zip",
@@ -1216,7 +1323,8 @@
     "mirrorName": "mod--MadeinTaly-childhood_myths_are_real-0.2.0--childhood_myths_are_real-0.2.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MadeinTaly-childhood_myths_are_real-0.2.0--childhood_myths_are_real-0.2.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "MrKrisSatan@leaf_avatar",
@@ -1252,6 +1360,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/MrKrisSatan/Leaf",
     "releasePage": "https://github.com/MrKrisSatan/Leaf",
     "download": "https://github.com/MrKrisSatan/Leaf/releases/download/2.0.0/leaf_avatar-2.0.0.zip",
@@ -1259,7 +1370,8 @@
     "mirrorName": "mod--MrKrisSatan-leaf_avatar-2.0.0--leaf_avatar-2.0.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MrKrisSatan-leaf_avatar-2.0.0--leaf_avatar-2.0.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Mister Miracle@kanto_contests",
@@ -1300,6 +1412,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/mistermiracle3036/Kanto-Contests",
     "releasePage": "https://github.com/mistermiracle3036/Kanto-Contests",
     "download": "https://github.com/mistermiracle3036/Kanto-Contests/releases/download/v0.37.62/kanto_contests-0.37.62.zip",
@@ -1307,7 +1422,8 @@
     "mirrorName": "mod--Mister-Miracle-kanto_contests-0.37.62--kanto_contests-0.37.62.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Mister-Miracle-kanto_contests-0.37.62--kanto_contests-0.37.62.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "masterwebx@CONTROLLER_RUMBLE",
@@ -1345,6 +1461,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/masterwebx/gen1recomp-controller-rumble/tree/main",
     "releasePage": "https://github.com/masterwebx/gen1recomp-controller-rumble/tree/main",
     "download": "https://github.com/masterwebx/gen1recomp-controller-rumble/releases/download/v1.0.3/CONTROLLER_RUMBLE-1.0.3.zip",
@@ -1352,7 +1471,8 @@
     "mirrorName": "mod--masterwebx-CONTROLLER_RUMBLE-1.0.3--CONTROLLER_RUMBLE-1.0.3.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--masterwebx-CONTROLLER_RUMBLE-1.0.3--CONTROLLER_RUMBLE-1.0.3.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "ShaneMcGovernIE@critical_capture",
@@ -1390,6 +1510,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/ShaneMcGovernIE/critical_capture",
     "releasePage": "https://github.com/ShaneMcGovernIE/critical_capture",
     "download": "https://github.com/Nexhas28/critical_capture/releases/download/v0.1.1/critical_capture-0.1.1.zip",
@@ -1397,7 +1520,8 @@
     "mirrorName": "mod--ShaneMcGovernIE-critical_capture-0.1.1--critical_capture-0.1.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--ShaneMcGovernIE-critical_capture-0.1.1--critical_capture-0.1.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "eduardocalafell@damage_numbers",
@@ -1437,6 +1561,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/eduardocalafell/gen1recomp-damage-numbers",
     "releasePage": "https://github.com/eduardocalafell/gen1recomp-damage-numbers",
     "download": "https://github.com/eduardocalafell/gen1recomp-damage-numbers/releases/download/v0.4.0/damage_numbers-0.4.0.zip",
@@ -1444,7 +1571,8 @@
     "mirrorName": "mod--eduardocalafell-damage_numbers-0.4.0--damage_numbers-0.4.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--eduardocalafell-damage_numbers-0.4.0--damage_numbers-0.4.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "CapnJames95@daycare-viewer",
@@ -1480,6 +1608,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "releasePage": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "download": "https://github.com/CapnJames95/gen1recomp-mod-releases/releases/download/v1.0.0/daycare-viewer-0.2.1.zip",
@@ -1487,7 +1618,8 @@
     "mirrorName": "mod--CapnJames95-daycare-viewer-0.2.1--daycare-viewer-0.2.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--CapnJames95-daycare-viewer-0.2.1--daycare-viewer-0.2.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "JOttenmiller@decap_names",
@@ -1522,6 +1654,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/JOttenmiller/Gen3-Decap",
     "releasePage": "https://github.com/JOttenmiller/Gen3-Decap",
     "download": "https://github.com/JOttenmiller/Gen3-Decap/releases/download/0.2.1/decap-0.2.1.zip",
@@ -1529,7 +1664,8 @@
     "mirrorName": "mod--JOttenmiller-decap_names-0.2.1--decap_names-0.2.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--JOttenmiller-decap_names-0.2.1--decap_names-0.2.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "FadeyMods@definitiv-german-gen3",
@@ -1563,6 +1699,9 @@
       "firered",
       "leafgreen"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/FadeyMods/Definitiv-German-Gen-3",
     "releasePage": "https://github.com/FadeyMods/Definitiv-German-Gen-3",
     "download": "https://github.com/FadeyMods/Definitiv-German-Gen-3/releases/download/v1.0.5/definitiv-german-gen3-1.0.5.zip",
@@ -1570,7 +1709,8 @@
     "mirrorName": "mod--FadeyMods-definitiv-german-gen3-1.0.5--definitiv-german-gen3-1.0.5.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--FadeyMods-definitiv-german-gen3-1.0.5--definitiv-german-gen3-1.0.5.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "ShaneHudson@dev-hook-inspector",
@@ -1609,6 +1749,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/shanehudson-gen1recomp-mods/dev-hook-inspector",
     "releasePage": "https://github.com/shanehudson-gen1recomp-mods/dev-hook-inspector",
     "download": "https://github.com/shanehudson-gen1recomp-mods/dev-hook-inspector/releases/download/v0.2.0/dev-hook-inspector-0.2.0.zip",
@@ -1616,7 +1759,8 @@
     "mirrorName": "mod--ShaneHudson-dev-hook-inspector-0.2.0--dev-hook-inspector-0.2.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--ShaneHudson-dev-hook-inspector-0.2.0--dev-hook-inspector-0.2.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "CapnJames95@frlg_qol_dex_companion",
@@ -1653,6 +1797,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "releasePage": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "download": "https://github.com/CapnJames95/gen1recomp-mod-releases/releases/download/v1.0.0/frlg_qol_dex_companion-0.1.1.zip",
@@ -1660,7 +1807,8 @@
     "mirrorName": "mod--CapnJames95-frlg_qol_dex_companion-0.1.1--frlg_qol_dex_companion-0.1.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--CapnJames95-frlg_qol_dex_companion-0.1.1--frlg_qol_dex_companion-0.1.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "CapnJames95@disable-lr-help",
@@ -1697,6 +1845,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "releasePage": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "download": "https://github.com/CapnJames95/gen1recomp-mod-releases/releases/download/v1.0.0/disable-lr-help-0.1.0.zip",
@@ -1704,7 +1855,8 @@
     "mirrorName": "mod--CapnJames95-disable-lr-help-0.1.0--disable-lr-help-0.1.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--CapnJames95-disable-lr-help-0.1.0--disable-lr-help-0.1.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "ShaneHudson@double_battles",
@@ -1743,6 +1895,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/shanehudson-gen1recomp-mods/double_battles",
     "releasePage": "https://github.com/shanehudson-gen1recomp-mods/double_battles",
     "download": "https://github.com/shanehudson-gen1recomp-mods/double_battles/releases/download/v0.6.1/double_battles-0.6.1.zip",
@@ -1750,7 +1905,8 @@
     "mirrorName": "mod--ShaneHudson-double_battles-0.6.1--double_battles-0.6.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--ShaneHudson-double_battles-0.6.1--double_battles-0.6.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Gawd Mode@pewter_dungeon_dev",
@@ -1793,6 +1949,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/GawdMode/Dungeon-Delvers",
     "releasePage": "https://github.com/GawdMode/Dungeon-Delvers",
     "download": "https://github.com/GawdMode/Dungeon-Delvers/releases/download/v1.1.1/Dungeon-Delvers-v1.1.1.zip",
@@ -1800,7 +1959,8 @@
     "mirrorName": "mod--Gawd-Mode-pewter_dungeon_dev-1.1.1--Dungeon-Delvers-v1.1.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Gawd-Mode-pewter_dungeon_dev-1.1.1--Dungeon-Delvers-v1.1.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "BartInTheField@translation-nl",
@@ -1835,6 +1995,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/BartInTheField/gen1recomp-dutch-generator",
     "releasePage": "https://github.com/BartInTheField/gen1recomp-dutch-generator",
     "download": "https://github.com/BartInTheField/gen1recomp-dutch-generator/releases/download/v0.0.2/translation-nl-0.0.2.zip",
@@ -1842,7 +2005,8 @@
     "mirrorName": "mod--BartInTheField-translation-nl-0.0.2--translation-nl-0.0.2.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--BartInTheField-translation-nl-0.0.2--translation-nl-0.0.2.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "ty-mcdk@easy_custom_music",
@@ -1875,6 +2039,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/ty-mcdk/easy-custom-music",
     "releasePage": "https://github.com/ty-mcdk/easy-custom-music",
     "download": "https://github.com/ty-mcdk/easy-custom-music/releases/download/v2.0.0/easy_custom_music-2.0.0.zip",
@@ -1882,7 +2049,8 @@
     "mirrorName": "mod--ty-mcdk-easy_custom_music-2.0.0--easy_custom_music-2.0.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--ty-mcdk-easy_custom_music-2.0.0--easy_custom_music-2.0.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Sebarosu@recomp-spanish",
@@ -1918,6 +2086,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/Sebarosu/Gen-1-Recomp-Spanish",
     "releasePage": "https://github.com/Sebarosu/Gen-1-Recomp-Spanish",
     "download": "https://github.com/Sebarosu/Gen-1-Recomp-Spanish/releases/download/1.1.0/recompilacion_spanish.zip",
@@ -1925,7 +2096,8 @@
     "mirrorName": "mod--Sebarosu-recomp-spanish-1.1.0--recompilacion_spanish.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Sebarosu-recomp-spanish-1.1.0--recompilacion_spanish.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "ElvieBlooms@emerald_lens",
@@ -1966,6 +2138,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/ElvieBlooms/emerald_lens",
     "releasePage": "https://github.com/ElvieBlooms/emerald_lens",
     "download": "https://github.com/ElvieBlooms/emerald_lens/releases/download/v1.3.1/emerald_lens-1.3.1.zip",
@@ -1973,7 +2148,8 @@
     "mirrorName": "mod--ElvieBlooms-emerald_lens-1.3.1--emerald_lens-1.3.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--ElvieBlooms-emerald_lens-1.3.1--emerald_lens-1.3.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "CapnJames95@encounter_reset",
@@ -2014,6 +2190,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/CapnJames95/gen1recomp-encounter-reset",
     "releasePage": "https://github.com/CapnJames95/gen1recomp-encounter-reset",
     "download": "https://github.com/CapnJames95/gen1recomp-encounter-reset/releases/download/v0.4.4/encounter-reset-0.4.4.zip",
@@ -2021,7 +2200,8 @@
     "mirrorName": "mod--CapnJames95-encounter_reset-0.4.4--encounter-reset-0.4.4.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--CapnJames95-encounter_reset-0.4.4--encounter-reset-0.4.4.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "CapnJames95@encounter_tour",
@@ -2062,6 +2242,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/CapnJames95/gen1recomp-encounter-tour",
     "releasePage": "https://github.com/CapnJames95/gen1recomp-encounter-tour",
     "download": "https://github.com/CapnJames95/gen1recomp-encounter-tour/releases/download/v0.3.4/encounter-tour-0.3.4.zip",
@@ -2069,7 +2252,8 @@
     "mirrorName": "mod--CapnJames95-encounter_tour-0.3.4--encounter-tour-0.3.4.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--CapnJames95-encounter_tour-0.3.4--encounter-tour-0.3.4.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Illan@wills_mod",
@@ -2109,6 +2293,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/illanrego/wills-mod",
     "releasePage": "https://github.com/illanrego/wills-mod",
     "download": "https://github.com/illanrego/wills-mod/releases/download/v1.0.1/wills_mod-1.0.1.zip",
@@ -2116,7 +2303,8 @@
     "mirrorName": "mod--Illan-wills_mod-1.0.1--wills_mod-1.0.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Illan-wills_mod-1.0.1--wills_mod-1.0.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "bloodninja@english_uk_translation",
@@ -2149,6 +2337,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/Bloodninj/g1r-uk-english-translation",
     "releasePage": "https://github.com/Bloodninj/g1r-uk-english-translation",
     "download": "https://github.com/Bloodninj/g1r-uk-english-translation/releases/download/v0.2.5/English.UK.Translation.v0.2.5.zip",
@@ -2156,7 +2347,8 @@
     "mirrorName": "mod--bloodninja-english_uk_translation-0.2.5--English.UK.Translation.v0.2.5.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--bloodninja-english_uk_translation-0.2.5--English.UK.Translation.v0.2.5.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "CapnJames95@event-distributor",
@@ -2197,6 +2389,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/CapnJames95/gen1recomp-event-distributions",
     "releasePage": "https://github.com/CapnJames95/gen1recomp-event-distributions",
     "download": "https://github.com/CapnJames95/gen1recomp-event-distributions/releases/download/v1.4.7/event-distributor-1.4.7.zip",
@@ -2204,7 +2399,8 @@
     "mirrorName": "mod--CapnJames95-event-distributor-1.4.7--event-distributor-1.4.7.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--CapnJames95-event-distributor-1.4.7--event-distributor-1.4.7.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "ShaneMcGovernIE@exp_share",
@@ -2241,6 +2437,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/ShaneMcGovernIE/exp_share",
     "releasePage": "https://github.com/ShaneMcGovernIE/exp_share",
     "download": "https://github.com/Nexhas28/exp_share/releases/download/v0.1.11/exp_share-0.1.11.zip",
@@ -2248,7 +2447,8 @@
     "mirrorName": "mod--ShaneMcGovernIE-exp_share-0.1.11--exp_share-0.1.11.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--ShaneMcGovernIE-exp_share-0.1.11--exp_share-0.1.11.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Mister Miracle@expanded_species",
@@ -2287,6 +2487,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/mistermiracle3036/Expanded-Species",
     "releasePage": "https://github.com/mistermiracle3036/Expanded-Species",
     "download": "https://github.com/mistermiracle3036/Expanded-Species/releases/download/v0.6.6/expanded_species-0.6.6.zip",
@@ -2294,7 +2497,8 @@
     "mirrorName": "mod--Mister-Miracle-expanded_species-0.6.6--expanded_species-0.6.6.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Mister-Miracle-expanded_species-0.6.6--expanded_species-0.6.6.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "CapnJames95@frlg_qol_summary_info",
@@ -2331,6 +2535,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "releasePage": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "download": "https://github.com/CapnJames95/gen1recomp-mod-releases/releases/download/v1.0.0/frlg_qol_summary_info-0.1.1.zip",
@@ -2338,7 +2545,8 @@
     "mirrorName": "mod--CapnJames95-frlg_qol_summary_info-0.1.1--frlg_qol_summary_info-0.1.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--CapnJames95-frlg_qol_summary_info-0.1.1--frlg_qol_summary_info-0.1.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "ElvieBlooms@facets",
@@ -2381,6 +2589,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/ElvieBlooms/facets",
     "releasePage": "https://github.com/ElvieBlooms/facets",
     "download": "https://github.com/ElvieBlooms/facets/releases/download/v1.3.4/facets-1.3.4.zip",
@@ -2388,7 +2599,8 @@
     "mirrorName": "mod--ElvieBlooms-facets-1.3.4--facets-1.3.4.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--ElvieBlooms-facets-1.3.4--facets-1.3.4.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "eduardocalafell@fakemons",
@@ -2425,6 +2637,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/eduardocalafell/gen1recomp-fakemons",
     "releasePage": "https://github.com/eduardocalafell/gen1recomp-fakemons",
     "download": "https://github.com/eduardocalafell/gen1recomp-fakemons/releases/download/v0.1.1/fakemons-0.1.1.zip",
@@ -2432,7 +2647,8 @@
     "mirrorName": "mod--eduardocalafell-fakemons-0.1.1--fakemons-0.1.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--eduardocalafell-fakemons-0.1.1--fakemons-0.1.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "CapnJames95@frlg_qol_instant_text",
@@ -2469,6 +2685,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "releasePage": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "download": "https://github.com/CapnJames95/gen1recomp-mod-releases/releases/download/v1.0.0/frlg_qol_instant_text-0.1.1.zip",
@@ -2476,7 +2695,8 @@
     "mirrorName": "mod--CapnJames95-frlg_qol_instant_text-0.1.1--frlg_qol_instant_text-0.1.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--CapnJames95-frlg_qol_instant_text-0.1.1--frlg_qol_instant_text-0.1.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "duderosier@FAST_NURSE_JOY",
@@ -2507,6 +2727,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/duderosier/fast-nurse-joy",
     "releasePage": "https://github.com/duderosier/fast-nurse-joy",
     "download": "https://github.com/duderosier/fast-nurse-joy/releases/download/v0.2.19/FAST_NURSE_JOY-0_2_19.zip",
@@ -2514,7 +2737,8 @@
     "mirrorName": "mod--duderosier-FAST_NURSE_JOY-0.2.19--FAST_NURSE_JOY-0_2_19.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--duderosier-FAST_NURSE_JOY-0.2.19--FAST_NURSE_JOY-0_2_19.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "xkrisl@fast_pokecenter_heal",
@@ -2549,6 +2773,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/xkrisl/Fast-Pokemon-Center-Heal/tree/main",
     "releasePage": "https://github.com/xkrisl/Fast-Pokemon-Center-Heal/tree/main",
     "download": "https://github.com/xkrisl/Fast-Pokemon-Center-Heal/releases/download/Release/Fast.Pokemon.Center.Heal.v1.Release.zip",
@@ -2556,7 +2783,8 @@
     "mirrorName": "mod--xkrisl-fast_pokecenter_heal-1.0.0--fast_pokecenter_heal-1.0.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--xkrisl-fast_pokecenter_heal-1.0.0--fast_pokecenter_heal-1.0.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "CapnJames95@frlg_qol_fast_healing",
@@ -2593,6 +2821,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "releasePage": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "download": "https://github.com/CapnJames95/gen1recomp-mod-releases/releases/download/v1.0.0/frlg_qol_fast_healing-0.2.0.zip",
@@ -2600,7 +2831,8 @@
     "mirrorName": "mod--CapnJames95-frlg_qol_fast_healing-0.2.0--frlg_qol_fast_healing-0.2.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--CapnJames95-frlg_qol_fast_healing-0.2.0--frlg_qol_fast_healing-0.2.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "CapnJames95@fly-teleport",
@@ -2636,6 +2868,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "releasePage": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "download": "https://github.com/CapnJames95/gen1recomp-mod-releases/releases/download/v1.0.0/fly-teleport-0.2.0.zip",
@@ -2643,7 +2878,8 @@
     "mirrorName": "mod--CapnJames95-fly-teleport-0.2.0--fly-teleport-0.2.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--CapnJames95-fly-teleport-0.2.0--fly-teleport-0.2.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "masterwebx@FOLLOWERS_EX",
@@ -2680,6 +2916,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/masterwebx/gen1recomp-followers-ex",
     "releasePage": "https://github.com/masterwebx/gen1recomp-followers-ex",
     "download": "https://github.com/masterwebx/gen1recomp-followers-ex/releases/download/v1.0.19/FOLLOWERS_EX-1.0.19.zip",
@@ -2687,7 +2926,8 @@
     "mirrorName": "mod--masterwebx-FOLLOWERS_EX-1.0.19--FOLLOWERS_EX-1.0.19.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--masterwebx-FOLLOWERS_EX-1.0.19--FOLLOWERS_EX-1.0.19.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "ShaneHudson@free_fly",
@@ -2726,6 +2966,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/shanehudson-gen1recomp-mods/free_fly",
     "releasePage": "https://github.com/shanehudson-gen1recomp-mods/free_fly",
     "download": "https://github.com/shanehudson-gen1recomp-mods/free_fly/releases/download/v1.8.1/free_fly-1.8.1.zip",
@@ -2733,7 +2976,8 @@
     "mirrorName": "mod--ShaneHudson-free_fly-1.8.1--free_fly-1.8.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--ShaneHudson-free_fly-1.8.1--free_fly-1.8.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "CapnJames95@frlg_scrollable_start",
@@ -2770,6 +3014,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "releasePage": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "download": "https://github.com/CapnJames95/gen1recomp-mod-releases/releases/download/v1.0.0/frlg-scrollable-start-0.2.2.zip",
@@ -2777,7 +3024,8 @@
     "mirrorName": "mod--CapnJames95-frlg_scrollable_start-0.2.2--frlg_scrollable_start-0.2.2.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--CapnJames95-frlg_scrollable_start-0.2.2--frlg_scrollable_start-0.2.2.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Tekky@g9-battle-engine",
@@ -2815,6 +3063,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/tectorifter/Gen9Dex",
     "releasePage": "https://github.com/tectorifter/Gen9Dex",
     "download": "https://github.com/tectorifter/Gen9Dex/releases/download/v4.8.1/g9-battle-engine-4.8.1.zip",
@@ -2822,7 +3073,8 @@
     "mirrorName": "mod--Tekky-g9-battle-engine-4.8.1--g9-battle-engine-4.8.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Tekky-g9-battle-engine-4.8.1--g9-battle-engine-4.8.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "mleo2003@gblink_celio",
@@ -2853,6 +3105,9 @@
       "firered",
       "leafgreen"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/mleo2003/gen1recomp-celio",
     "releasePage": "https://github.com/mleo2003/gen1recomp-celio",
     "download": "https://github.com/mleo2003/gen1recomp-celio/releases/download/v0.1.1/gblink_celio-0.1.1.zip",
@@ -2860,7 +3115,8 @@
     "mirrorName": "mod--mleo2003-gblink_celio-0.1.1--gblink_celio-0.1.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--mleo2003-gblink_celio-0.1.1--gblink_celio-0.1.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Hazard15301@g1gpp",
@@ -2903,6 +3159,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/Hazard15301/G1GPP",
     "releasePage": "https://github.com/Hazard15301/G1GPP",
     "download": "https://github.com/Hazard15301/G1GPP/releases/download/v1.0.0-beta/G1GPP-v1.0.0-beta.zip",
@@ -2910,7 +3169,8 @@
     "mirrorName": "mod--Hazard15301-g1gpp-1.0.0--G1GPP-v1.0.0-beta.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Hazard15301-g1gpp-1.0.0--G1GPP-v1.0.0-beta.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "kennethreitz@gen1_music_frlg",
@@ -2939,6 +3199,9 @@
       "firered",
       "leafgreen"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/kennethreitz/gen1-music-frlg",
     "releasePage": "https://github.com/kennethreitz/gen1-music-frlg",
     "download": "https://github.com/kennethreitz/gen1-music-frlg/releases/download/v0.1.0/gen1_music_frlg-v0.1.0.zip",
@@ -2946,7 +3209,8 @@
     "mirrorName": "mod--kennethreitz-gen1_music_frlg-0.1.0--gen1_music_frlg-v0.1.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--kennethreitz-gen1_music_frlg-0.1.0--gen1_music_frlg-v0.1.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "MadeinTaly@gen3_box",
@@ -2987,6 +3251,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/MadeinTaly/gen1recomp-gen3-boxes",
     "releasePage": "https://github.com/MadeinTaly/gen1recomp-gen3-boxes",
     "download": "https://github.com/MadeinTaly/gen1recomp-gen3-boxes/releases/download/v1.27.9/gen3_box-1.27.9.zip",
@@ -2994,7 +3261,8 @@
     "mirrorName": "mod--MadeinTaly-gen3_box-1.27.9--gen3_box-1.27.9.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MadeinTaly-gen3_box-1.27.9--gen3_box-1.27.9.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "MadeinTaly@gen3_dex",
@@ -3035,6 +3303,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/MadeinTaly/gen1recomp-gen3-dex",
     "releasePage": "https://github.com/MadeinTaly/gen1recomp-gen3-dex",
     "download": "https://github.com/MadeinTaly/gen1recomp-gen3-dex/releases/download/v0.23.1/gen3_dex-0.23.1.zip",
@@ -3042,7 +3313,8 @@
     "mirrorName": "mod--MadeinTaly-gen3_dex-0.23.1--gen3_dex-0.23.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MadeinTaly-gen3_dex-0.23.1--gen3_dex-0.23.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "ArmstrongThomas@gen1_modern_ui",
@@ -3081,6 +3353,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/ArmstrongThomas/gen1-modern-ui",
     "releasePage": "https://github.com/ArmstrongThomas/gen1-modern-ui",
     "download": "https://github.com/ArmstrongThomas/gen1-modern-ui/releases/download/v0.9.2/gen1_modern_ui-0.9.2.zip",
@@ -3088,7 +3363,8 @@
     "mirrorName": "mod--ArmstrongThomas-gen1_modern_ui-0.9.2--gen1_modern_ui-0.9.2.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--ArmstrongThomas-gen1_modern_ui-0.9.2--gen1_modern_ui-0.9.2.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Wild@gen1autosave",
@@ -3128,6 +3404,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/wild1walker/Gen1AutoSave",
     "releasePage": "https://github.com/wild1walker/Gen1AutoSave",
     "download": "https://github.com/wild1walker/Gen1AutoSave/releases/download/v1.20.2/gen1autosave-1.20.2.zip",
@@ -3135,7 +3414,8 @@
     "mirrorName": "mod--Wild-gen1autosave-1.20.2--gen1autosave-1.20.2.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wild-gen1autosave-1.20.2--gen1autosave-1.20.2.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Syybott@gen1-better-menus",
@@ -3179,6 +3459,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/syybott/Gen1BetterMenus",
     "releasePage": "https://github.com/syybott/Gen1BetterMenus",
     "download": "https://github.com/syybott/Gen1Better/releases/download/v1.1.2/Gen1BetterMenus.zip",
@@ -3186,7 +3469,8 @@
     "mirrorName": "mod--Syybott-gen1-better-menus-1.1.2--Gen1BetterMenus.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Syybott-gen1-better-menus-1.1.2--Gen1BetterMenus.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Wild@Gen1MenuManager",
@@ -3226,6 +3510,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/wild1walker/Gen1MenuManager",
     "releasePage": "https://github.com/wild1walker/Gen1MenuManager",
     "download": "https://github.com/wild1walker/Gen1MenuManager/releases/download/v0.5.0/Gen1MenuManager-0.5.0.zip",
@@ -3233,7 +3520,8 @@
     "mirrorName": "mod--Wild-Gen1MenuManager-0.5.0--Gen1MenuManager-0.5.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wild-Gen1MenuManager-0.5.0--Gen1MenuManager-0.5.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "tebwritescode@gen1mmo",
@@ -3276,6 +3564,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/tebwritescode/gen1mmo",
     "releasePage": "https://github.com/tebwritescode/gen1mmo",
     "download": "https://github.com/tebwritescode/gen1mmo/releases/download/v1.9.1/gen1mmo-1.9.1.zip",
@@ -3283,7 +3574,8 @@
     "mirrorName": "mod--tebwritescode-gen1mmo-1.9.1--gen1mmo-1.9.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--tebwritescode-gen1mmo-1.9.1--gen1mmo-1.9.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Wild@gen1_mod_menu",
@@ -3325,6 +3617,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/wild1walker/Gen1ModMenu",
     "releasePage": "https://github.com/wild1walker/Gen1ModMenu",
     "download": "https://github.com/wild1walker/Gen1ModMenu/releases/download/v0.9.0/gen1_mod_menu-0.9.0.zip",
@@ -3332,7 +3627,8 @@
     "mirrorName": "mod--Wild-gen1_mod_menu-0.9.0--gen1_mod_menu-0.9.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wild-gen1_mod_menu-0.9.0--gen1_mod_menu-0.9.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Gamecorner_033@gen1online",
@@ -3366,6 +3662,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/gamecorner-033/Gen1Online",
     "releasePage": "https://github.com/gamecorner-033/Gen1Online",
     "download": "https://github.com/gamecorner-033/Gen1Online/releases/download/v0.5.0/mod.zip",
@@ -3373,7 +3672,8 @@
     "mirrorName": "mod--Gamecorner_033-gen1online-0.5.0--mod.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Gamecorner_033-gen1online-0.5.0--mod.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Campo@pokemon_red_voice_acting",
@@ -3406,6 +3706,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/1-Camp0-1/Gen1recomp-VoiceActingMod",
     "releasePage": "https://github.com/1-Camp0-1/Gen1recomp-VoiceActingMod",
     "download": "https://github.com/1-Camp0-1/Gen1recomp-VoiceActingMod/releases/download/v1.17.10/pokemon_red_voice_acting-1.17.10.zip",
@@ -3413,7 +3716,8 @@
     "mirrorName": "mod--Campo-pokemon_red_voice_acting-1.17.10--pokemon_red_voice_acting-1.17.10.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Campo-pokemon_red_voice_acting-1.17.10--pokemon_red_voice_acting-1.17.10.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Wild@gen1_sound_qol",
@@ -3455,6 +3759,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/wild1walker/Gen1SoundQOL",
     "releasePage": "https://github.com/wild1walker/Gen1SoundQOL",
     "download": "https://github.com/wild1walker/Gen1SoundQOL/releases/download/v0.3.0/gen1_sound_qol-0.3.0.zip",
@@ -3462,7 +3769,8 @@
     "mirrorName": "mod--Wild-gen1_sound_qol-0.3.0--gen1_sound_qol-0.3.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wild-gen1_sound_qol-0.3.0--gen1_sound_qol-0.3.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Wild@gen1_sprint",
@@ -3502,6 +3810,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/wild1walker/Gen1Sprint",
     "releasePage": "https://github.com/wild1walker/Gen1Sprint",
     "download": "https://github.com/wild1walker/Gen1Sprint/releases/download/v0.3.1/gen1_sprint-0.3.1.zip",
@@ -3509,7 +3820,8 @@
     "mirrorName": "mod--Wild-gen1_sprint-0.3.1--gen1_sprint-0.3.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wild-gen1_sprint-0.3.1--gen1_sprint-0.3.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "CapnJames95@frlg_dual_screen",
@@ -3555,6 +3867,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/CapnJames95/gen1recomp-gen3dualscreen",
     "releasePage": "https://github.com/CapnJames95/gen1recomp-gen3dualscreen",
     "download": "https://github.com/CapnJames95/gen1recomp-gen3dualscreen/releases/download/v0.4.18/frlg_dual_screen-0.4.18.zip",
@@ -3562,7 +3877,8 @@
     "mirrorName": "mod--CapnJames95-frlg_dual_screen-0.4.18--frlg_dual_screen-0.4.18.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--CapnJames95-frlg_dual_screen-0.4.18--frlg_dual_screen-0.4.18.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "ElFuego@gender_display",
@@ -3594,6 +3910,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/elfuegotx/Gender_Display",
     "releasePage": "https://github.com/elfuegotx/Gender_Display",
     "download": "https://github.com/elfuegotx/Gender_Display/releases/download/v0.6.0/gender_display-0.6.0.zip",
@@ -3601,7 +3920,8 @@
     "mirrorName": "mod--ElFuego-gender_display-0.6.0--gender_display-0.6.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--ElFuego-gender_display-0.6.0--gender_display-0.6.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Dgray66@girl-mode",
@@ -3637,6 +3957,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/dburton95/girl-mode",
     "releasePage": "https://github.com/dburton95/girl-mode",
     "download": "https://github.com/dburton95/girl-mode/releases/download/2.0.3/girl-mode-2.0.3.zip",
@@ -3644,7 +3967,8 @@
     "mirrorName": "mod--Dgray66-girl-mode-2.0.3--girl-mode-2.0.3.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Dgray66-girl-mode-2.0.3--girl-mode-2.0.3.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Mister Miracle@gold_records",
@@ -3684,6 +4008,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/mistermiracle3036/Gold-Records",
     "releasePage": "https://github.com/mistermiracle3036/Gold-Records",
     "download": "https://github.com/mistermiracle3036/Gold-Records/releases/download/v0.4.3/gold_records-0.4.3.zip",
@@ -3691,7 +4018,8 @@
     "mirrorName": "mod--Mister-Miracle-gold_records-0.4.3--gold_records-0.4.3.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Mister-Miracle-gold_records-0.4.3--gold_records-0.4.3.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "MadeinTaly@groovy_palette",
@@ -3733,6 +4061,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/MadeinTaly/gen1recomp-groovy-palette-frames",
     "releasePage": "https://github.com/MadeinTaly/gen1recomp-groovy-palette-frames",
     "download": "https://github.com/MadeinTaly/gen1recomp-groovy-palette-frames/releases/download/v0.7.0/groovy_palette-0.7.0.zip",
@@ -3740,7 +4071,8 @@
     "mirrorName": "mod--MadeinTaly-groovy_palette-0.7.0--groovy_palette-0.7.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MadeinTaly-groovy_palette-0.7.0--groovy_palette-0.7.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "masterwebx@HEAL_ANYWHERE",
@@ -3777,6 +4109,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/masterwebx/gen1recomp-heal-anywhere",
     "releasePage": "https://github.com/masterwebx/gen1recomp-heal-anywhere",
     "download": "https://github.com/masterwebx/gen1recomp-heal-anywhere/releases/download/v1.0.0/HEAL_ANYWHERE-1.0.0.zip",
@@ -3784,7 +4119,8 @@
     "mirrorName": "mod--masterwebx-HEAL_ANYWHERE-1.0.0--HEAL_ANYWHERE-1.0.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--masterwebx-HEAL_ANYWHERE-1.0.0--HEAL_ANYWHERE-1.0.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "CapnJames95@frlg_qol_berry_restock",
@@ -3821,6 +4157,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "releasePage": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "download": "https://github.com/CapnJames95/gen1recomp-mod-releases/releases/download/v1.0.0/frlg_qol_berry_restock-0.1.1.zip",
@@ -3828,7 +4167,8 @@
     "mirrorName": "mod--CapnJames95-frlg_qol_berry_restock-0.1.1--frlg_qol_berry_restock-0.1.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--CapnJames95-frlg_qol_berry_restock-0.1.1--frlg_qol_berry_restock-0.1.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "CapnJames95@frlg_qol_hm_field_kit",
@@ -3865,6 +4205,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "releasePage": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "download": "https://github.com/CapnJames95/gen1recomp-mod-releases/releases/download/v1.0.0/frlg_qol_hm_field_kit-0.1.1.zip",
@@ -3872,7 +4215,8 @@
     "mirrorName": "mod--CapnJames95-frlg_qol_hm_field_kit-0.1.1--frlg_qol_hm_field_kit-0.1.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--CapnJames95-frlg_qol_hm_field_kit-0.1.1--frlg_qol_hm_field_kit-0.1.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "CapnJames95@frlg_qol_hold_fast_forward",
@@ -3909,6 +4253,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "releasePage": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "download": "https://github.com/CapnJames95/gen1recomp-mod-releases/releases/download/v1.0.0/frlg_qol_hold_fast_forward-0.2.1.zip",
@@ -3916,7 +4263,8 @@
     "mirrorName": "mod--CapnJames95-frlg_qol_hold_fast_forward-0.2.1--frlg_qol_hold_fast_forward-0.2.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--CapnJames95-frlg_qol_hold_fast_forward-0.2.1--frlg_qol_hold_fast_forward-0.2.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Mister Miracle@indigo_conference",
@@ -3955,6 +4303,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/mistermiracle3036/Indigo-Plateau-Conference",
     "releasePage": "https://github.com/mistermiracle3036/Indigo-Plateau-Conference",
     "download": "https://github.com/mistermiracle3036/Indigo-Plateau-Conference/releases/download/v1.0.3/indigo_conference-1.0.3.zip",
@@ -3962,7 +4313,8 @@
     "mirrorName": "mod--Mister-Miracle-indigo_conference-1.0.3--indigo_conference-1.0.3.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Mister-Miracle-indigo_conference-1.0.3--indigo_conference-1.0.3.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "bastinjul@infinite_tms",
@@ -3995,6 +4347,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/bastinjul/infinite_tms",
     "releasePage": "https://github.com/bastinjul/infinite_tms",
     "download": "https://github.com/bastinjul/infinite_tms/releases/download/v0.1.0/infinite_tms-0.1.0.zip",
@@ -4002,7 +4357,8 @@
     "mirrorName": "mod--bastinjul-infinite_tms-0.1.0--infinite_tms-0.1.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--bastinjul-infinite_tms-0.1.0--infinite_tms-0.1.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "hydhyro@gen1recomp_portuguese_ui",
@@ -4034,6 +4390,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/hydhyro/gen1recomp_portuguese_ui",
     "releasePage": "https://github.com/hydhyro/gen1recomp_portuguese_ui",
     "download": "https://github.com/hydhyro/gen1recomp_portuguese_ui/releases/download/0.1.5/gen1recomp_portuguese_ui-0.1.5.zip",
@@ -4041,7 +4400,8 @@
     "mirrorName": "mod--hydhyro-gen1recomp_portuguese_ui-0.1.5--gen1recomp_portuguese_ui-0.1.5.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--hydhyro-gen1recomp_portuguese_ui-0.1.5--gen1recomp_portuguese_ui-0.1.5.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "bryanthaboi@translation-ja-hrkt",
@@ -4076,6 +4436,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/bryanthaboi/JP-GREEN-Poketto-Monsuta-Midori",
     "releasePage": "https://github.com/bryanthaboi/JP-GREEN-Poketto-Monsuta-Midori",
     "download": "https://github.com/bryanthaboi/JP-GREEN-Poketto-Monsuta-Midori/releases/download/v0.4.4/translation-ja-hrkt-0.4.4.zip",
@@ -4083,7 +4446,8 @@
     "mirrorName": "mod--bryanthaboi-translation-ja-hrkt-0.4.4--translation-ja-hrkt-0.4.4.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--bryanthaboi-translation-ja-hrkt-0.4.4--translation-ja-hrkt-0.4.4.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "redelpedron@kanto_companion_lite",
@@ -4116,6 +4480,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/redelpedron/Kanto-Companion-Lite",
     "releasePage": "https://github.com/redelpedron/Kanto-Companion-Lite",
     "download": "https://github.com/redelpedron/Kanto-Companion-Lite/releases/download/v3.3.34/Kanto.Companion.Lite-3.3.34.zip",
@@ -4123,7 +4490,8 @@
     "mirrorName": "mod--redelpedron-kanto_companion_lite-3.3.34--Kanto.Companion.Lite-3.3.34.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--redelpedron-kanto_companion_lite-3.3.34--Kanto.Companion.Lite-3.3.34.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Campo@kanto_dynamic_weather",
@@ -4164,6 +4532,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/1-Camp0-1/Kanto-Dynamic-Weather",
     "releasePage": "https://github.com/1-Camp0-1/Kanto-Dynamic-Weather",
     "download": "https://github.com/1-Camp0-1/Kanto-Dynamic-Weather/releases/download/v1.0.3/kanto_dynamic_weather-1.0.3.zip",
@@ -4171,7 +4542,8 @@
     "mirrorName": "mod--Campo-kanto_dynamic_weather-1.0.3--kanto_dynamic_weather-1.0.3.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Campo-kanto_dynamic_weather-1.0.3--kanto_dynamic_weather-1.0.3.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "AverageConsumer@kanto_gear",
@@ -4216,6 +4588,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/AverageConsumer/kanto-gear",
     "releasePage": "https://github.com/AverageConsumer/kanto-gear",
     "download": "https://github.com/AverageConsumer/kanto-gear/releases/download/v4.6.5/kanto_gear-4.6.5.zip",
@@ -4223,7 +4598,8 @@
     "mirrorName": "mod--AverageConsumer-kanto_gear-4.6.5--kanto_gear-4.6.5.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--AverageConsumer-kanto_gear-4.6.5--kanto_gear-4.6.5.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "HaseoSora@animated_menu_pokemon",
@@ -4265,6 +4641,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/HaseoSora/Kanto-in-Motion",
     "releasePage": "https://github.com/HaseoSora/Kanto-in-Motion",
     "download": "https://github.com/HaseoSora/Kanto-in-Motion/releases/download/v1.7.7/Kanto-in-Motion-v1.7.7.zip",
@@ -4272,7 +4651,8 @@
     "mirrorName": "mod--HaseoSora-animated_menu_pokemon-1.7.7--Kanto-in-Motion-v1.7.7.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--HaseoSora-animated_menu_pokemon-1.7.7--Kanto-in-Motion-v1.7.7.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "jtfresh90@kanto_life",
@@ -4313,6 +4693,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/jtfresh90/Kanto-Life-Mod",
     "releasePage": "https://github.com/jtfresh90/Kanto-Life-Mod",
     "download": "https://github.com/jtfresh90/Kanto-Life-Mod/releases/download/v1.4.271/kanto_life-1.4.271.zip",
@@ -4320,7 +4703,8 @@
     "mirrorName": "mod--jtfresh90-kanto_life-1.4.271--kanto_life-1.4.271.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--jtfresh90-kanto_life-1.4.271--kanto_life-1.4.271.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "CapnJames95@frlg_qol_key_item_help",
@@ -4357,6 +4741,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "releasePage": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "download": "https://github.com/CapnJames95/gen1recomp-mod-releases/releases/download/v1.0.0/frlg_qol_key_item_help-0.1.2.zip",
@@ -4364,7 +4751,8 @@
     "mirrorName": "mod--CapnJames95-frlg_qol_key_item_help-0.1.2--frlg_qol_key_item_help-0.1.2.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--CapnJames95-frlg_qol_key_item_help-0.1.2--frlg_qol_key_item_help-0.1.2.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "CapnJames95@legalmon",
@@ -4405,6 +4793,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/CapnJames95/gen1recomp-legalmon",
     "releasePage": "https://github.com/CapnJames95/gen1recomp-legalmon",
     "download": "https://github.com/CapnJames95/gen1recomp-legalmon/releases/download/v0.18.4/legalmon-0.18.4.zip",
@@ -4412,7 +4803,8 @@
     "mirrorName": "mod--CapnJames95-legalmon-0.18.4--legalmon-0.18.4.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--CapnJames95-legalmon-0.18.4--legalmon-0.18.4.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Maaggel@mew_under_the_truck",
@@ -4450,6 +4842,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/Maaggel/mew-under-the-truck",
     "releasePage": "https://github.com/Maaggel/mew-under-the-truck",
     "download": "https://github.com/Maaggel/mew-under-the-truck/releases/download/v0.9.0/mew_under_the_truck-0.9.0.zip",
@@ -4457,7 +4852,8 @@
     "mirrorName": "mod--Maaggel-mew_under_the_truck-0.9.0--mew_under_the_truck-0.9.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Maaggel-mew_under_the_truck-0.9.0--mew_under_the_truck-0.9.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "eduardocalafell@minimap",
@@ -4497,6 +4893,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/eduardocalafell/gen1recomp-minimap",
     "releasePage": "https://github.com/eduardocalafell/gen1recomp-minimap",
     "download": "https://github.com/eduardocalafell/gen1recomp-minimap/releases/download/v0.1.0/minimap-0.1.0.zip",
@@ -4504,7 +4903,8 @@
     "mirrorName": "mod--eduardocalafell-minimap-0.1.0--minimap-0.1.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--eduardocalafell-minimap-0.1.0--minimap-0.1.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "eduardocalafell@modern_dialog",
@@ -4545,6 +4945,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/eduardocalafell/gen1recomp-modern-dialog",
     "releasePage": "https://github.com/eduardocalafell/gen1recomp-modern-dialog",
     "download": "https://github.com/eduardocalafell/gen1recomp-modern-dialog/releases/download/v0.4.1/modern_dialog-0.4.1.zip",
@@ -4552,7 +4955,8 @@
     "mirrorName": "mod--eduardocalafell-modern_dialog-0.4.1--modern_dialog-0.4.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--eduardocalafell-modern_dialog-0.4.1--modern_dialog-0.4.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "rogazrok@surf_without_hm_red",
@@ -4596,6 +5000,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/rogazrok/modern-field-moves.git",
     "releasePage": "https://github.com/rogazrok/modern-field-moves.git",
     "download": "https://github.com/rogazrok/modern-field-moves/releases/download/v1.3.0/modern_field_moves-v1.3.0.zip",
@@ -4603,7 +5010,8 @@
     "mirrorName": "mod--rogazrok-surf_without_hm_red-1.3.0--modern_field_moves-v1.3.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--rogazrok-surf_without_hm_red-1.3.0--modern_field_moves-v1.3.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "MadeinTaly@modern_johto",
@@ -4643,6 +5051,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/MadeinTaly/gen1recomp-modern-johto",
     "releasePage": "https://github.com/MadeinTaly/gen1recomp-modern-johto",
     "download": "https://github.com/MadeinTaly/gen1recomp-modern-johto/releases/download/v0.2.1/modern_johto-0.2.1.zip",
@@ -4650,7 +5061,8 @@
     "mirrorName": "mod--MadeinTaly-modern_johto-0.2.1--modern_johto-0.2.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MadeinTaly-modern_johto-0.2.1--modern_johto-0.2.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "MadeinTaly@modern_kanto",
@@ -4690,6 +5102,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/MadeinTaly/gen1recomp-modern-kanto",
     "releasePage": "https://github.com/MadeinTaly/gen1recomp-modern-kanto",
     "download": "https://github.com/MadeinTaly/gen1recomp-modern-kanto/releases/download/v0.3.1/modern_kanto-0.3.1.zip",
@@ -4697,7 +5112,8 @@
     "mirrorName": "mod--MadeinTaly-modern_kanto-0.3.1--modern_kanto-0.3.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MadeinTaly-modern_kanto-0.3.1--modern_kanto-0.3.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "MaybeGreg@modern_type_framework",
@@ -4728,6 +5144,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/MaybeGreg/modern_type_framework",
     "releasePage": "https://github.com/MaybeGreg/modern_type_framework",
     "download": null,
@@ -4735,7 +5154,8 @@
     "mirrorName": "mod--MaybeGreg-modern_type_framework-1.0.0--modern_type_framework-1.0.0.zip",
     "mirror": null,
     "kind": "mod",
-    "available": false
+    "available": false,
+    "catalogSource": "gen1"
   },
   {
     "id": "ShaneMcGovernIE@mods_hotkeys",
@@ -4775,6 +5195,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/ShaneMcGovernIE/mods_hotkeys",
     "releasePage": "https://github.com/ShaneMcGovernIE/mods_hotkeys",
     "download": "https://github.com/Nexhas28/mods_hotkeys/releases/download/v0.1.10/mods_hotkeys-0.1.10.zip",
@@ -4782,7 +5205,8 @@
     "mirrorName": "mod--ShaneMcGovernIE-mods_hotkeys-0.1.10--mods_hotkeys-0.1.10.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--ShaneMcGovernIE-mods_hotkeys-0.1.10--mods_hotkeys-0.1.10.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Maaggel@move_descriptions",
@@ -4820,6 +5244,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/Maaggel/move-descriptions",
     "releasePage": "https://github.com/Maaggel/move-descriptions",
     "download": "https://github.com/Maaggel/move-descriptions/releases/download/0.5.1/move_descriptions-0.5.1.zip",
@@ -4827,7 +5254,8 @@
     "mirrorName": "mod--Maaggel-move_descriptions-0.5.1--move_descriptions-0.5.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Maaggel-move_descriptions-0.5.1--move_descriptions-0.5.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "ShaneMcGovernIE@relearn_moves",
@@ -4865,6 +5293,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/ShaneMcGovernIE/relearn_moves",
     "releasePage": "https://github.com/ShaneMcGovernIE/relearn_moves",
     "download": "https://github.com/Nexhas28/relearn_moves/releases/download/v1.7.0/relearn_moves-1.7.0.zip",
@@ -4872,7 +5303,8 @@
     "mirrorName": "mod--ShaneMcGovernIE-relearn_moves-1.7.0--relearn_moves-1.7.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--ShaneMcGovernIE-relearn_moves-1.7.0--relearn_moves-1.7.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "masterwebx@MULTI_SAVE_SLOTS",
@@ -4907,6 +5339,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/masterwebx/gen1recomp-multi-save-slots",
     "releasePage": "https://github.com/masterwebx/gen1recomp-multi-save-slots",
     "download": "https://github.com/masterwebx/gen1recomp-multi-save-slots/releases/download/v1.0.0/MULTI_SAVE_SLOTS-1.0.0.zip",
@@ -4914,7 +5349,8 @@
     "mirrorName": "mod--masterwebx-MULTI_SAVE_SLOTS-1.0.0--MULTI_SAVE_SLOTS-1.0.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--masterwebx-MULTI_SAVE_SLOTS-1.0.0--MULTI_SAVE_SLOTS-1.0.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "masterwebx@MUSIC_PLAYER",
@@ -4952,6 +5388,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/masterwebx/gen1recomp-music-player",
     "releasePage": "https://github.com/masterwebx/gen1recomp-music-player",
     "download": "https://github.com/masterwebx/gen1recomp-music-player/releases/download/v1.2.5/MUSIC_PLAYER-1.2.5.zip",
@@ -4959,7 +5398,8 @@
     "mirrorName": "mod--masterwebx-MUSIC_PLAYER-1.2.5--MUSIC_PLAYER-1.2.5.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--masterwebx-MUSIC_PLAYER-1.2.5--MUSIC_PLAYER-1.2.5.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Gawd Mode@cinnabar_experimental_lab",
@@ -4997,6 +5437,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/GawdMode/Mutant-Monster-Lab",
     "releasePage": "https://github.com/GawdMode/Mutant-Monster-Lab",
     "download": "https://github.com/GawdMode/Mutant-Monster-Lab/releases/download/v1.1.3/Mutant-Monster-Lab-v1.1.3-MissingNoIsolation.zip",
@@ -5004,7 +5447,8 @@
     "mirrorName": "mod--Gawd-Mode-cinnabar_experimental_lab-1.1.3--Mutant-Monster-Lab-v1.1.3-MissingNoIsolation.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Gawd-Mode-cinnabar_experimental_lab-1.1.3--Mutant-Monster-Lab-v1.1.3-MissingNoIsolation.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "ElvieBlooms@name_tags",
@@ -5043,6 +5487,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/ElvieBlooms/name_tags",
     "releasePage": "https://github.com/ElvieBlooms/name_tags",
     "download": "https://github.com/ElvieBlooms/name_tags/releases/download/v1.4.1/name_tags-1.4.1.zip",
@@ -5050,7 +5497,8 @@
     "mirrorName": "mod--ElvieBlooms-name_tags-1.4.1--name_tags-1.4.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--ElvieBlooms-name_tags-1.4.1--name_tags-1.4.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Gawd Mode@babycare_prototype",
@@ -5091,6 +5539,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/GawdMode/Neo-Nursery",
     "releasePage": "https://github.com/GawdMode/Neo-Nursery",
     "download": "https://github.com/GawdMode/Neo-Nursery/releases/download/v1.0.1/Neo-Nursery-v1.0.1.zip",
@@ -5098,7 +5549,8 @@
     "mirrorName": "mod--Gawd-Mode-babycare_prototype-1.0.1--Neo-Nursery-v1.0.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Gawd-Mode-babycare_prototype-1.0.1--Neo-Nursery-v1.0.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Dgray66@non-binary-mode",
@@ -5134,6 +5586,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/dburton95/non-binary-mode",
     "releasePage": "https://github.com/dburton95/non-binary-mode",
     "download": "https://github.com/dburton95/non-binary-mode/releases/download/2.0.2/non-binary-mode-2.0.2.zip",
@@ -5141,7 +5596,8 @@
     "mirrorName": "mod--Dgray66-non-binary-mode-2.0.2--non-binary-mode-2.0.2.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Dgray66-non-binary-mode-2.0.2--non-binary-mode-2.0.2.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Tooandorisu@norsk_bokmaal",
@@ -5176,6 +5632,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/Tooandorisu/Gen1-Recomp-Norwegian-Translate",
     "releasePage": "https://github.com/Tooandorisu/Gen1-Recomp-Norwegian-Translate",
     "download": "https://github.com/Tooandorisu/Gen1-Recomp-Norwegian-Translate/releases/download/1.0.48/Norsk-bokmal-v1.0.48.zip",
@@ -5183,7 +5642,8 @@
     "mirrorName": "mod--Tooandorisu-norsk_bokmaal-1.0.48--Norsk-bokmal-v1.0.48.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Tooandorisu-norsk_bokmaal-1.0.48--Norsk-bokmal-v1.0.48.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "ddagent@npc_bubbles",
@@ -5224,6 +5684,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/ddagent/gen1recomp-npc-bubbles",
     "releasePage": "https://github.com/ddagent/gen1recomp-npc-bubbles",
     "download": "https://github.com/ddagent/gen1recomp-npc-bubbles/releases/download/v2.3.12/npc_bubbles-2.3.12.zip",
@@ -5231,7 +5694,8 @@
     "mirrorName": "mod--ddagent-npc_bubbles-2.3.12--npc_bubbles-2.3.12.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--ddagent-npc_bubbles-2.3.12--npc_bubbles-2.3.12.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "TheRhysWyrill@instant_heal_pc_rest",
@@ -5267,6 +5731,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/TheRhysWyrill/instant_heal_pc_rest",
     "releasePage": "https://github.com/TheRhysWyrill/instant_heal_pc_rest",
     "download": "https://github.com/TheRhysWyrill/instant_heal_pc_rest/releases/download/v1.2.0/instant_heal_pc_rest.zip",
@@ -5274,7 +5741,52 @@
     "mirrorName": "mod--TheRhysWyrill-instant_heal_pc_rest-1.2.0--instant_heal_pc_rest.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--TheRhysWyrill-instant_heal_pc_rest-1.2.0--instant_heal_pc_rest.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
+  },
+  {
+    "id": "bryanthaboi@omega_random_competition",
+    "title": "OMEGA RANDOM COMPETITION",
+    "author": "bryanthaboi",
+    "summary": "Bois Club Randomizer as its own cartridge. One seed from your name and the clock, paired warps, and a speed ladder pinned to 1x or 2x.",
+    "version": "1.1.0",
+    "categories": [],
+    "tags": [
+      "randomizer",
+      "competition",
+      "seeded"
+    ],
+    "api": null,
+    "profile": null,
+    "permissions": [],
+    "dependencies": [],
+    "conflicts": [],
+    "license": "MIT",
+    "games": [
+      "red",
+      "blue",
+      "yellow",
+      "gold",
+      "silver",
+      "crystal",
+      "firered",
+      "leafgreen",
+      "ruby",
+      "sapphire",
+      "emerald"
+    ],
+    "apps": [
+      "gen1recomp"
+    ],
+    "repo": "https://github.com/bryanthaboi/omega-random-competition",
+    "releasePage": "https://github.com/bryanthaboi/omega-random-competition",
+    "download": "https://github.com/bryanthaboi/omega-random-competition/releases/download/v1.1.0/omega_random_competition-1.1.0.g1rcart",
+    "size": 332064,
+    "mirrorName": "mod--bryanthaboi-omega_random_competition-1.1.0--omega_random_competition-1.1.0.g1rcart",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--bryanthaboi-omega_random_competition-1.1.0--omega_random_competition-1.1.0.g1rcart",
+    "kind": "cart",
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Gamecorner_033@overworld_encounters",
@@ -5308,6 +5820,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/gamecorner-033/Gen1PC-OverworldEncounters",
     "releasePage": "https://github.com/gamecorner-033/Gen1PC-OverworldEncounters",
     "download": null,
@@ -5315,7 +5830,8 @@
     "mirrorName": "mod--Gamecorner_033-overworld_encounters-0.0.7--overworld_encounters-0.0.7.zip",
     "mirror": null,
     "kind": "mod",
-    "available": false
+    "available": false,
+    "catalogSource": "gen1"
   },
   {
     "id": "CapnJames95@frlg_qol_party_items",
@@ -5352,6 +5868,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "releasePage": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "download": "https://github.com/CapnJames95/gen1recomp-mod-releases/releases/download/v1.0.0/frlg_qol_party_items-0.1.1.zip",
@@ -5359,7 +5878,8 @@
     "mirrorName": "mod--CapnJames95-frlg_qol_party_items-0.1.1--frlg_qol_party_items-0.1.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--CapnJames95-frlg_qol_party_items-0.1.1--frlg_qol_party_items-0.1.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "CapnJames95@frlg_qol_party_reminder",
@@ -5396,6 +5916,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "releasePage": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "download": "https://github.com/CapnJames95/gen1recomp-mod-releases/releases/download/v1.0.0/frlg_qol_party_reminder-0.1.1.zip",
@@ -5403,7 +5926,8 @@
     "mirrorName": "mod--CapnJames95-frlg_qol_party_reminder-0.1.1--frlg_qol_party_reminder-0.1.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--CapnJames95-frlg_qol_party_reminder-0.1.1--frlg_qol_party_reminder-0.1.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "CapnJames95@frlg_qol_party_nickname",
@@ -5440,6 +5964,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "releasePage": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "download": "https://github.com/CapnJames95/gen1recomp-mod-releases/releases/download/v1.0.0/frlg_qol_party_nickname-0.2.0.zip",
@@ -5447,7 +5974,8 @@
     "mirrorName": "mod--CapnJames95-frlg_qol_party_nickname-0.2.0--frlg_qol_party_nickname-0.2.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--CapnJames95-frlg_qol_party_nickname-0.2.0--frlg_qol_party_nickname-0.2.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Gawd Mode@lavender_spirit_wardens",
@@ -5488,6 +6016,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/GawdMode/PhasmoPokea",
     "releasePage": "https://github.com/GawdMode/PhasmoPokea",
     "download": "https://github.com/GawdMode/PhasmoPokea/releases/download/v1.1.2/PhasmoPokea-v1.1.2-HIGHLANDER-COMPAT.zip",
@@ -5495,7 +6026,8 @@
     "mirrorName": "mod--Gawd-Mode-lavender_spirit_wardens-1.1.2--PhasmoPokea-v1.1.2-HIGHLANDER-COMPAT.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Gawd-Mode-lavender_spirit_wardens-1.1.2--PhasmoPokea-v1.1.2-HIGHLANDER-COMPAT.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "twgrodd@pikachu_true_potential",
@@ -5530,6 +6062,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/twgrodd/G1R-Deluxe_Yellow_mod_Pikachu-True-Potential",
     "releasePage": "https://github.com/twgrodd/G1R-Deluxe_Yellow_mod_Pikachu-True-Potential",
     "download": "https://github.com/twgrodd/G1R-Deluxe_Yellow_mod_Pikachu-True-Potential/releases/download/v1.0.3/pikachu_true_potential-1.0.3.zip",
@@ -5537,7 +6072,8 @@
     "mirrorName": "mod--twgrodd-pikachu_true_potential-1.0.3--pikachu_true_potential-1.0.3.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--twgrodd-pikachu_true_potential-1.0.3--pikachu_true_potential-1.0.3.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "eduardocalafell@player_sprite_flip",
@@ -5577,6 +6113,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/eduardocalafell/gen1recomp-player-sprite-flip",
     "releasePage": "https://github.com/eduardocalafell/gen1recomp-player-sprite-flip",
     "download": "https://github.com/eduardocalafell/gen1recomp-player-sprite-flip/releases/download/v0.1.0/player_sprite_flip-0.1.0.zip",
@@ -5584,7 +6123,8 @@
     "mirrorName": "mod--eduardocalafell-player_sprite_flip-0.1.0--player_sprite_flip-0.1.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--eduardocalafell-player_sprite_flip-0.1.0--player_sprite_flip-0.1.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Code-Grub@pokebag_plus",
@@ -5624,6 +6164,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/Code-Grub/pokebag-plus",
     "releasePage": "https://github.com/Code-Grub/pokebag-plus",
     "download": "https://github.com/Code-Grub/pokebag-plus/releases/download/v0.5.0/pokebag_plus-0.5.0.zip",
@@ -5631,7 +6174,8 @@
     "mirrorName": "mod--Code-Grub-pokebag_plus-0.5.0--pokebag_plus-0.5.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Code-Grub-pokebag_plus-0.5.0--pokebag_plus-0.5.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Mister Miracle@pokeball_colors",
@@ -5672,6 +6216,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/mistermiracle3036/Pokeball-Colors",
     "releasePage": "https://github.com/mistermiracle3036/Pokeball-Colors",
     "download": "https://github.com/mistermiracle3036/Pokeball-Colors/releases/download/v0.1.73/pokeball_colors-0.1.73.zip",
@@ -5679,7 +6226,8 @@
     "mirrorName": "mod--Mister-Miracle-pokeball_colors-0.1.73--pokeball_colors-0.1.73.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Mister-Miracle-pokeball_colors-0.1.73--pokeball_colors-0.1.73.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "CapnJames95@pokemon-services",
@@ -5715,6 +6263,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "releasePage": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "download": "https://github.com/CapnJames95/gen1recomp-mod-releases/releases/download/v1.0.0/pokemon-services-0.1.3.zip",
@@ -5722,7 +6273,8 @@
     "mirrorName": "mod--CapnJames95-pokemon-services-0.1.3--pokemon-services-0.1.3.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--CapnJames95-pokemon-services-0.1.3--pokemon-services-0.1.3.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Mister Miracle@snag_quest",
@@ -5762,6 +6314,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/mistermiracle3036/Pokemon-Snag",
     "releasePage": "https://github.com/mistermiracle3036/Pokemon-Snag",
     "download": "https://github.com/mistermiracle3036/Pokemon-Snag/releases/download/v0.15.24/snag_quest-0.15.24.zip",
@@ -5769,7 +6324,8 @@
     "mirrorName": "mod--Mister-Miracle-snag_quest-0.15.24--snag_quest-0.15.24.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Mister-Miracle-snag_quest-0.15.24--snag_quest-0.15.24.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Gamecorner_033@PokePCFollowers_VoxelMerge",
@@ -5803,6 +6359,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/gamecorner-033/PokePCFollowers",
     "releasePage": "https://github.com/gamecorner-033/PokePCFollowers",
     "download": null,
@@ -5810,7 +6369,8 @@
     "mirrorName": "mod--Gamecorner_033-PokePCFollowers_VoxelMerge-0.5.1--PokePCFollowers_VoxelMerge-0.5.1.zip",
     "mirror": null,
     "kind": "mod",
-    "available": false
+    "available": false,
+    "catalogSource": "gen1"
   },
   {
     "id": "Gawd Mode@pokemon_survival",
@@ -5851,6 +6411,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/GawdMode/PokeSurvive",
     "releasePage": "https://github.com/GawdMode/PokeSurvive",
     "download": "https://github.com/GawdMode/PokeSurvive/releases/download/v2.1.5.3/PokeSurvive-v2.1.5.3-Delvers-Unique-Species-DEV.zip",
@@ -5858,7 +6421,8 @@
     "mirrorName": "mod--Gawd-Mode-pokemon_survival-2.1.5--PokeSurvive-v2.1.5.3-Delvers-Unique-Species-DEV.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Gawd-Mode-pokemon_survival-2.1.5--PokeSurvive-v2.1.5.3-Delvers-Unique-Species-DEV.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "mresnick67@pokewalker",
@@ -5897,6 +6461,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/mresnick67/Gen1ReComp-Pokewalker",
     "releasePage": "https://github.com/mresnick67/Gen1ReComp-Pokewalker",
     "download": "https://github.com/mresnick67/Gen1ReComp-Pokewalker/releases/download/v1.2.0/pokewalker-1.2.0.zip",
@@ -5904,7 +6471,8 @@
     "mirrorName": "mod--mresnick67-pokewalker-1.2.0--pokewalker-1.2.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--mresnick67-pokewalker-1.2.0--pokewalker-1.2.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "CurlyG004@PORYGONAL_OVERWORLD_CHARACTERS",
@@ -5942,6 +6510,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/CurlyG004/porygonal-overworld-characters",
     "releasePage": "https://github.com/CurlyG004/porygonal-overworld-characters",
     "download": "https://github.com/CurlyG004/porygonal-overworld-characters/releases/download/v0.6.5/PORYGONAL_OVERWORLD_CHARACTERS-0.6.5.zip",
@@ -5949,7 +6520,8 @@
     "mirrorName": "mod--CurlyG004-PORYGONAL_OVERWORLD_CHARACTERS-0.6.5--PORYGONAL_OVERWORLD_CHARACTERS-0.6.5.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--CurlyG004-PORYGONAL_OVERWORLD_CHARACTERS-0.6.5--PORYGONAL_OVERWORLD_CHARACTERS-0.6.5.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "ShaneMcGovernIE@potato_voxel",
@@ -5994,6 +6566,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/ShaneMcGovernIE/potato_voxel",
     "releasePage": "https://github.com/ShaneMcGovernIE/potato_voxel",
     "download": "https://github.com/Nexhas28/potato_voxel/releases/download/v1.9.6/potato_voxel-1.9.6.zip",
@@ -6001,7 +6576,8 @@
     "mirrorName": "mod--ShaneMcGovernIE-potato_voxel-1.9.6--potato_voxel-1.9.6.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--ShaneMcGovernIE-potato_voxel-1.9.6--potato_voxel-1.9.6.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "CapnJames95@frlg-qol-suite",
@@ -6076,6 +6652,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/CapnJames95/gen1recomp-qol-suite",
     "releasePage": "https://github.com/CapnJames95/gen1recomp-qol-suite",
     "download": "https://github.com/CapnJames95/gen1recomp-qol-suite/releases/download/v0.3.16/frlg-qol-suite-0.3.16.zip",
@@ -6083,7 +6662,8 @@
     "mirrorName": "mod--CapnJames95-frlg-qol-suite-0.3.16--frlg-qol-suite-0.3.16.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--CapnJames95-frlg-qol-suite-0.3.16--frlg-qol-suite-0.3.16.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "ShaneMcGovernIE@qol_toggles",
@@ -6120,6 +6700,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/ShaneMcGovernIE/qol_toggles",
     "releasePage": "https://github.com/ShaneMcGovernIE/qol_toggles",
     "download": "https://github.com/Nexhas28/qol_toggles/releases/download/v1.31.1/qol_toggles-1.31.1.zip",
@@ -6127,7 +6710,8 @@
     "mirrorName": "mod--ShaneMcGovernIE-qol_toggles-1.31.1--qol_toggles-1.31.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--ShaneMcGovernIE-qol_toggles-1.31.1--qol_toggles-1.31.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "unxpected-uxp@quality_of_life",
@@ -6163,6 +6747,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/unxpected-uxp/pokemon-gen1-recomp-mod-qol",
     "releasePage": "https://github.com/unxpected-uxp/pokemon-gen1-recomp-mod-qol",
     "download": "https://github.com/unxpected-uxp/pokemon-gen1-recomp-mod-qol/releases/download/v1.3.0/quality_of_life-1.3.0.zip",
@@ -6170,7 +6757,8 @@
     "mirrorName": "mod--unxpected-uxp-quality_of_life-1.3.0--quality_of_life-1.3.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--unxpected-uxp-quality_of_life-1.3.0--quality_of_life-1.3.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "TanukiTooks@quest_menu",
@@ -6205,6 +6793,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/TanukiTooks/Quest-Menu",
     "releasePage": "https://github.com/TanukiTooks/Quest-Menu",
     "download": "https://github.com/TanukiTooks/Quest-Menu/releases/download/v1.1.0/QuestMenu-1.1.0.zip",
@@ -6212,7 +6803,8 @@
     "mirrorName": "mod--TanukiTooks-quest_menu-1.1.0--QuestMenu-1.1.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--TanukiTooks-quest_menu-1.1.0--QuestMenu-1.1.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "CapnJames95@quick-heal-party",
@@ -6249,6 +6841,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "releasePage": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "download": "https://github.com/CapnJames95/gen1recomp-mod-releases/releases/download/v1.0.0/quick-heal-party-0.1.0.zip",
@@ -6256,7 +6851,8 @@
     "mirrorName": "mod--CapnJames95-quick-heal-party-0.1.0--quick-heal-party-0.1.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--CapnJames95-quick-heal-party-0.1.0--quick-heal-party-0.1.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "CapnJames95@frlg_qol_quick_save_prompt",
@@ -6293,6 +6889,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "releasePage": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "download": "https://github.com/CapnJames95/gen1recomp-mod-releases/releases/download/v1.0.0/frlg_qol_quick_save_prompt-0.1.1.zip",
@@ -6300,7 +6899,8 @@
     "mirrorName": "mod--CapnJames95-frlg_qol_quick_save_prompt-0.1.1--frlg_qol_quick_save_prompt-0.1.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--CapnJames95-frlg_qol_quick_save_prompt-0.1.1--frlg_qol_quick_save_prompt-0.1.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "CapnJames95@frlg_qol_quiet_exp",
@@ -6337,6 +6937,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "releasePage": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "download": "https://github.com/CapnJames95/gen1recomp-mod-releases/releases/download/v1.0.0/frlg_qol_quiet_exp-0.1.0.zip",
@@ -6344,7 +6947,8 @@
     "mirrorName": "mod--CapnJames95-frlg_qol_quiet_exp-0.1.0--frlg_qol_quiet_exp-0.1.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--CapnJames95-frlg_qol_quiet_exp-0.1.0--frlg_qol_quiet_exp-0.1.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "ciddmandude@pokemon_randomizer",
@@ -6379,6 +6983,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/ciddmandude/PokemonRecompRandomizer",
     "releasePage": "https://github.com/ciddmandude/PokemonRecompRandomizer",
     "download": "https://github.com/ciddmandude/PokemonRecompRandomizer/releases/download/v0.46.4/pokemon_randomizer-0.46.4.zip",
@@ -6386,7 +6993,8 @@
     "mirrorName": "mod--ciddmandude-pokemon_randomizer-0.46.4--pokemon_randomizer-0.46.4.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--ciddmandude-pokemon_randomizer-0.46.4--pokemon_randomizer-0.46.4.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Razor1993@FLYING_OVERHAUL",
@@ -6428,6 +7036,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/Razor1993-Real/FlyingOverhaul",
     "releasePage": "https://github.com/Razor1993-Real/FlyingOverhaul",
     "download": "https://github.com/Razor1993-Real/FlyingOverhaul/releases/download/v1.2.1/FLYING_OVERHAUL-1.2.1.zip",
@@ -6435,7 +7046,8 @@
     "mirrorName": "mod--Razor1993-FLYING_OVERHAUL-1.2.1--FLYING_OVERHAUL-1.2.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Razor1993-FLYING_OVERHAUL-1.2.1--FLYING_OVERHAUL-1.2.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "alamops@rby_mmo",
@@ -6479,6 +7091,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/alamops/RBYMMOMod",
     "releasePage": "https://github.com/alamops/RBYMMOMod",
     "download": "https://github.com/alamops/RBYMMOMod/releases/download/v1.4.20/rby_mmo-1.4.20.zip",
@@ -6486,7 +7101,8 @@
     "mirrorName": "mod--alamops-rby_mmo-1.4.20--rby_mmo-1.4.20.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--alamops-rby_mmo-1.4.20--rby_mmo-1.4.20.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "ElvieBlooms@recomp_achievements",
@@ -6530,6 +7146,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/ElvieBlooms/recomp_achievements",
     "releasePage": "https://github.com/ElvieBlooms/recomp_achievements",
     "download": "https://github.com/ElvieBlooms/recomp_achievements/releases/download/v2.9.1/recomp_achievements-2.9.1.zip",
@@ -6537,7 +7156,8 @@
     "mirrorName": "mod--ElvieBlooms-recomp_achievements-2.9.1--recomp_achievements-2.9.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--ElvieBlooms-recomp_achievements-2.9.1--recomp_achievements-2.9.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "ElvieBlooms@recomp_achievements_online",
@@ -6579,6 +7199,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/ElvieBlooms/recomp_achievements",
     "releasePage": "https://github.com/ElvieBlooms/recomp_achievements",
     "download": "https://github.com/ElvieBlooms/recomp_achievements/releases/download/v2.9.1/recomp_achievements_online-2.9.1.zip",
@@ -6586,7 +7209,8 @@
     "mirrorName": "mod--ElvieBlooms-recomp_achievements_online-2.9.1--recomp_achievements_online-2.9.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--ElvieBlooms-recomp_achievements_online-2.9.1--recomp_achievements_online-2.9.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Sedatb23@recomp_cartographer",
@@ -6617,6 +7241,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/Sedatb23/recomp_cartographer",
     "releasePage": "https://github.com/Sedatb23/recomp_cartographer",
     "download": "https://github.com/Sedatb23/recomp_cartographer/releases/download/v0.2.0/recomp_cartographer-0.2.0.zip",
@@ -6624,7 +7251,8 @@
     "mirrorName": "mod--Sedatb23-recomp_cartographer-0.2.0--recomp_cartographer-0.2.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Sedatb23-recomp_cartographer-0.2.0--recomp_cartographer-0.2.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "CapnJames95@frlg_qol_repel_reuse",
@@ -6661,6 +7289,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "releasePage": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "download": "https://github.com/CapnJames95/gen1recomp-mod-releases/releases/download/v1.0.0/frlg_qol_repel_reuse-0.1.1.zip",
@@ -6668,7 +7299,8 @@
     "mirrorName": "mod--CapnJames95-frlg_qol_repel_reuse-0.1.1--frlg_qol_repel_reuse-0.1.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--CapnJames95-frlg_qol_repel_reuse-0.1.1--frlg_qol_repel_reuse-0.1.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "CapnJames95@frlg_qol_reusable_tms",
@@ -6705,6 +7337,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "releasePage": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "download": "https://github.com/CapnJames95/gen1recomp-mod-releases/releases/download/v1.0.0/frlg_qol_reusable_tms-0.1.1.zip",
@@ -6712,7 +7347,8 @@
     "mirrorName": "mod--CapnJames95-frlg_qol_reusable_tms-0.1.1--frlg_qol_reusable_tms-0.1.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--CapnJames95-frlg_qol_reusable_tms-0.1.1--frlg_qol_reusable_tms-0.1.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Mister Miracle@kanto_ribbons",
@@ -6752,6 +7388,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/mistermiracle3036/Ribbons",
     "releasePage": "https://github.com/mistermiracle3036/Ribbons",
     "download": "https://github.com/mistermiracle3036/Ribbons/releases/download/v0.24.1/kanto_ribbons-0.24.1.zip",
@@ -6759,7 +7398,8 @@
     "mirrorName": "mod--Mister-Miracle-kanto_ribbons-0.24.1--kanto_ribbons-0.24.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Mister-Miracle-kanto_ribbons-0.24.1--kanto_ribbons-0.24.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "masterwebx@RUN_MODE",
@@ -6797,6 +7437,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/masterwebx/gen1recomp-run-mode",
     "releasePage": "https://github.com/masterwebx/gen1recomp-run-mode",
     "download": "https://github.com/masterwebx/gen1recomp-run-mode/releases/download/v1.2.0/RUN_MODE-1.2.0.zip",
@@ -6804,7 +7447,8 @@
     "mirrorName": "mod--masterwebx-RUN_MODE-1.2.0--RUN_MODE-1.2.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--masterwebx-RUN_MODE-1.2.0--RUN_MODE-1.2.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "CapnJames95@frlg_qol_running_start",
@@ -6841,6 +7485,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "releasePage": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "download": "https://github.com/CapnJames95/gen1recomp-mod-releases/releases/download/v1.0.0/frlg_qol_running_start-0.1.1.zip",
@@ -6848,7 +7495,8 @@
     "mirrorName": "mod--CapnJames95-frlg_qol_running_start-0.1.1--frlg_qol_running_start-0.1.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--CapnJames95-frlg_qol_running_start-0.1.1--frlg_qol_running_start-0.1.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "MadeinTaly@running_shoes",
@@ -6886,6 +7534,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/MadeinTaly/gen1recomp-running-shoes",
     "releasePage": "https://github.com/MadeinTaly/gen1recomp-running-shoes",
     "download": "https://github.com/MadeinTaly/gen1recomp-running-shoes/releases/download/v1.11.1/running_shoes-1.11.1.zip",
@@ -6893,7 +7544,8 @@
     "mirrorName": "mod--MadeinTaly-running_shoes-1.11.1--running_shoes-1.11.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MadeinTaly-running_shoes-1.11.1--running_shoes-1.11.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Gawd Mode@safari_derby",
@@ -6936,6 +7588,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/GawdMode/Safari-Derby",
     "releasePage": "https://github.com/GawdMode/Safari-Derby",
     "download": "https://github.com/GawdMode/Safari-Derby/releases/download/v1.2.1/Safari-Derby-v1.2.1-fixed.zip",
@@ -6943,7 +7598,8 @@
     "mirrorName": "mod--Gawd-Mode-safari_derby-1.2.1--Safari-Derby-v1.2.1-fixed.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Gawd-Mode-safari_derby-1.2.1--Safari-Derby-v1.2.1-fixed.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "MaxTomahawk@savestates",
@@ -6983,6 +7639,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/MaxTomahawk/gen1recomp-savestates",
     "releasePage": "https://github.com/MaxTomahawk/gen1recomp-savestates",
     "download": "https://github.com/MaxTomahawk/gen1recomp-savestates/releases/download/v0.1.0/savestates-0.1.0.zip",
@@ -6990,7 +7649,8 @@
     "mirrorName": "mod--MaxTomahawk-savestates-0.1.0--savestates-0.1.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MaxTomahawk-savestates-0.1.0--savestates-0.1.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "tebwritescode@savesync",
@@ -7034,6 +7694,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/tebwritescode/savesync",
     "releasePage": "https://github.com/tebwritescode/savesync",
     "download": "https://github.com/tebwritescode/savesync/releases/download/v2.2.0/savesync-2.2.0.zip",
@@ -7041,7 +7704,8 @@
     "mirrorName": "mod--tebwritescode-savesync-2.2.0--savesync-2.2.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--tebwritescode-savesync-2.2.0--savesync-2.2.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "AlfonsPistoletti@second_screen_companion",
@@ -7082,6 +7746,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/AlfonsPistoletti/gen1recomp-mod-second-screen-companion",
     "releasePage": "https://github.com/AlfonsPistoletti/gen1recomp-mod-second-screen-companion",
     "download": "https://github.com/AlfonsPistoletti/gen1recomp-mod-second-screen-companion/releases/download/v1.1.0/second_screen_companion-1.1.0.zip",
@@ -7089,7 +7756,8 @@
     "mirrorName": "mod--AlfonsPistoletti-second_screen_companion-1.1.0--second_screen_companion-1.1.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--AlfonsPistoletti-second_screen_companion-1.1.0--second_screen_companion-1.1.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "CapnJames95@shiny_hunter",
@@ -7130,6 +7798,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/CapnJames95/gen1recomp-shiny-hunter",
     "releasePage": "https://github.com/CapnJames95/gen1recomp-shiny-hunter",
     "download": "https://github.com/CapnJames95/gen1recomp-shiny-hunter/releases/download/v0.3.7/shiny-hunter-0.3.7.zip",
@@ -7137,7 +7808,8 @@
     "mirrorName": "mod--CapnJames95-shiny_hunter-0.3.7--shiny-hunter-0.3.7.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--CapnJames95-shiny_hunter-0.3.7--shiny-hunter-0.3.7.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "masterwebx@SHINY_POKEMON",
@@ -7175,6 +7847,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/masterwebx/gen1recomp-shiny-pokemon",
     "releasePage": "https://github.com/masterwebx/gen1recomp-shiny-pokemon",
     "download": "https://github.com/masterwebx/gen1recomp-shiny-pokemon/releases/download/v1.0.1/SHINY_POKEMON-1.0.1.zip",
@@ -7182,7 +7857,8 @@
     "mirrorName": "mod--masterwebx-SHINY_POKEMON-1.0.1--SHINY_POKEMON-1.0.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--masterwebx-SHINY_POKEMON-1.0.1--SHINY_POKEMON-1.0.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Satori7Kensho@shiny_starters_gifts",
@@ -7226,6 +7902,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/Satori7Kensho/gen1recomp-shiny-starters-gifts",
     "releasePage": "https://github.com/Satori7Kensho/gen1recomp-shiny-starters-gifts",
     "download": "https://github.com/Satori7Kensho/gen1recomp-shiny-starters-gifts/releases/download/v1.6.3/shiny_starters_gifts-1.6.3.zip",
@@ -7233,7 +7912,8 @@
     "mirrorName": "mod--Satori7Kensho-shiny_starters_gifts-1.6.3--shiny_starters_gifts-1.6.3.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Satori7Kensho-shiny_starters_gifts-1.6.3--shiny_starters_gifts-1.6.3.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "CapnJames95@frlg_qol_shop_count",
@@ -7270,6 +7950,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "releasePage": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "download": "https://github.com/CapnJames95/gen1recomp-mod-releases/releases/download/v1.0.0/frlg_qol_shop_count-0.2.0.zip",
@@ -7277,7 +7960,8 @@
     "mirrorName": "mod--CapnJames95-frlg_qol_shop_count-0.2.0--frlg_qol_shop_count-0.2.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--CapnJames95-frlg_qol_shop_count-0.2.0--frlg_qol_shop_count-0.2.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Nezara@silphscope_network",
@@ -7318,6 +8002,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/Nezara/silph-scope-network",
     "releasePage": "https://github.com/Nezara/silph-scope-network",
     "download": "https://github.com/Nezara/silph-scope-network/releases/download/v0.15.0/silphscope_network-0.15.0.zip",
@@ -7325,7 +8012,8 @@
     "mirrorName": "mod--Nezara-silphscope_network-0.15.0--silphscope_network-0.15.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Nezara-silphscope_network-0.15.0--silphscope_network-0.15.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "AshJam@silphnet",
@@ -7364,6 +8052,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/AshJamB/SilphNet",
     "releasePage": "https://github.com/AshJamB/SilphNet",
     "download": "https://github.com/AshJamB/SilphNet/releases/download/v1.18.0/silphnet-1.18.0.zip",
@@ -7371,7 +8062,8 @@
     "mirrorName": "mod--AshJam-silphnet-1.18.0--silphnet-1.18.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--AshJam-silphnet-1.18.0--silphnet-1.18.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Yukita Mayako@simple_girl",
@@ -7407,6 +8099,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/Yukitty/gen1mod-simple_girl",
     "releasePage": "https://github.com/Yukitty/gen1mod-simple_girl",
     "download": "https://github.com/Yukitty/gen1mod-simple_girl/releases/download/v1.0.0/simple_girl-1.0.0.zip",
@@ -7414,7 +8109,8 @@
     "mirrorName": "mod--Yukita-Mayako-simple_girl-1.0.0--simple_girl-1.0.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Yukita-Mayako-simple_girl-1.0.0--simple_girl-1.0.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Gym Leader Matt@solo_run_modpack",
@@ -7456,6 +8152,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/GymLeaderMatt/Solo_Run_Modpack_Gen1_Recomp",
     "releasePage": "https://github.com/GymLeaderMatt/Solo_Run_Modpack_Gen1_Recomp",
     "download": null,
@@ -7463,7 +8162,8 @@
     "mirrorName": "mod--Gym-Leader-Matt-solo_run_modpack-2.0.2--solo_run_modpack-2.0.2.zip",
     "mirror": null,
     "kind": "mod",
-    "available": false
+    "available": false,
+    "catalogSource": "gen1"
   },
   {
     "id": "CapnJames95@frlg_qol_bag_sort",
@@ -7500,6 +8200,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "releasePage": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "download": "https://github.com/CapnJames95/gen1recomp-mod-releases/releases/download/v1.0.0/frlg_qol_bag_sort-0.1.1.zip",
@@ -7507,7 +8210,8 @@
     "mirrorName": "mod--CapnJames95-frlg_qol_bag_sort-0.1.1--frlg_qol_bag_sort-0.1.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--CapnJames95-frlg_qol_bag_sort-0.1.1--frlg_qol_bag_sort-0.1.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Tonedawg1@speed_flash",
@@ -7541,6 +8245,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/Tonedawg1/gen1recomp-simple-speed-indicator-",
     "releasePage": "https://github.com/Tonedawg1/gen1recomp-simple-speed-indicator-",
     "download": "https://github.com/Tonedawg1/gen1recomp-simple-speed-indicator-/releases/download/v1.1.2/speed_flash-1.1.2.zip",
@@ -7548,7 +8255,8 @@
     "mirrorName": "mod--Tonedawg1-speed_flash-1.1.2--speed_flash-1.1.2.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Tonedawg1-speed_flash-1.1.2--speed_flash-1.1.2.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "ShaneMcGovernIE@surround_audio",
@@ -7586,6 +8294,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/ShaneMcGovernIE/surround-audio",
     "releasePage": "https://github.com/ShaneMcGovernIE/surround-audio",
     "download": "https://github.com/Nexhas28/surround-audio/releases/download/v1.7.0/surround_audio-1.7.0.zip",
@@ -7593,7 +8304,8 @@
     "mirrorName": "mod--ShaneMcGovernIE-surround_audio-1.7.0--surround_audio-1.7.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--ShaneMcGovernIE-surround_audio-1.7.0--surround_audio-1.7.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "CapnJames95@summary-ivs",
@@ -7630,6 +8342,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "releasePage": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "download": "https://github.com/CapnJames95/gen1recomp-mod-releases/releases/download/v1.0.0/summary-ivs-0.1.0.zip",
@@ -7637,7 +8352,8 @@
     "mirrorName": "mod--CapnJames95-summary-ivs-0.1.0--summary-ivs-0.1.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--CapnJames95-summary-ivs-0.1.0--summary-ivs-0.1.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "allanrmartins@SWITCH_ADVISOR",
@@ -7677,6 +8393,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/allanrmartins/gen1recomp-switch-advisor",
     "releasePage": "https://github.com/allanrmartins/gen1recomp-switch-advisor",
     "download": "https://github.com/allanrmartins/gen1recomp-switch-advisor/releases/download/v1.0.0/SWITCH_ADVISOR-1.0.0.zip",
@@ -7684,7 +8403,8 @@
     "mirrorName": "mod--allanrmartins-SWITCH_ADVISOR-1.0.0--SWITCH_ADVISOR-1.0.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--allanrmartins-SWITCH_ADVISOR-1.0.0--SWITCH_ADVISOR-1.0.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "BrenoBertucci@TERRARIUM",
@@ -7726,6 +8446,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/BrenoBertucci/Terrarium",
     "releasePage": "https://github.com/BrenoBertucci/Terrarium",
     "download": "https://github.com/BrenoBertucci/Terrarium/releases/download/v1.30.1/TERRARIUM-1.30.1.zip",
@@ -7733,7 +8456,8 @@
     "mirrorName": "mod--BrenoBertucci-TERRARIUM-1.30.1--TERRARIUM-1.30.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--BrenoBertucci-TERRARIUM-1.30.1--TERRARIUM-1.30.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Tonedawg1@tm_hm_names",
@@ -7769,6 +8493,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/Tonedawg1/gen1recomp-tm-hm-names",
     "releasePage": "https://github.com/Tonedawg1/gen1recomp-tm-hm-names",
     "download": "https://github.com/Tonedawg1/gen1recomp-tm-hm-names/releases/download/1.2.0/tm_hm_names-1.2.0.zip",
@@ -7776,7 +8503,8 @@
     "mirrorName": "mod--Tonedawg1-tm_hm_names-1.2.0--tm_hm_names-1.2.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Tonedawg1-tm_hm_names-1.2.0--tm_hm_names-1.2.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Mister Miracle@kanto_balls",
@@ -7816,6 +8544,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/mistermiracle3036/Too-Many-Balls",
     "releasePage": "https://github.com/mistermiracle3036/Too-Many-Balls",
     "download": "https://github.com/mistermiracle3036/Too-Many-Balls/releases/download/v0.8.8/kanto_balls-0.8.8.zip",
@@ -7823,7 +8554,8 @@
     "mirrorName": "mod--Mister-Miracle-kanto_balls-0.8.8--kanto_balls-0.8.8.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Mister-Miracle-kanto_balls-0.8.8--kanto_balls-0.8.8.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "CapnJames95@frlg_qol_map_services",
@@ -7860,6 +8592,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "releasePage": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "download": "https://github.com/CapnJames95/gen1recomp-mod-releases/releases/download/v1.0.0/frlg_qol_map_services-0.1.1.zip",
@@ -7867,7 +8602,8 @@
     "mirrorName": "mod--CapnJames95-frlg_qol_map_services-0.1.1--frlg_qol_map_services-0.1.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--CapnJames95-frlg_qol_map_services-0.1.1--frlg_qol_map_services-0.1.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "jherediagu@traduccion_es",
@@ -7907,6 +8643,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/jherediagu/traduccion_es",
     "releasePage": "https://github.com/jherediagu/traduccion_es",
     "download": "https://github.com/jherediagu/traduccion_es/releases/download/v0.2.0/traduccion_es-0.2.0.zip",
@@ -7914,7 +8653,8 @@
     "mirrorName": "mod--jherediagu-traduccion_es-0.2.0--traduccion_es-0.2.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--jherediagu-traduccion_es-0.2.0--traduccion_es-0.2.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "MrJoufflu@translation-qc",
@@ -7951,6 +8691,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/git-mrjoufflu/pokemon-gen1-recomp-mod-FRQC",
     "releasePage": "https://github.com/git-mrjoufflu/pokemon-gen1-recomp-mod-FRQC",
     "download": "https://github.com/git-mrjoufflu/pokemon-gen1-recomp-mod-FRQC/releases/download/v1.0.16/translation-qc-1.0.16.zip",
@@ -7958,7 +8701,8 @@
     "mirrorName": "mod--MrJoufflu-translation-qc-1.0.16--translation-qc-1.0.16.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MrJoufflu-translation-qc-1.0.16--translation-qc-1.0.16.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "ShaneMcGovernIE@trainer_rematch",
@@ -7995,6 +8739,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/ShaneMcGovernIE/trainer_rematch",
     "releasePage": "https://github.com/ShaneMcGovernIE/trainer_rematch",
     "download": "https://github.com/Nexhas28/trainer_rematch/releases/download/v0.5.4/trainer_rematch-0.5.4.zip",
@@ -8002,7 +8749,8 @@
     "mirrorName": "mod--ShaneMcGovernIE-trainer_rematch-0.5.4--trainer_rematch-0.5.4.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--ShaneMcGovernIE-trainer_rematch-0.5.4--trainer_rematch-0.5.4.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "DarkwarePX@trainer_skins",
@@ -8036,6 +8784,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/DarkwarePX/Trainer-Skins",
     "releasePage": "https://github.com/DarkwarePX/Trainer-Skins",
     "download": "https://github.com/DarkwarePX/Trainer-Skins/releases/download/V0.2.0/trainer_skins-0.2.0.zip",
@@ -8043,7 +8794,8 @@
     "mirrorName": "mod--DarkwarePX-trainer_skins-0.2.0--trainer_skins-0.2.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--DarkwarePX-trainer_skins-0.2.0--trainer_skins-0.2.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "ElvieBlooms@trainer_talk",
@@ -8078,6 +8830,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/ElvieBlooms/trainer_talk",
     "releasePage": "https://github.com/ElvieBlooms/trainer_talk",
     "download": "https://github.com/ElvieBlooms/trainer_talk/releases/download/v0.5.5/trainer_talk-0.5.5.zip",
@@ -8085,7 +8840,8 @@
     "mirrorName": "mod--ElvieBlooms-trainer_talk-0.5.5--trainer_talk-0.5.5.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--ElvieBlooms-trainer_talk-0.5.5--trainer_talk-0.5.5.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "menyas@unique_menu_icons",
@@ -8124,6 +8880,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/menyas/unique-menu-icons",
     "releasePage": "https://github.com/menyas/unique-menu-icons",
     "download": "https://github.com/menyas/unique-menu-icons/releases/download/1.5.0/unique_menu_icons_1.5.0.zip",
@@ -8131,7 +8890,8 @@
     "mirrorName": "mod--menyas-unique_menu_icons-1.5.0--unique_menu_icons_1.5.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--menyas-unique_menu_icons-1.5.0--unique_menu_icons_1.5.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "goldenroddeptstore@untamed_advanced",
@@ -8162,6 +8922,9 @@
       "leafgreen",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/goldenroddeptstore/Untamed-Advanced",
     "releasePage": "https://github.com/goldenroddeptstore/Untamed-Advanced",
     "download": "https://github.com/goldenroddeptstore/Untamed-Advanced/releases/download/v1.0.2/untamed_advanced-1.0.2.zip",
@@ -8169,7 +8932,8 @@
     "mirrorName": "mod--goldenroddeptstore-untamed_advanced-1.0.2--untamed_advanced-1.0.2.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--goldenroddeptstore-untamed_advanced-1.0.2--untamed_advanced-1.0.2.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "ShaneMcGovernIE@useful_bag",
@@ -8207,6 +8971,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/ShaneMcGovernIE/useful-bag",
     "releasePage": "https://github.com/ShaneMcGovernIE/useful-bag",
     "download": "https://github.com/Nexhas28/useful-bag/releases/download/v2.6.4/useful_bag-2.6.4.zip",
@@ -8214,7 +8981,8 @@
     "mirrorName": "mod--ShaneMcGovernIE-useful_bag-2.6.4--useful_bag-2.6.4.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--ShaneMcGovernIE-useful_bag-2.6.4--useful_bag-2.6.4.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "ShaneMcGovernIE@useful_dex",
@@ -8252,6 +9020,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/ShaneMcGovernIE/useful_dex",
     "releasePage": "https://github.com/ShaneMcGovernIE/useful_dex",
     "download": "https://github.com/Nexhas28/useful_dex/releases/download/v1.3.0/useful_dex-1.3.0.zip",
@@ -8259,7 +9030,8 @@
     "mirrorName": "mod--ShaneMcGovernIE-useful_dex-1.3.0--useful_dex-1.3.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--ShaneMcGovernIE-useful_dex-1.3.0--useful_dex-1.3.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "ShaneMcGovernIE@useful_marts",
@@ -8298,6 +9070,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/ShaneMcGovernIE/useful-marts",
     "releasePage": "https://github.com/ShaneMcGovernIE/useful-marts",
     "download": "https://github.com/Nexhas28/useful-marts/releases/download/v1.1.0/useful_marts-1.1.0.zip",
@@ -8305,7 +9080,8 @@
     "mirrorName": "mod--ShaneMcGovernIE-useful_marts-1.1.0--useful_marts-1.1.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--ShaneMcGovernIE-useful_marts-1.1.0--useful_marts-1.1.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "ShaneMcGovernIE@useful_move_info",
@@ -8343,6 +9119,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/ShaneMcGovernIE/useful-move-info",
     "releasePage": "https://github.com/ShaneMcGovernIE/useful-move-info",
     "download": "https://github.com/Nexhas28/useful-move-info/releases/download/v1.4.0/useful_move_info-1.4.0.zip",
@@ -8350,7 +9129,8 @@
     "mirrorName": "mod--ShaneMcGovernIE-useful_move_info-1.4.0--useful_move_info-1.4.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--ShaneMcGovernIE-useful_move_info-1.4.0--useful_move_info-1.4.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "GiveScottPot@vanillaplus",
@@ -8394,6 +9174,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/GiveScottPot/Vanilla-",
     "releasePage": "https://github.com/GiveScottPot/Vanilla-",
     "download": "https://github.com/GiveScottPot/Vanilla-/releases/download/v1.4.0/VanillaPlus-v1.4.0.zip",
@@ -8401,7 +9184,8 @@
     "mirrorName": "mod--GiveScottPot-vanillaplus-1.4.0--VanillaPlus-v1.4.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--GiveScottPot-vanillaplus-1.4.0--VanillaPlus-v1.4.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "bryanthaboi@versaovermelha",
@@ -8436,6 +9220,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/bryanthaboi/versaovermelha",
     "releasePage": "https://github.com/bryanthaboi/versaovermelha",
     "download": "https://github.com/bryanthaboi/versaovermelha/releases/download/v0.2.5/versaovermelha-0.2.5.zip",
@@ -8443,7 +9230,8 @@
     "mirrorName": "mod--bryanthaboi-versaovermelha-0.2.5--versaovermelha-0.2.5.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--bryanthaboi-versaovermelha-0.2.5--versaovermelha-0.2.5.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Gawd Mode@viridian_forest_revitalization_dev57",
@@ -8484,6 +9272,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/GawdMode/Viridian-Vivarium",
     "releasePage": "https://github.com/GawdMode/Viridian-Vivarium",
     "download": "https://github.com/GawdMode/Viridian-Vivarium/releases/download/v1.0.0/Viridian-Vivarium-v1.0.0-GitHubUpdater.zip",
@@ -8491,7 +9282,8 @@
     "mirrorName": "mod--Gawd-Mode-viridian_forest_revitalization_dev57-1.0.0--Viridian-Vivarium-v1.0.0-GitHubUpdater.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Gawd-Mode-viridian_forest_revitalization_dev57-1.0.0--Viridian-Vivarium-v1.0.0-GitHubUpdater.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "DavidSchuchert@VOXEL_DEX",
@@ -8533,6 +9325,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/DavidSchuchert/gen1-voxel-dex",
     "releasePage": "https://github.com/DavidSchuchert/gen1-voxel-dex",
     "download": "https://github.com/DavidSchuchert/gen1-voxel-dex/releases/download/v1.0.0/VOXEL_DEX-1.0.0.zip",
@@ -8540,7 +9335,8 @@
     "mirrorName": "mod--DavidSchuchert-VOXEL_DEX-1.0.0--VOXEL_DEX-1.0.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--DavidSchuchert-VOXEL_DEX-1.0.0--VOXEL_DEX-1.0.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Tooandorisu@voxel_world_gen3",
@@ -8580,6 +9376,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/Tooandorisu/Voxel-Diorama",
     "releasePage": "https://github.com/Tooandorisu/Voxel-Diorama",
     "download": "https://github.com/Tooandorisu/Voxel-Diorama/releases/download/1.33.0/voxel_world_gen3.5.zip",
@@ -8587,7 +9386,8 @@
     "mirrorName": "mod--Tooandorisu-voxel_world_gen3-1.33.0--voxel_world_gen3.5.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Tooandorisu-voxel_world_gen3-1.33.0--voxel_world_gen3.5.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "CapnJames95@frlg_qol_vs_seeker_status",
@@ -8624,6 +9424,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "releasePage": "https://github.com/CapnJames95/gen1recomp-mod-releases",
     "download": "https://github.com/CapnJames95/gen1recomp-mod-releases/releases/download/v1.0.0/frlg_qol_vs_seeker_status-0.1.1.zip",
@@ -8631,7 +9434,8 @@
     "mirrorName": "mod--CapnJames95-frlg_qol_vs_seeker_status-0.1.1--frlg_qol_vs_seeker_status-0.1.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--CapnJames95-frlg_qol_vs_seeker_status-0.1.1--frlg_qol_vs_seeker_status-0.1.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "MyFriendDevBR@whos_that_trainer",
@@ -8676,6 +9480,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/MyFriendPKMN/whos-that-trainer",
     "releasePage": "https://github.com/MyFriendPKMN/whos-that-trainer",
     "download": "https://github.com/MyFriendPKMN/whos-that-trainer/releases/download/1.5.0/whos-that-trainer.zip",
@@ -8683,7 +9490,8 @@
     "mirrorName": "mod--MyFriendDevBR-whos_that_trainer-1.5.0--whos-that-trainer.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MyFriendDevBR-whos_that_trainer-1.5.0--whos-that-trainer.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "ShaneMcGovernIE@widescreen_battle_intro",
@@ -8720,6 +9528,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/ShaneMcGovernIE/gen1recomp-widescreen-battle-intro",
     "releasePage": "https://github.com/ShaneMcGovernIE/gen1recomp-widescreen-battle-intro",
     "download": "https://github.com/Nexhas28/gen1recomp-widescreen-battle-intro/releases/download/v1.6.0/widescreen_battle_intro-1.6.0.zip",
@@ -8727,7 +9538,106 @@
     "mirrorName": "mod--ShaneMcGovernIE-widescreen_battle_intro-1.6.0--widescreen_battle_intro-1.6.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--ShaneMcGovernIE-widescreen_battle_intro-1.6.0--widescreen_battle_intro-1.6.0.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
+  },
+  {
+    "id": "Wild@wild_crystal",
+    "title": "Wild Crystal",
+    "author": "Wild",
+    "summary": "Johto with everything the Gen1Wild suite learned on Kanto: both halves pinned whole, all 251 in one save without trading, and Time Capsule trading with Wild Green.",
+    "version": "1.26.0",
+    "categories": [],
+    "tags": [
+      "cart",
+      "bundle",
+      "crystal",
+      "johto",
+      "all 251",
+      "celebi",
+      "ui",
+      "quality of life"
+    ],
+    "api": null,
+    "profile": null,
+    "permissions": [],
+    "dependencies": [],
+    "conflicts": [],
+    "license": "MIT",
+    "games": [
+      "red",
+      "blue",
+      "yellow",
+      "gold",
+      "silver",
+      "crystal",
+      "firered",
+      "leafgreen",
+      "ruby",
+      "sapphire",
+      "emerald"
+    ],
+    "apps": [
+      "gen1recomp"
+    ],
+    "repo": "https://github.com/wild1walker/Gen1WildCrystal",
+    "releasePage": "https://github.com/wild1walker/Gen1WildCrystal",
+    "download": "https://github.com/wild1walker/Gen1WildCrystal/releases/download/v1.26.0/wild_crystal-1.26.0.g1rcart",
+    "size": 180920,
+    "mirrorName": "mod--Wild-wild_crystal-1.26.0--wild_crystal-1.26.0.g1rcart",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wild-wild_crystal-1.26.0--wild_crystal-1.26.0.g1rcart",
+    "kind": "cart",
+    "available": true,
+    "catalogSource": "gen1"
+  },
+  {
+    "id": "Wild@wild_green",
+    "title": "Wild Green",
+    "author": "Wild",
+    "summary": "The definitive way to play Red: every quality-of-life and visual upgrade in the Gen1Wild suite that still feels like Red, and all 151 catchable in one save, on one version, without trading.",
+    "version": "1.78.0",
+    "categories": [],
+    "tags": [
+      "cart",
+      "bundle",
+      "collection",
+      "green",
+      "player",
+      "sprites",
+      "ui",
+      "quality of life"
+    ],
+    "api": null,
+    "profile": null,
+    "permissions": [],
+    "dependencies": [],
+    "conflicts": [],
+    "license": "MIT",
+    "games": [
+      "red",
+      "blue",
+      "yellow",
+      "gold",
+      "silver",
+      "crystal",
+      "firered",
+      "leafgreen",
+      "ruby",
+      "sapphire",
+      "emerald"
+    ],
+    "apps": [
+      "gen1recomp"
+    ],
+    "repo": "https://github.com/wild1walker/Gen1WildGreen",
+    "releasePage": "https://github.com/wild1walker/Gen1WildGreen",
+    "download": "https://github.com/wild1walker/Gen1WildGreen/releases/download/v1.78.0/wild_green-1.78.0.g1rcart",
+    "size": 143983,
+    "mirrorName": "mod--Wild-wild_green-1.78.0--wild_green-1.78.0.g1rcart",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wild-wild_green-1.78.0--wild_green-1.78.0.g1rcart",
+    "kind": "cart",
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "ShaneHudson@wild_skies",
@@ -8767,6 +9677,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/shanehudson-gen1recomp-mods/wild_skies",
     "releasePage": "https://github.com/shanehudson-gen1recomp-mods/wild_skies",
     "download": "https://github.com/shanehudson-gen1recomp-mods/wild_skies/releases/download/v1.12.1/wild_skies-1.12.1.zip",
@@ -8774,7 +9687,8 @@
     "mirrorName": "mod--ShaneHudson-wild_skies-1.12.1--wild_skies-1.12.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--ShaneHudson-wild_skies-1.12.1--wild_skies-1.12.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Wooble@wilds_of_hoenn",
@@ -8819,6 +9733,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/poooooby/wilds-of-hoenn",
     "releasePage": "https://github.com/poooooby/wilds-of-hoenn",
     "download": "https://github.com/poooooby/wilds-of-hoenn/releases/download/v2.1.3/vivid-worlds-v2.1.3.zip",
@@ -8826,7 +9743,8 @@
     "mirrorName": "mod--Wooble-wilds_of_hoenn-2.1.3--vivid-worlds-v2.1.3.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-wilds_of_hoenn-2.1.3--vivid-worlds-v2.1.3.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "YoDrehDenSwagAuf@overworld_wild_spawns",
@@ -8870,6 +9788,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/YoDrehDenSwagAuf/overworld-spawn-mod",
     "releasePage": "https://github.com/YoDrehDenSwagAuf/overworld-spawn-mod",
     "download": "https://github.com/YoDrehDenSwagAuf/overworld-spawn-mod/releases/download/v2.1.9/wilds-of-kanto-v2.1.9.zip",
@@ -8877,7 +9798,8 @@
     "mirrorName": "mod--YoDrehDenSwagAuf-overworld_wild_spawns-2.1.9--wilds-of-kanto-v2.1.9.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--YoDrehDenSwagAuf-overworld_wild_spawns-2.1.9--wilds-of-kanto-v2.1.9.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Wooble@wilds_of_kanto_gen3",
@@ -8913,6 +9835,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/poooooby/wilds-of-kanto-gen-3",
     "releasePage": "https://github.com/poooooby/wilds-of-kanto-gen-3",
     "download": "https://github.com/poooooby/wilds-of-kanto-gen-3/releases/download/v2.8.8/wilds-of-kanto-v2.8.8.zip",
@@ -8920,7 +9845,8 @@
     "mirrorName": "mod--Wooble-wilds_of_kanto_gen3-2.8.8--wilds-of-kanto-v2.8.8.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-wilds_of_kanto_gen3-2.8.8--wilds-of-kanto-v2.8.8.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Wooble@national_dex_gen3",
@@ -8955,6 +9881,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/poooooby/national_dex_gen3",
     "releasePage": "https://github.com/poooooby/national_dex_gen3",
     "download": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.20.3/national_dex_gen3-1.20.3.zip",
@@ -8962,7 +9891,8 @@
     "mirrorName": "mod--Wooble-national_dex_gen3-1.20.3--national_dex_gen3-1.20.3.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-national_dex_gen3-1.20.3--national_dex_gen3-1.20.3.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Wooble@g9-battle-sprites-gen3",
@@ -8999,6 +9929,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/poooooby/g9-battle-sprites-gen3",
     "releasePage": "https://github.com/poooooby/g9-battle-sprites-gen3",
     "download": "https://github.com/poooooby/g9-battle-sprites-gen3/releases/download/v1.9.3/g9-battle-sprites-gen3-1.9.3.zip",
@@ -9006,7 +9939,8 @@
     "mirrorName": "mod--Wooble-g9-battle-sprites-gen3-1.9.3--g9-battle-sprites-gen3-1.9.3.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-g9-battle-sprites-gen3-1.9.3--g9-battle-sprites-gen3-1.9.3.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "Wooble@woob_os",
@@ -9043,6 +9977,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/poooooby/woob_os",
     "releasePage": "https://github.com/poooooby/woob_os",
     "download": "https://github.com/poooooby/woob_os/releases/download/v0.30.1/woob_os-0.30.1.zip",
@@ -9050,7 +9987,8 @@
     "mirrorName": "mod--Wooble-woob_os-0.30.1--woob_os-0.30.1.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-woob_os-0.30.1--woob_os-0.30.1.zip",
     "kind": "mod",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   },
   {
     "id": "ShaneMcGovernIE@yellow_legacy_changes",
@@ -9088,6 +10026,9 @@
       "sapphire",
       "emerald"
     ],
+    "apps": [
+      "gen1recomp"
+    ],
     "repo": "https://github.com/ShaneMcGovernIE/yellow_legacy_changes",
     "releasePage": "https://github.com/ShaneMcGovernIE/yellow_legacy_changes",
     "download": "https://github.com/Nexhas28/yellow_legacy_changes/releases/download/v1.12.0/yellow_legacy_changes-1.12.0.zip",
@@ -9095,136 +10036,7 @@
     "mirrorName": "mod--ShaneMcGovernIE-yellow_legacy_changes-1.12.0--yellow_legacy_changes-1.12.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--ShaneMcGovernIE-yellow_legacy_changes-1.12.0--yellow_legacy_changes-1.12.0.zip",
     "kind": "mod",
-    "available": true
-  },
-  {
-    "id": "bryanthaboi@omega_random_competition",
-    "title": "OMEGA RANDOM COMPETITION",
-    "author": "bryanthaboi",
-    "summary": "Bois Club Randomizer as its own cartridge. One seed from your name and the clock, paired warps, and a speed ladder pinned to 1x or 2x.",
-    "version": "1.1.0",
-    "categories": [],
-    "tags": [
-      "randomizer",
-      "competition",
-      "seeded"
-    ],
-    "api": null,
-    "profile": null,
-    "permissions": [],
-    "dependencies": [],
-    "conflicts": [],
-    "license": "MIT",
-    "games": [
-      "red",
-      "blue",
-      "yellow",
-      "gold",
-      "silver",
-      "crystal",
-      "firered",
-      "leafgreen",
-      "ruby",
-      "sapphire",
-      "emerald"
-    ],
-    "repo": "https://github.com/bryanthaboi/omega-random-competition",
-    "releasePage": "https://github.com/bryanthaboi/omega-random-competition",
-    "download": "https://github.com/bryanthaboi/omega-random-competition/releases/download/v1.1.0/omega_random_competition-1.1.0.g1rcart",
-    "size": 332064,
-    "mirrorName": "mod--bryanthaboi-omega_random_competition-1.1.0--omega_random_competition-1.1.0.g1rcart",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--bryanthaboi-omega_random_competition-1.1.0--omega_random_competition-1.1.0.g1rcart",
-    "kind": "cart",
-    "available": true
-  },
-  {
-    "id": "Wild@wild_crystal",
-    "title": "Wild Crystal",
-    "author": "Wild",
-    "summary": "Johto with everything the Gen1Wild suite learned on Kanto: both halves pinned whole, all 251 in one save without trading, and Time Capsule trading with Wild Green.",
-    "version": "1.26.0",
-    "categories": [],
-    "tags": [
-      "cart",
-      "bundle",
-      "crystal",
-      "johto",
-      "all 251",
-      "celebi",
-      "ui",
-      "quality of life"
-    ],
-    "api": null,
-    "profile": null,
-    "permissions": [],
-    "dependencies": [],
-    "conflicts": [],
-    "license": "MIT",
-    "games": [
-      "red",
-      "blue",
-      "yellow",
-      "gold",
-      "silver",
-      "crystal",
-      "firered",
-      "leafgreen",
-      "ruby",
-      "sapphire",
-      "emerald"
-    ],
-    "repo": "https://github.com/wild1walker/Gen1WildCrystal",
-    "releasePage": "https://github.com/wild1walker/Gen1WildCrystal",
-    "download": "https://github.com/wild1walker/Gen1WildCrystal/releases/download/v1.26.0/wild_crystal-1.26.0.g1rcart",
-    "size": 180920,
-    "mirrorName": "mod--Wild-wild_crystal-1.26.0--wild_crystal-1.26.0.g1rcart",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wild-wild_crystal-1.26.0--wild_crystal-1.26.0.g1rcart",
-    "kind": "cart",
-    "available": true
-  },
-  {
-    "id": "Wild@wild_green",
-    "title": "Wild Green",
-    "author": "Wild",
-    "summary": "The definitive way to play Red: every quality-of-life and visual upgrade in the Gen1Wild suite that still feels like Red, and all 151 catchable in one save, on one version, without trading.",
-    "version": "1.78.0",
-    "categories": [],
-    "tags": [
-      "cart",
-      "bundle",
-      "collection",
-      "green",
-      "player",
-      "sprites",
-      "ui",
-      "quality of life"
-    ],
-    "api": null,
-    "profile": null,
-    "permissions": [],
-    "dependencies": [],
-    "conflicts": [],
-    "license": "MIT",
-    "games": [
-      "red",
-      "blue",
-      "yellow",
-      "gold",
-      "silver",
-      "crystal",
-      "firered",
-      "leafgreen",
-      "ruby",
-      "sapphire",
-      "emerald"
-    ],
-    "repo": "https://github.com/wild1walker/Gen1WildGreen",
-    "releasePage": "https://github.com/wild1walker/Gen1WildGreen",
-    "download": "https://github.com/wild1walker/Gen1WildGreen/releases/download/v1.78.0/wild_green-1.78.0.g1rcart",
-    "size": 143983,
-    "mirrorName": "mod--Wild-wild_green-1.78.0--wild_green-1.78.0.g1rcart",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wild-wild_green-1.78.0--wild_green-1.78.0.g1rcart",
-    "kind": "cart",
-    "available": true
+    "available": true,
+    "catalogSource": "gen1"
   }
 ]

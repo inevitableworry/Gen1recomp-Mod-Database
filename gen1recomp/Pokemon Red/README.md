@@ -1,3 +1,3 @@
 # Pokemon Red
 
-245 indexed mods. See `mods.json` for versions, compatibility, provenance, and downloads.
+257 indexed mods. See `mods.json` for versions, compatibility, provenance, and downloads.

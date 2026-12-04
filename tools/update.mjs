@@ -5,7 +5,10 @@ import process from 'node:process';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const DOWNLOAD = process.argv.includes('--download');
-const INDEX_URL = 'https://raw.githubusercontent.com/bryanthaboi/gen1recomp-mod-index/main/site/data/index.json';
+const INDEXES = [
+  { id: 'gen1', url: 'https://raw.githubusercontent.com/bryanthaboi/gen1recomp-mod-index/main/site/data/index.json', apps: ['gen1recomp'], games: null },
+  { id: 'gen2', url: 'https://raw.githubusercontent.com/DuskPromised/gen2recomp-mod-index/main/site/data/index.json', apps: ['gen2recomp'], games: ['gold', 'silver', 'crystal'] }
+];
 const API = 'https://api.github.com';
 const ownerRepo = process.env.GITHUB_REPOSITORY || 'inevitableworry/Gen1recomp-Mod-Database';
 const currentBase = `https://github.com/${ownerRepo}/releases/download/archive-current`;
@@ -25,6 +28,9 @@ async function json(url) {
   const response = await fetch(url, { headers });
   if (!response.ok) throw new Error(`${response.status} ${response.statusText}: ${url}`);
   return response.json();
+}
+async function jsonOrNull(url) {
+  try { return await json(url); } catch (error) { if (String(error.message).startsWith('404 ')) return null; throw error; }
 }
 const safe = value => String(value).normalize('NFKD').replace(/[^a-zA-Z0-9._-]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 120);
 function expandGames(values, fallback) {
@@ -70,20 +76,36 @@ async function releaseProject(project) {
   return { ...project, version: release.tag_name, releaseName: release.name, publishedAt: release.published_at, releasePage: release.html_url, assets };
 }
 
-const upstream = await json(INDEX_URL);
+async function communityMod(source) {
+  const repo = await json(`${API}/repos/${source.repo}`);
+  const release = await jsonOrNull(`${API}/repos/${source.repo}/releases/latest`);
+  const rootFiles = release ? [] : await jsonOrNull(`${API}/repos/${source.repo}/contents`);
+  const asset = release?.assets.find(item => /\.(zip|g1rmod|g1rcart)$/i.test(item.name)) || (Array.isArray(rootFiles) ? rootFiles.find(item => /\.(zip|g1rmod|g1rcart)$/i.test(item.name)) : null);
+  const downloadUrl = asset?.browser_download_url || asset?.download_url || null;
+  const version = release?.tag_name || repo.pushed_at.slice(0, 10);
+  const filename = asset?.name || `${safe(source.id)}-source.zip`;
+  const name = mirrorName('community', `${repo.owner.login}-${source.id}-${version}`, filename);
+  return { id: `${repo.owner.login}@${source.id}`, title: source.title, author: repo.owner.login, summary: repo.description || '', version, categories: source.categories || [], tags: repo.topics || [], api: null, profile: 'community', permissions: [], dependencies: [], conflicts: [], license: repo.license?.spdx_id || null, games: source.games, apps: source.apps, repo: repo.html_url, releasePage: release?.html_url || repo.html_url, download: downloadUrl, size: asset?.size || null, mirrorName: name, mirror: downloadUrl ? `${currentBase}/${encodeURIComponent(name)}` : null, kind: 'mod', available: Boolean(downloadUrl), catalogSource: 'community-discovery' };
+}
+
+const upstreams = await Promise.all(INDEXES.map(async context => ({ ...context, data: await json(context.url) })));
 const appData = await Promise.all(projects.map(releaseProject));
 const pkforgeHistory = await json(`${API}/repos/sofianeelhor/PKForge/releases?per_page=100`);
 const allGames = Object.keys(gameNames);
-const cartFolders = new Set(upstream.carts.map(item => item.folder));
-const mods = [...upstream.mods, ...upstream.carts].map(entry => {
-  const games = expandGames(entry.games, allGames);
+const indexedMods = upstreams.flatMap(context => [...context.data.mods.map(entry => ({ entry, context, kind: 'mod' })), ...(context.data.carts || []).map(entry => ({ entry, context, kind: 'cart' }))]).map(({ entry, context, kind }) => {
+  const games = expandGames(entry.games, context.games || allGames);
   const zip = entry.latest?.zip;
   const version = entry.latest?.version || entry.version;
   const file = zip?.name || `${safe(entry.id)}-${safe(version)}.zip`;
   const name = mirrorName('mod', `${entry.author}-${entry.id}-${version}`, file);
-  return { id: `${entry.author}@${entry.id}`, title: entry.title, author: entry.author, summary: entry.summary || '', version, categories: entry.categories || [], tags: entry.tags || [], api: entry.api || null, profile: entry.profile || null, permissions: entry.permissions || [], dependencies: entry.dependencies || [], conflicts: entry.conflicts || [], license: entry.license || null, games, repo: entry.repo, releasePage: entry.latest?.url || entry.repo, download: zip?.url || entry.downloadURL || null, size: zip?.size || null, mirrorName: name, mirror: (zip?.url || entry.downloadURL) ? `${currentBase}/${encodeURIComponent(name)}` : null, kind: cartFolders.has(entry.folder) ? 'cart' : 'mod', available: Boolean(zip?.url || entry.downloadURL) };
+  return { id: `${entry.author}@${entry.id}`, title: entry.title, author: entry.author, summary: entry.summary || '', version, categories: entry.categories || [], tags: entry.tags || [], api: entry.api || null, profile: entry.profile || null, permissions: entry.permissions || [], dependencies: entry.dependencies || [], conflicts: entry.conflicts || [], license: entry.license || null, games, apps: context.apps, repo: entry.repo, releasePage: entry.latest?.url || entry.repo, download: zip?.url || entry.downloadURL || null, size: zip?.size || null, mirrorName: name, mirror: (zip?.url || entry.downloadURL) ? `${currentBase}/${encodeURIComponent(name)}` : null, kind, available: Boolean(zip?.url || entry.downloadURL), catalogSource: context.id };
 });
-const catalog = { schemaVersion: 1, generatedAt: new Date().toISOString(), sourceGeneratedAt: upstream.generated_at, source: INDEX_URL, games: allGames.map(id => ({ id, title: gameNames[id] })), apps: appData, mods };
+const communitySources = JSON.parse(await readFile(path.join(ROOT, 'catalog', 'community-sources.json'), 'utf8'));
+const communityMods = await Promise.all(communitySources.map(communityMod));
+const byId = new Map();
+for (const mod of [...indexedMods, ...communityMods]) if (!byId.has(mod.id.toLowerCase())) byId.set(mod.id.toLowerCase(), mod);
+const mods = [...byId.values()].sort((a, b) => a.title.localeCompare(b.title));
+const catalog = { schemaVersion: 2, generatedAt: new Date().toISOString(), sources: upstreams.map(source => ({ id: source.id, url: source.url, generatedAt: source.data.generated_at })), games: allGames.map(id => ({ id, title: gameNames[id] })), apps: appData, mods };
 await writeJson(path.join(ROOT, 'catalog', 'catalog.json'), catalog);
 await writeJson(path.join(ROOT, 'site', 'data', 'catalog.json'), catalog);
 for (const app of appData) {
@@ -101,7 +123,7 @@ await writeJson(path.join(ROOT, 'PKForge', 'previous versions', 'releases.json')
 })));
 for (const app of appData.filter(app => app.id === 'gen1recomp' || app.id === 'gen2recomp')) {
   for (const game of app.games) {
-    const compatible = mods.filter(mod => mod.games.includes(game));
+    const compatible = mods.filter(mod => mod.apps.includes(app.id) && mod.games.includes(game));
     await writeJson(path.join(ROOT, app.folder, gameNames[game], 'mods.json'), compatible);
     await writeFile(path.join(ROOT, app.folder, gameNames[game], 'README.md'), `# ${gameNames[game]}\n\n${compatible.length} indexed mods. See \`mods.json\` for versions, compatibility, provenance, and downloads.\n`);
   }

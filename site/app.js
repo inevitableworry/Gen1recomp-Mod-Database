@@ -27,8 +27,7 @@ function filteredMods() {
   const app = $('#app-filter').value;
   const game = $('#game-filter').value;
   const type = $('#type-filter').value;
-  const allowed = app === 'gen2recomp' ? new Set(['gold', 'silver', 'crystal']) : null;
-  return catalog.mods.filter(mod => (!q || `${mod.title} ${mod.author} ${mod.summary} ${mod.categories.join(' ')}`.toLowerCase().includes(q)) && (game === 'all' || mod.games.includes(game)) && (type === 'all' || mod.kind === type) && (!allowed || mod.games.some(id => allowed.has(id))));
+  return catalog.mods.filter(mod => (!q || `${mod.title} ${mod.author} ${mod.summary} ${mod.categories.join(' ')}`.toLowerCase().includes(q)) && (game === 'all' || mod.games.includes(game)) && (type === 'all' || mod.kind === type) && (app === 'all' || mod.apps?.includes(app)));
 }
 function renderMods() {
   const mods = filteredMods();
@@ -52,7 +51,7 @@ function renderPlatforms() {
   selectedMods.clear(); renderBundleMods();
 }
 function chosenGames() { return [...document.querySelectorAll('#bundle-games input:checked')].map(input => input.value); }
-function compatibleBundleMods() { const games = chosenGames(); const q = $('#bundle-search').value.toLowerCase(); return catalog.mods.filter(mod => mod.available && games.some(game => mod.games.includes(game)) && (!q || `${mod.title} ${mod.author}`.toLowerCase().includes(q))); }
+function compatibleBundleMods() { const games = chosenGames(); const app = selectedApp(); const q = $('#bundle-search').value.toLowerCase(); return catalog.mods.filter(mod => mod.available && mod.apps?.includes(app.id) && games.some(game => mod.games.includes(game)) && (!q || `${mod.title} ${mod.author}`.toLowerCase().includes(q))); }
 function renderBundleMods() {
   const mods = compatibleBundleMods();
   $('#bundle-mods').innerHTML = mods.map(mod => `<label class="bundle-row"><input type="checkbox" value="${mod.id}" ${selectedMods.has(mod.id) ? 'checked' : ''}><span>${mod.title}<small>${mod.author} · ${mod.version}</small></span><b>${formatBytes(mod.size)}</b></label>`).join('') || '<p class="bundle-row">Choose at least one game to see compatible mods.</p>';

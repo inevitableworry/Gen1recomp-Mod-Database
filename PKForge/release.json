@@ -1,0 +1,32 @@
+{
+  "id": "pkforge",
+  "title": "PKForge",
+  "repo": "sofianeelhor/PKForge",
+  "folder": "PKForge",
+  "games": [],
+  "version": "v3.2.1",
+  "releaseName": "PKForge 3.2.1",
+  "publishedAt": "2026-12-04T00:52:53Z",
+  "releasePage": "https://github.com/sofianeelhor/PKForge/releases/tag/v3.2.1",
+  "assets": [
+    {
+      "name": "PKForge-v3.2.1.apk",
+      "size": 85885815,
+      "contentType": "application/vnd.android.package-archive",
+      "download": "https://github.com/sofianeelhor/PKForge/releases/download/v3.2.1/PKForge-v3.2.1.apk",
+      "mirrorName": "pkforge--v3.2.1--PKForge-v3.2.1.apk",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/pkforge--v3.2.1--PKForge-v3.2.1.apk",
+      "digest": "sha256:82ba611ea0e3e5749148f0c3f613930a7a79630f4468eccdec5783c66171a500"
+    },
+    {
+      "name": "source.zip",
+      "size": null,
+      "contentType": "application/zip",
+      "download": "https://github.com/sofianeelhor/PKForge/archive/refs/tags/v3.2.1.zip",
+      "mirrorName": "pkforge--v3.2.1--source.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/pkforge--v3.2.1--source.zip",
+      "digest": null,
+      "source": true
+    }
+  ]
+}

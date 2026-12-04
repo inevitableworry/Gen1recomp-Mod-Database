@@ -1,0 +1,10 @@
+{
+  "name": "source.zip",
+  "size": null,
+  "contentType": "application/zip",
+  "download": "https://github.com/sofianeelhor/PKForge/archive/refs/tags/v3.2.1.zip",
+  "mirrorName": "pkforge--v3.2.1--source.zip",
+  "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/pkforge--v3.2.1--source.zip",
+  "digest": null,
+  "source": true
+}

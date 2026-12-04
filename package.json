@@ -1,0 +1,14 @@
+{
+  "name": "recomp-archive",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "update": "node tools/update.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "serve": "npx serve site -l 4173",
+    "deploy": "npx wrangler deploy"
+  },
+  "devDependencies": {
+    "jszip": "3.10.1"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "source.zip",
+  "size": null,
+  "contentType": "application/zip",
+  "download": "https://github.com/UNDERdecoded/Gen2Recomped/archive/refs/tags/v0.8.62.zip",
+  "mirrorName": "gen2recomp--v0.8.62--source.zip",
+  "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.62--source.zip",
+  "digest": null,
+  "source": true
+}

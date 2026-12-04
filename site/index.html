@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="A maintained archive and bundle builder for Gen1Recomp, Gen2Recomped, FullDex, PKForge, and their mods.">
+  <title>Recomp Archive — Apps, games & mods</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <a class="brand" href="#home" aria-label="Recomp Archive home"><span class="brand-mark">R</span><span>RECOMP<br>ARCHIVE</span></a>
+    <nav aria-label="Primary">
+      <a href="#apps">Apps</a><a href="#mods">Mods</a><a href="#bundle">Bundle</a><a href="https://github.com/inevitableworry/Gen1recomp-Mod-Database">GitHub ↗</a>
+    </nav>
+    <div class="status"><span class="pulse"></span><span id="freshness">Loading index</span></div>
+  </header>
+
+  <main id="main">
+    <section id="home" class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Native ports · public mods · one clean index</p>
+        <h1>Your old journeys,<br><em>properly filed.</em></h1>
+        <p class="lede">Pick a launcher. See exactly which games it supports. Add compatible mods. Leave with one ZIP and no guesswork.</p>
+        <div class="hero-actions"><a class="button primary" href="#apps">Choose an app</a><a class="button" href="#bundle">Build a bundle</a></div>
+      </div>
+      <aside class="index-card" aria-label="Archive summary">
+        <span class="folio">FIELD INDEX / 001</span>
+        <div class="big-stat"><strong id="mod-count">—</strong><span>cataloged mods</span></div>
+        <dl><div><dt>Games</dt><dd id="game-count">—</dd></div><div><dt>Apps</dt><dd id="app-count">—</dd></div><div><dt>ROMs</dt><dd>0</dd></div></dl>
+        <p>Every download traces back to a public upstream release. Game files are never bundled.</p>
+      </aside>
+    </section>
+
+    <section id="apps" class="section">
+      <div class="section-head"><div><p class="eyebrow">01 / Start here</p><h2>Choose your app</h2></div><p>Platform builds, source snapshots, release notes, and supported games—kept together.</p></div>
+      <div id="app-grid" class="app-grid" aria-live="polite"></div>
+    </section>
+
+    <section id="mods" class="section mod-section">
+      <div class="section-head"><div><p class="eyebrow">02 / Compatibility desk</p><h2>Find a mod</h2></div><p id="result-summary">Loading the maintained index…</p></div>
+      <div class="filter-bar">
+        <label class="search"><span>Search</span><input id="search" type="search" placeholder="Title, author, category…"></label>
+        <label><span>App</span><select id="app-filter"><option value="all">All apps</option><option value="gen1recomp">Gen1Recomp</option><option value="gen2recomp">Gen2Recomped</option></select></label>
+        <label><span>Game</span><select id="game-filter"><option value="all">All games</option></select></label>
+        <label><span>Type</span><select id="type-filter"><option value="all">Everything</option><option value="mod">Mods</option><option value="cart">Carts</option></select></label>
+      </div>
+      <div id="mod-grid" class="mod-grid"></div>
+      <button id="load-more" class="button load-more" type="button">Show more</button>
+    </section>
+
+    <section id="bundle" class="section bundle-section">
+      <div class="section-head"><div><p class="eyebrow">03 / Packing room</p><h2>Build your bundle</h2></div><p>Choose one platform build, one or more games, and compatible mods. Your browser assembles the ZIP locally.</p></div>
+      <div class="builder">
+        <ol class="steps" aria-label="Bundle steps"><li class="active">App</li><li>Platform</li><li>Games</li><li>Mods</li><li>Download</li></ol>
+        <div class="builder-panel">
+          <div class="builder-controls">
+            <label><span>1. Application</span><select id="bundle-app"></select></label>
+            <label><span>2. Platform build</span><select id="bundle-platform"></select></label>
+            <fieldset><legend>3. Games</legend><div id="bundle-games" class="choice-grid"></div></fieldset>
+            <fieldset><legend>4. Mods</legend><div class="bundle-mod-head"><input id="bundle-search" type="search" placeholder="Filter compatible mods"><button id="select-visible" class="text-button" type="button">Select visible</button></div><div id="bundle-mods" class="bundle-mods"></div></fieldset>
+          </div>
+          <aside class="manifest">
+            <span class="folio">PACKING LIST</span><h3 id="bundle-title">New bundle</h3><div id="bundle-summary"></div>
+            <div class="size-line"><span>Estimated download</span><strong id="bundle-size">0 MB</strong></div>
+            <button id="download-bundle" class="button primary full" type="button">Download bundle ZIP</button>
+            <p id="bundle-status" role="status">Files are fetched from their authors’ GitHub releases and zipped on this device.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="brand"><span class="brand-mark">R</span><span>RECOMP<br>ARCHIVE</span></div><p>Independent fan index. No ROMs or copyrighted game data. Bring your own legally obtained files.</p><p><a href="https://github.com/inevitableworry/Gen1recomp-Mod-Database">Source & provenance ↗</a></p></footer>
+  <script src="vendor/jszip.min.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

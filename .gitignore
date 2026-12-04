@@ -1,0 +1,5 @@
+.archive-cache/
+node_modules/
+.wrangler/
+site/.dev.vars
+*.log

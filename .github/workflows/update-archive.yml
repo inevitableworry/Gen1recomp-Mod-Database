@@ -1,0 +1,60 @@
+name: Update archive
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 5 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: archive-update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Refresh catalog and download current artifacts
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node tools/update.mjs --download
+      - run: npm test
+      - name: Create release buckets
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release view archive-current >/dev/null 2>&1 || gh release create archive-current --title "Current archive" --notes "Automatically refreshed current application and mod artifacts."
+          gh release view previous-versions >/dev/null 2>&1 || gh release create previous-versions --title "Previous versions" --notes "Artifacts replaced by newer upstream versions."
+      - name: Publish current artifacts
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p .archive-cache/retired
+          gh release view archive-current --json assets --jq '.assets[].name' | while IFS= read -r remote; do
+            if [ ! -f ".archive-cache/current/$remote" ]; then
+              gh release download archive-current --pattern "$remote" --dir .archive-cache/retired
+              stamp="$(date -u +%Y%m%d)"
+              gh release upload previous-versions ".archive-cache/retired/$remote#${stamp}--${remote}" --clobber
+              gh release delete-asset archive-current "$remote" --yes
+            fi
+          done
+          for file in .archive-cache/current/*; do
+            case "$file" in *.json) continue ;; esac
+            gh release upload archive-current "$file" --clobber
+          done
+          find ".archive-cache/previous versions" -type f ! -name '*.json' -print0 2>/dev/null | while IFS= read -r -d '' file; do
+            version="$(basename "$(dirname "$file")")"
+            gh release upload previous-versions "$file#${version}--$(basename "$file")" --clobber
+          done
+      - name: Commit catalog changes
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add catalog site/data gen1recomp gen2recomp "Pokemon fulldex" PKForge
+          git diff --cached --quiet || git commit -m "chore: refresh recomp archive"
+          git push

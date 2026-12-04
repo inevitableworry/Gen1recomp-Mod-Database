@@ -103,7 +103,7 @@ const indexedMods = upstreams.flatMap(context => [...context.data.mods.map(entry
 const communitySources = JSON.parse(await readFile(path.join(ROOT, 'catalog', 'community-sources.json'), 'utf8'));
 const communityMods = await Promise.all(communitySources.map(communityMod));
 const byId = new Map();
-for (const mod of [...indexedMods, ...communityMods]) if (!byId.has(mod.id.toLowerCase())) byId.set(mod.id.toLowerCase(), mod);
+for (const mod of [...communityMods, ...indexedMods]) if (!byId.has(mod.id.toLowerCase())) byId.set(mod.id.toLowerCase(), mod);
 const mods = [...byId.values()].sort((a, b) => a.title.localeCompare(b.title));
 const catalog = { schemaVersion: 2, generatedAt: new Date().toISOString(), sources: upstreams.map(source => ({ id: source.id, url: source.url, generatedAt: source.data.generated_at })), games: allGames.map(id => ({ id, title: gameNames[id] })), apps: appData, mods };
 await writeJson(path.join(ROOT, 'catalog', 'catalog.json'), catalog);

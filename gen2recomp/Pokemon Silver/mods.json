@@ -143,20 +143,19 @@
     "id": "absol89@BATTLE_ART_VOXEL_GEN2",
     "title": "Battle Art Voxel Gen 2",
     "author": "absol89",
-    "summary": "Compatible Battle Art Voxel Gen 2 dependency for FAFF0x's Voxel Performance Fix.",
-    "version": "2.0.9",
+    "summary": "Modifcation to DramaticShapes to work with Gen2recomp (unofficial)",
+    "version": "2.1.5",
     "categories": [
-      "DEPENDENCY",
       "ART",
       "UI"
     ],
     "tags": [],
-    "api": 2,
-    "profile": "content",
+    "api": null,
+    "profile": "community",
     "permissions": [],
     "dependencies": [],
     "conflicts": [],
-    "license": null,
+    "license": "NOASSERTION",
     "games": [
       "gold",
       "silver",
@@ -166,14 +165,14 @@
       "gen2recomp"
     ],
     "repo": "https://github.com/absol89/Gen2Recomped-DramaticShapes",
-    "releasePage": "https://github.com/absol89/Gen2Recomped-DramaticShapes",
-    "download": "https://github.com/absol89/Gen2Recomped-DramaticShapes/releases/download/2.0.9/BATTLE_ART_VOXEL_GEN2-2.0.9.zip",
-    "size": null,
-    "mirrorName": "mod--absol89-BATTLE_ART_VOXEL_GEN2-2.0.9--BATTLE_ART_VOXEL_GEN2-2.0.9.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--absol89-BATTLE_ART_VOXEL_GEN2-2.0.9--BATTLE_ART_VOXEL_GEN2-2.0.9.zip",
+    "releasePage": "https://github.com/absol89/Gen2Recomped-DramaticShapes/releases/tag/2.1.5",
+    "download": "https://github.com/absol89/Gen2Recomped-DramaticShapes/releases/download/2.1.5/BATTLE_ART_VOXEL_GEN2-2.1.5.zip",
+    "size": 3870533,
+    "mirrorName": "community--absol89-BATTLE_ART_VOXEL_GEN2-2.1.5--BATTLE_ART_VOXEL_GEN2-2.1.5.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/community--absol89-BATTLE_ART_VOXEL_GEN2-2.1.5--BATTLE_ART_VOXEL_GEN2-2.1.5.zip",
     "kind": "mod",
     "available": true,
-    "catalogSource": "gen2"
+    "catalogSource": "community-discovery"
   },
   {
     "id": "dburton95@crystal-player",
@@ -458,6 +457,40 @@
     "catalogSource": "community-discovery"
   },
   {
+    "id": "hunter6571@hm-anywhere-gen2-community",
+    "title": "HM Anywhere Gen 2",
+    "author": "hunter6571",
+    "summary": "HM Anywhere mod ported for Gen2Recomp",
+    "version": "v1.2.6",
+    "categories": [
+      "QOL"
+    ],
+    "tags": [],
+    "api": null,
+    "profile": "community",
+    "permissions": [],
+    "dependencies": [],
+    "conflicts": [],
+    "license": null,
+    "games": [
+      "gold",
+      "silver",
+      "crystal"
+    ],
+    "apps": [
+      "gen2recomp"
+    ],
+    "repo": "https://github.com/hunter6571/hm_anywhere_gen2",
+    "releasePage": "https://github.com/hunter6571/hm_anywhere_gen2/releases/tag/v1.2.6",
+    "download": "https://github.com/hunter6571/hm_anywhere_gen2/releases/download/v1.2.6/hm_anywhere_gen2.zip",
+    "size": 8999,
+    "mirrorName": "community--hunter6571-hm-anywhere-gen2-community-v1.2.6--hm_anywhere_gen2.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/community--hunter6571-hm-anywhere-gen2-community-v1.2.6--hm_anywhere_gen2.zip",
+    "kind": "mod",
+    "available": true,
+    "catalogSource": "community-discovery"
+  },
+  {
     "id": "FAFF0x@hm_anywhere_gen2",
     "title": "HM Anywhere Gen 2",
     "author": "FAFF0x",
@@ -492,40 +525,6 @@
     "kind": "mod",
     "available": true,
     "catalogSource": "gen2"
-  },
-  {
-    "id": "hunter6571@hm-anywhere-gen2-community",
-    "title": "HM Anywhere Gen 2",
-    "author": "hunter6571",
-    "summary": "HM Anywhere mod ported for Gen2Recomp",
-    "version": "v1.2.6",
-    "categories": [
-      "QOL"
-    ],
-    "tags": [],
-    "api": null,
-    "profile": "community",
-    "permissions": [],
-    "dependencies": [],
-    "conflicts": [],
-    "license": null,
-    "games": [
-      "gold",
-      "silver",
-      "crystal"
-    ],
-    "apps": [
-      "gen2recomp"
-    ],
-    "repo": "https://github.com/hunter6571/hm_anywhere_gen2",
-    "releasePage": "https://github.com/hunter6571/hm_anywhere_gen2/releases/tag/v1.2.6",
-    "download": "https://github.com/hunter6571/hm_anywhere_gen2/releases/download/v1.2.6/hm_anywhere_gen2.zip",
-    "size": 8999,
-    "mirrorName": "community--hunter6571-hm-anywhere-gen2-community-v1.2.6--hm_anywhere_gen2.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/community--hunter6571-hm-anywhere-gen2-community-v1.2.6--hm_anywhere_gen2.zip",
-    "kind": "mod",
-    "available": true,
-    "catalogSource": "community-discovery"
   },
   {
     "id": "n47h4ni3l@indigo97",

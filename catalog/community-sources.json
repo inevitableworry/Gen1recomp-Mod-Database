@@ -1,4 +1,5 @@
 [
+  {"repo":"absol89/Gen2Recomped-DramaticShapes","id":"BATTLE_ART_VOXEL_GEN2","title":"Battle Art Voxel Gen 2","apps":["gen2recomp"],"games":["gold","silver","crystal"],"categories":["ART","UI"]},
   {"repo":"wowabox/All_Pokemon_Catchable_151_Mod","id":"all-151-catchable","title":"All 151 Pokemon Catchable","apps":["gen1recomp"],"games":["red","blue","yellow"],"categories":["CONTENT","GAMEPLAY"]},
   {"repo":"erereck/gen1recomp-bottomless-bag","id":"bottomless-bag","title":"Bottomless Bag","apps":["gen1recomp"],"games":["red","blue","yellow"],"categories":["QOL"]},
   {"repo":"erereck/gen1recomp-bag-wrap","id":"bag-wrap","title":"Bag Wrap","apps":["gen1recomp"],"games":["red","blue","yellow"],"categories":["QOL"]},

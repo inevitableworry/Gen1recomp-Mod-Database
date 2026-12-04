@@ -43,10 +43,7 @@ jobs:
               gh release delete-asset archive-current "$remote" --yes
             fi
           done
-          for file in .archive-cache/current/*; do
-            case "$file" in *.json) continue ;; esac
-            gh release upload archive-current "$file" --clobber
-          done
+          find .archive-cache/current -maxdepth 1 -type f ! -name '*.json' -print0 | xargs -0 -n 1 -P 6 sh -c 'gh release upload archive-current "$1" --clobber' _
           find ".archive-cache/previous versions" -type f ! -name '*.json' -print0 2>/dev/null | while IFS= read -r -d '' file; do
             version="$(basename "$(dirname "$file")")"
             gh release upload previous-versions "$file#${version}--$(basename "$file")" --clobber

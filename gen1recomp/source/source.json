@@ -2,9 +2,9 @@
   "name": "source.zip",
   "size": null,
   "contentType": "application/zip",
-  "download": "https://github.com/bryanthaboi/gen1recomp/archive/refs/tags/v0.4.8.zip",
-  "mirrorName": "gen1recomp--v0.4.8--source.zip",
-  "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.8--source.zip",
+  "download": "https://github.com/bryanthaboi/gen1recomp/archive/refs/tags/v0.4.9.zip",
+  "mirrorName": "gen1recomp--v0.4.9--source.zip",
+  "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.9--source.zip",
   "digest": null,
   "source": true
 }

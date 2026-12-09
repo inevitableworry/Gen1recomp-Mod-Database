@@ -1141,7 +1141,7 @@
     "title": "PK Multiplayer",
     "author": "Mochx07",
     "summary": "Online co-op mod for Gen2Recomped: play Pokémon Gold/Silver/Crystal and Red/Blue/Yellow with a friend — walk together, chat, emotes, shared story and 2v2 co-op double battles. Peer-to-peer over LAN/ZeroTier, no server. · Co-op online: jueguen la aventura juntos.",
-    "version": "v1.6.18",
+    "version": "v2.0.0",
     "categories": [
       "GAMEPLAY",
       "NETWORK"
@@ -1177,11 +1177,11 @@
       "gen2recomp"
     ],
     "repo": "https://github.com/Mochx07/PkMultiplayer",
-    "releasePage": "https://github.com/Mochx07/PkMultiplayer/releases/tag/v1.6.18",
-    "download": "https://github.com/Mochx07/PkMultiplayer/releases/download/v1.6.18/PkMultiplayer-1.6.18.zip",
-    "size": 321329,
-    "mirrorName": "community--Mochx07-pk-multiplayer-v1.6.18--PkMultiplayer-1.6.18.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/community--Mochx07-pk-multiplayer-v1.6.18--PkMultiplayer-1.6.18.zip",
+    "releasePage": "https://github.com/Mochx07/PkMultiplayer/releases/tag/v2.0.0",
+    "download": "https://github.com/Mochx07/PkMultiplayer/releases/download/v2.0.0/PkMultiplayer-2.0.0.zip",
+    "size": 500259,
+    "mirrorName": "community--Mochx07-pk-multiplayer-v2.0.0--PkMultiplayer-2.0.0.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/community--Mochx07-pk-multiplayer-v2.0.0--PkMultiplayer-2.0.0.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "community-discovery"

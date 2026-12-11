@@ -2,9 +2,9 @@
   "name": "source.zip",
   "size": null,
   "contentType": "application/zip",
-  "download": "https://github.com/mamesj/fulldex/archive/refs/tags/v1.9.0.zip",
-  "mirrorName": "fulldex--v1.9.0--source.zip",
-  "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.0--source.zip",
+  "download": "https://github.com/mamesj/fulldex/archive/refs/tags/v1.9.1.zip",
+  "mirrorName": "fulldex--v1.9.1--source.zip",
+  "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.1--source.zip",
   "digest": null,
   "source": true
 }

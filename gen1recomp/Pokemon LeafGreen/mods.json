@@ -2553,7 +2553,7 @@
     "title": "Facets",
     "author": "ElvieBlooms",
     "summary": "New looks for all eleven games: every NPC, trainer and Pokémon, battle scenes and boxes, windows and Game Boy screen filters.",
-    "version": "1.3.4",
+    "version": "1.3.5",
     "categories": [
       "ART",
       "UI"
@@ -2594,10 +2594,10 @@
     ],
     "repo": "https://github.com/ElvieBlooms/facets",
     "releasePage": "https://github.com/ElvieBlooms/facets",
-    "download": "https://github.com/ElvieBlooms/facets/releases/download/v1.3.4/facets-1.3.4.zip",
-    "size": 5645248,
-    "mirrorName": "mod--ElvieBlooms-facets-1.3.4--facets-1.3.4.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--ElvieBlooms-facets-1.3.4--facets-1.3.4.zip",
+    "download": "https://github.com/ElvieBlooms/facets/releases/download/v1.3.5/facets-1.3.5.zip",
+    "size": 5803626,
+    "mirrorName": "mod--ElvieBlooms-facets-1.3.5--facets-1.3.5.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--ElvieBlooms-facets-1.3.5--facets-1.3.5.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"
@@ -5204,6 +5204,59 @@
     "size": 30463,
     "mirrorName": "mod--ShaneMcGovernIE-mods_hotkeys-0.1.10--mods_hotkeys-0.1.10.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--ShaneMcGovernIE-mods_hotkeys-0.1.10--mods_hotkeys-0.1.10.zip",
+    "kind": "mod",
+    "available": true,
+    "catalogSource": "gen1"
+  },
+  {
+    "id": "rogazrok@mouse_touch_support",
+    "title": "Mouse & Touch Support",
+    "author": "rogazrok",
+    "summary": "Play with the mouse or by touch: point at menu rows, click to choose, drag party Pokémon to switch, type names on the keyboard. All 11 games.",
+    "version": "1.0.0",
+    "categories": [
+      "UI",
+      "QOL"
+    ],
+    "tags": [
+      "mouse",
+      "touch",
+      "controls",
+      "menus",
+      "keyboard",
+      "mobile",
+      "qol"
+    ],
+    "api": 2,
+    "profile": "content",
+    "permissions": [
+      "engine_internals"
+    ],
+    "dependencies": [],
+    "conflicts": [],
+    "license": "MIT",
+    "games": [
+      "red",
+      "blue",
+      "yellow",
+      "gold",
+      "silver",
+      "crystal",
+      "firered",
+      "leafgreen",
+      "ruby",
+      "sapphire",
+      "emerald"
+    ],
+    "apps": [
+      "gen1recomp"
+    ],
+    "repo": "https://github.com/rogazrok/mouse-touch-support",
+    "releasePage": "https://github.com/rogazrok/mouse-touch-support",
+    "download": "https://github.com/rogazrok/mouse-touch-support/releases/download/v1.0.0/mouse_touch_support-1.0.0.zip",
+    "size": 96887,
+    "mirrorName": "mod--rogazrok-mouse_touch_support-1.0.0--mouse_touch_support-1.0.0.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--rogazrok-mouse_touch_support-1.0.0--mouse_touch_support-1.0.0.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"
@@ -8705,6 +8758,223 @@
     "catalogSource": "gen1"
   },
   {
+    "id": "MarcoAFSchaefer@trainer_controls",
+    "title": "Trainer Controls",
+    "author": "MarcoAFSchaefer",
+    "summary": "Remap everything: game buttons, speed, quick save/load, zoom and field shortcuts (Cut, Surf, Fly, Bicycle...) on keyboard, mouse and gamepad, with PlayStation, Xbox and Nintendo button names.",
+    "version": "0.4.0",
+    "categories": [
+      "GAMEPLAY",
+      "QOL"
+    ],
+    "tags": [
+      "controls",
+      "keybinds",
+      "gamepad",
+      "shortcuts",
+      "frlg"
+    ],
+    "api": 3,
+    "profile": "content",
+    "permissions": [
+      "engine_internals"
+    ],
+    "dependencies": [],
+    "conflicts": [
+      "pad_shortcuts"
+    ],
+    "license": "MIT",
+    "games": [
+      "firered",
+      "leafgreen"
+    ],
+    "apps": [
+      "gen1recomp"
+    ],
+    "repo": "https://github.com/MarcoAFSchaefer/trainer-controls",
+    "releasePage": "https://github.com/MarcoAFSchaefer/trainer-controls",
+    "download": "https://github.com/MarcoAFSchaefer/trainer-controls/releases/download/v0.4.0/trainer_controls-0.4.0.zip",
+    "size": 74301,
+    "mirrorName": "mod--MarcoAFSchaefer-trainer_controls-0.4.0--trainer_controls-0.4.0.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MarcoAFSchaefer-trainer_controls-0.4.0--trainer_controls-0.4.0.zip",
+    "kind": "mod",
+    "available": true,
+    "catalogSource": "gen1"
+  },
+  {
+    "id": "MarcoAFSchaefer@trainer_desk",
+    "title": "Trainer Desk",
+    "author": "MarcoAFSchaefer",
+    "summary": "An IDE-style layout: the game in the middle, dockable tabbed panels from other mods around it, with draggable dividers and themes.",
+    "version": "0.9.0",
+    "categories": [
+      "UI",
+      "LIBRARY"
+    ],
+    "tags": [
+      "ide",
+      "dock",
+      "panels",
+      "layout",
+      "frlg"
+    ],
+    "api": 3,
+    "profile": "content",
+    "permissions": [
+      "engine_internals"
+    ],
+    "dependencies": [],
+    "conflicts": [],
+    "license": "MIT",
+    "games": [
+      "firered",
+      "leafgreen",
+      "ruby",
+      "sapphire",
+      "emerald"
+    ],
+    "apps": [
+      "gen1recomp"
+    ],
+    "repo": "https://github.com/MarcoAFSchaefer/trainer-desk",
+    "releasePage": "https://github.com/MarcoAFSchaefer/trainer-desk",
+    "download": "https://github.com/MarcoAFSchaefer/trainer-desk/releases/download/v0.9.0/trainer_desk-0.9.0.zip",
+    "size": 105800,
+    "mirrorName": "mod--MarcoAFSchaefer-trainer_desk-0.9.0--trainer_desk-0.9.0.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MarcoAFSchaefer-trainer_desk-0.9.0--trainer_desk-0.9.0.zip",
+    "kind": "mod",
+    "available": true,
+    "catalogSource": "gen1"
+  },
+  {
+    "id": "MarcoAFSchaefer@trainer_journey",
+    "title": "Trainer Journey",
+    "author": "MarcoAFSchaefer",
+    "summary": "Where to go next in FireRed/LeafGreen: story steps, HMs and key items, obstacles, post-game and Pokédex rewards, read from your save. Spoiler-free by default.",
+    "version": "0.5.0",
+    "categories": [
+      "UI",
+      "QOL"
+    ],
+    "tags": [
+      "guide",
+      "walkthrough",
+      "objectives",
+      "frlg"
+    ],
+    "api": 3,
+    "profile": "content",
+    "permissions": [
+      "engine_internals"
+    ],
+    "dependencies": [],
+    "conflicts": [],
+    "license": "MIT",
+    "games": [
+      "firered",
+      "leafgreen"
+    ],
+    "apps": [
+      "gen1recomp"
+    ],
+    "repo": "https://github.com/MarcoAFSchaefer/trainer-journey",
+    "releasePage": "https://github.com/MarcoAFSchaefer/trainer-journey",
+    "download": "https://github.com/MarcoAFSchaefer/trainer-journey/releases/download/v0.5.0/trainer_journey-0.5.0.zip",
+    "size": 119136,
+    "mirrorName": "mod--MarcoAFSchaefer-trainer_journey-0.5.0--trainer_journey-0.5.0.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MarcoAFSchaefer-trainer_journey-0.5.0--trainer_journey-0.5.0.zip",
+    "kind": "mod",
+    "available": true,
+    "catalogSource": "gen1"
+  },
+  {
+    "id": "MarcoAFSchaefer@trainer_lens",
+    "title": "Trainer Lens",
+    "author": "MarcoAFSchaefer",
+    "summary": "18 panels for FireRed/LeafGreen: catch chances, area Pokémon, IV/EV sheets, held items, maps, Pokédex, PC sorting, field tools and more.",
+    "version": "2.17.0",
+    "categories": [
+      "UI",
+      "QOL"
+    ],
+    "tags": [
+      "panels",
+      "ivs",
+      "evs",
+      "pokedex",
+      "maps",
+      "frlg"
+    ],
+    "api": 3,
+    "profile": "content",
+    "permissions": [
+      "engine_internals",
+      "compute"
+    ],
+    "dependencies": [],
+    "conflicts": [],
+    "license": "MIT",
+    "games": [
+      "firered",
+      "leafgreen"
+    ],
+    "apps": [
+      "gen1recomp"
+    ],
+    "repo": "https://github.com/MarcoAFSchaefer/trainer-lens",
+    "releasePage": "https://github.com/MarcoAFSchaefer/trainer-lens",
+    "download": "https://github.com/MarcoAFSchaefer/trainer-lens/releases/download/v2.17.0/trainer_lens-2.17.0.zip",
+    "size": 156704,
+    "mirrorName": "mod--MarcoAFSchaefer-trainer_lens-2.17.0--trainer_lens-2.17.0.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MarcoAFSchaefer-trainer_lens-2.17.0--trainer_lens-2.17.0.zip",
+    "kind": "mod",
+    "available": true,
+    "catalogSource": "gen1"
+  },
+  {
+    "id": "MarcoAFSchaefer@trainer_pilot",
+    "title": "Trainer Pilot",
+    "author": "MarcoAFSchaefer",
+    "summary": "A training and hunting bot that plays with the game's own buttons: routes, healing, EV training, shiny and IV hunting, catching, reset hunting.",
+    "version": "0.36.0",
+    "categories": [
+      "GAMEPLAY",
+      "QOL",
+      "TOOL"
+    ],
+    "tags": [
+      "bot",
+      "training",
+      "shiny hunting",
+      "ev training",
+      "frlg"
+    ],
+    "api": 3,
+    "profile": "content",
+    "permissions": [
+      "engine_internals"
+    ],
+    "dependencies": [],
+    "conflicts": [],
+    "license": "MIT",
+    "games": [
+      "firered",
+      "leafgreen"
+    ],
+    "apps": [
+      "gen1recomp"
+    ],
+    "repo": "https://github.com/MarcoAFSchaefer/trainer-pilot",
+    "releasePage": "https://github.com/MarcoAFSchaefer/trainer-pilot",
+    "download": "https://github.com/MarcoAFSchaefer/trainer-pilot/releases/download/v0.36.0/trainer_pilot-0.36.0.zip",
+    "size": 162868,
+    "mirrorName": "mod--MarcoAFSchaefer-trainer_pilot-0.36.0--trainer_pilot-0.36.0.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MarcoAFSchaefer-trainer_pilot-0.36.0--trainer_pilot-0.36.0.zip",
+    "kind": "mod",
+    "available": true,
+    "catalogSource": "gen1"
+  },
+  {
     "id": "ShaneMcGovernIE@trainer_rematch",
     "title": "Trainer Rematch",
     "author": "ShaneMcGovernIE",
@@ -8793,6 +9063,48 @@
     "size": 1899698,
     "mirrorName": "mod--DarkwarePX-trainer_skins-0.2.0--trainer_skins-0.2.0.zip",
     "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--DarkwarePX-trainer_skins-0.2.0--trainer_skins-0.2.0.zip",
+    "kind": "mod",
+    "available": true,
+    "catalogSource": "gen1"
+  },
+  {
+    "id": "MarcoAFSchaefer@trainer_tactics",
+    "title": "Trainer Tactics",
+    "author": "MarcoAFSchaefer",
+    "summary": "A battle brain: the best play each turn with real damage numbers, shown as advice on the battle screen or played for you (moves, status, set-up, switches). Trainer Pilot uses it when installed.",
+    "version": "0.3.0",
+    "categories": [
+      "GAMEPLAY",
+      "QOL"
+    ],
+    "tags": [
+      "battle",
+      "ai",
+      "advisor",
+      "damage-calc",
+      "frlg"
+    ],
+    "api": 3,
+    "profile": "content",
+    "permissions": [
+      "engine_internals"
+    ],
+    "dependencies": [],
+    "conflicts": [],
+    "license": "MIT",
+    "games": [
+      "firered",
+      "leafgreen"
+    ],
+    "apps": [
+      "gen1recomp"
+    ],
+    "repo": "https://github.com/MarcoAFSchaefer/trainer-tactics",
+    "releasePage": "https://github.com/MarcoAFSchaefer/trainer-tactics",
+    "download": "https://github.com/MarcoAFSchaefer/trainer-tactics/releases/download/v0.3.0/trainer_tactics-0.3.0.zip",
+    "size": 68653,
+    "mirrorName": "mod--MarcoAFSchaefer-trainer_tactics-0.3.0--trainer_tactics-0.3.0.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MarcoAFSchaefer-trainer_tactics-0.3.0--trainer_tactics-0.3.0.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"
@@ -9286,6 +9598,61 @@
     "catalogSource": "gen1"
   },
   {
+    "id": "Wooble@wilds_of_hoenn",
+    "title": "Vivid Worlds",
+    "author": "Wooble",
+    "summary": "Visible, reactive wild Pokémon that live like their kind, plus a partner that follows, forages and battles. For Ruby, Sapphire, Emerald, FireRed and LeafGreen (formerly Wilds of Hoenn).",
+    "version": "2.2.0",
+    "categories": [
+      "GAMEPLAY",
+      "CONTENT",
+      "ART",
+      "OTHER"
+    ],
+    "tags": [
+      "gen3",
+      "wild",
+      "overworld"
+    ],
+    "api": 2,
+    "profile": "content",
+    "permissions": [
+      "engine_internals"
+    ],
+    "dependencies": [],
+    "conflicts": [
+      "wildfollowers",
+      "wilds_of_firered",
+      "untamed_advanced"
+    ],
+    "license": "MIT",
+    "games": [
+      "red",
+      "blue",
+      "yellow",
+      "gold",
+      "silver",
+      "crystal",
+      "firered",
+      "leafgreen",
+      "ruby",
+      "sapphire",
+      "emerald"
+    ],
+    "apps": [
+      "gen1recomp"
+    ],
+    "repo": "https://github.com/poooooby/wilds-of-hoenn",
+    "releasePage": "https://github.com/poooooby/wilds-of-hoenn",
+    "download": "https://github.com/poooooby/wilds-of-hoenn/releases/download/v2.2.0/vivid-worlds-v2.2.0.zip",
+    "size": 28893020,
+    "mirrorName": "mod--Wooble-wilds_of_hoenn-2.2.0--vivid-worlds-v2.2.0.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-wilds_of_hoenn-2.2.0--vivid-worlds-v2.2.0.zip",
+    "kind": "mod",
+    "available": true,
+    "catalogSource": "gen1"
+  },
+  {
     "id": "DavidSchuchert@VOXEL_DEX",
     "title": "Voxel 3D Pokedex",
     "author": "DavidSchuchert",
@@ -9691,62 +10058,6 @@
     "catalogSource": "gen1"
   },
   {
-    "id": "Wooble@wilds_of_hoenn",
-    "title": "Wilds of Hoenn",
-    "author": "Wooble",
-    "summary": "Wild Pokémon in the overworld for all Gen3 games.",
-    "version": "2.1.3",
-    "categories": [
-      "GAMEPLAY",
-      "CONTENT",
-      "ART",
-      "OTHER"
-    ],
-    "tags": [
-      "gen3",
-      "wild",
-      "overworld"
-    ],
-    "api": 2,
-    "profile": "content",
-    "permissions": [
-      "engine_internals"
-    ],
-    "dependencies": [],
-    "conflicts": [
-      "wildfollowers",
-      "wilds_of_firered",
-      "untamed_advanced",
-      "wilds_of_kanto_gen3"
-    ],
-    "license": "MIT",
-    "games": [
-      "red",
-      "blue",
-      "yellow",
-      "gold",
-      "silver",
-      "crystal",
-      "firered",
-      "leafgreen",
-      "ruby",
-      "sapphire",
-      "emerald"
-    ],
-    "apps": [
-      "gen1recomp"
-    ],
-    "repo": "https://github.com/poooooby/wilds-of-hoenn",
-    "releasePage": "https://github.com/poooooby/wilds-of-hoenn",
-    "download": "https://github.com/poooooby/wilds-of-hoenn/releases/download/v2.1.3/vivid-worlds-v2.1.3.zip",
-    "size": 39248960,
-    "mirrorName": "mod--Wooble-wilds_of_hoenn-2.1.3--vivid-worlds-v2.1.3.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-wilds_of_hoenn-2.1.3--vivid-worlds-v2.1.3.zip",
-    "kind": "mod",
-    "available": true,
-    "catalogSource": "gen1"
-  },
-  {
     "id": "YoDrehDenSwagAuf@overworld_wild_spawns",
     "title": "Wilds of Kanto",
     "author": "YoDrehDenSwagAuf",
@@ -9853,7 +10164,7 @@
     "title": "WoobleDex",
     "author": "Wooble",
     "summary": "Data Only: All 1025 Pokémon in FireRed, LeafGreen, Ruby, Sapphire and Emerald. Catch, train, evolve and battle with every species from Turtwig to Pecharunt.",
-    "version": "1.22.3",
+    "version": "1.23.0",
     "categories": [
       "CONTENT"
     ],
@@ -9886,10 +10197,10 @@
     ],
     "repo": "https://github.com/poooooby/national_dex_gen3",
     "releasePage": "https://github.com/poooooby/national_dex_gen3",
-    "download": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.22.3/national_dex_gen3-1.22.3.zip",
-    "size": 18491621,
-    "mirrorName": "mod--Wooble-national_dex_gen3-1.22.3--national_dex_gen3-1.22.3.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-national_dex_gen3-1.22.3--national_dex_gen3-1.22.3.zip",
+    "download": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.23.0/national_dex_gen3-1.23.0.zip",
+    "size": 18585985,
+    "mirrorName": "mod--Wooble-national_dex_gen3-1.23.0--national_dex_gen3-1.23.0.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-national_dex_gen3-1.23.0--national_dex_gen3-1.23.0.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"
@@ -9899,7 +10210,7 @@
     "title": "WoobleSpritePack",
     "author": "Wooble",
     "summary": "Animated, true-color battle, Pokedex and summary pics for every National Dex species (#1-1025) and party icons for #387-1025 on FireRed, LeafGreen, Ruby, Sapphire and Emerald. Drawn from packed atlase",
-    "version": "1.9.3",
+    "version": "1.11.1",
     "categories": [
       "OTHER"
     ],
@@ -9934,10 +10245,10 @@
     ],
     "repo": "https://github.com/poooooby/g9-battle-sprites-gen3",
     "releasePage": "https://github.com/poooooby/g9-battle-sprites-gen3",
-    "download": "https://github.com/poooooby/g9-battle-sprites-gen3/releases/download/v1.9.3/g9-battle-sprites-gen3-1.9.3.zip",
-    "size": 44464813,
-    "mirrorName": "mod--Wooble-g9-battle-sprites-gen3-1.9.3--g9-battle-sprites-gen3-1.9.3.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-g9-battle-sprites-gen3-1.9.3--g9-battle-sprites-gen3-1.9.3.zip",
+    "download": "https://github.com/poooooby/g9-battle-sprites-gen3/releases/download/v1.11.1/g9-battle-sprites-gen3-1.11.1.zip",
+    "size": 48471993,
+    "mirrorName": "mod--Wooble-g9-battle-sprites-gen3-1.11.1--g9-battle-sprites-gen3-1.11.1.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-g9-battle-sprites-gen3-1.11.1--g9-battle-sprites-gen3-1.11.1.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"
@@ -9947,7 +10258,7 @@
     "title": "WoobOS",
     "author": "Wooble",
     "summary": "Every PC in a Pokémon Center, and the one in your bedroom, opens a desktop in a sleek monitor instead of a text menu.",
-    "version": "0.33.0",
+    "version": "0.34.0",
     "categories": [
       "UI"
     ],
@@ -9982,10 +10293,10 @@
     ],
     "repo": "https://github.com/poooooby/woob_os",
     "releasePage": "https://github.com/poooooby/woob_os",
-    "download": "https://github.com/poooooby/woob_os/releases/download/v0.33.0/woob_os-0.33.0.zip",
-    "size": 3691089,
-    "mirrorName": "mod--Wooble-woob_os-0.33.0--woob_os-0.33.0.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-woob_os-0.33.0--woob_os-0.33.0.zip",
+    "download": "https://github.com/poooooby/woob_os/releases/download/v0.34.0/woob_os-0.34.0.zip",
+    "size": 3699549,
+    "mirrorName": "mod--Wooble-woob_os-0.34.0--woob_os-0.34.0.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-woob_os-0.34.0--woob_os-0.34.0.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"

@@ -1,3 +1,3 @@
 # Pokemon Gold
 
-236 indexed mods. See `mods.json` for versions, compatibility, provenance, and downloads.
+237 indexed mods. See `mods.json` for versions, compatibility, provenance, and downloads.

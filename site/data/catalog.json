@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-09T07:01:40.201Z",
+  "generatedAt": "2026-12-11T07:00:52.700Z",
   "sources": [
     {
       "id": "gen1",
       "url": "https://raw.githubusercontent.com/bryanthaboi/gen1recomp-mod-index/main/site/data/index.json",
-      "generatedAt": "2026-12-09T03:27:16.454Z"
+      "generatedAt": "2026-12-10T13:45:38.467Z"
     },
     {
       "id": "gen2",
       "url": "https://raw.githubusercontent.com/DuskPromised/gen2recomp-mod-index/main/site/data/index.json",
-      "generatedAt": "2026-12-08T21:55:39.033849+00:00"
+      "generatedAt": "2026-12-11T03:21:54.451741+00:00"
     }
   ],
   "games": [
@@ -231,135 +231,144 @@
         "silver",
         "crystal"
       ],
-      "version": "v0.8.63",
-      "releaseName": "0.8.63",
-      "publishedAt": "2026-12-09T04:19:50Z",
-      "releasePage": "https://github.com/UNDERdecoded/Gen2Recomped/releases/tag/v0.8.63",
+      "version": "v0.8.68",
+      "releaseName": "0.8.68",
+      "publishedAt": "2026-12-11T02:54:49Z",
+      "releasePage": "https://github.com/UNDERdecoded/Gen2Recomped/releases/tag/v0.8.68",
       "assets": [
         {
-          "name": "Gen2Recomped-0.8.63-android.apk",
-          "size": 137118347,
+          "name": "Gen2Recomped-0.8.68-android.apk",
+          "size": 137195561,
           "contentType": "application/vnd.android.package-archive",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.63/Gen2Recomped-0.8.63-android.apk",
-          "mirrorName": "gen2recomp--v0.8.63--Gen2Recomped-0.8.63-android.apk",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.63--Gen2Recomped-0.8.63-android.apk",
-          "digest": "sha256:4d0de35ee65cb2b564bc1193427aa1e56ea38a1b7ad2efe3e42cd14a57fdb198"
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.68/Gen2Recomped-0.8.68-android.apk",
+          "mirrorName": "gen2recomp--v0.8.68--Gen2Recomped-0.8.68-android.apk",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.68--Gen2Recomped-0.8.68-android.apk",
+          "digest": "sha256:3cec0595e81957595695048a03b9b575d548851b84fb6560491bf42c44dcfb27"
         },
         {
-          "name": "Gen2Recomped-0.8.63-ios.ipa",
-          "size": 37870183,
+          "name": "Gen2Recomped-0.8.68-ios.ipa",
+          "size": 37948975,
           "contentType": "application/octet-stream",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.63/Gen2Recomped-0.8.63-ios.ipa",
-          "mirrorName": "gen2recomp--v0.8.63--Gen2Recomped-0.8.63-ios.ipa",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.63--Gen2Recomped-0.8.63-ios.ipa",
-          "digest": "sha256:0aab5db29405cc42262d8bdb5a378baadc92682c7f4bc1b6b3777a6d2062031e"
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.68/Gen2Recomped-0.8.68-ios.ipa",
+          "mirrorName": "gen2recomp--v0.8.68--Gen2Recomped-0.8.68-ios.ipa",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.68--Gen2Recomped-0.8.68-ios.ipa",
+          "digest": "sha256:46975fa006ed9f4d35e22a179c06114a476a07624dea2726f707128501e4ab37"
         },
         {
-          "name": "Gen2Recomped-0.8.63-linux.zip",
-          "size": 101207164,
+          "name": "Gen2Recomped-0.8.68-linux.zip",
+          "size": 101283606,
           "contentType": "application/zip",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.63/Gen2Recomped-0.8.63-linux.zip",
-          "mirrorName": "gen2recomp--v0.8.63--Gen2Recomped-0.8.63-linux.zip",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.63--Gen2Recomped-0.8.63-linux.zip",
-          "digest": "sha256:0578fb3fe387632fe29531373556f08aec320092660028296d50e1c8e58857e4"
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.68/Gen2Recomped-0.8.68-linux.zip",
+          "mirrorName": "gen2recomp--v0.8.68--Gen2Recomped-0.8.68-linux.zip",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.68--Gen2Recomped-0.8.68-linux.zip",
+          "digest": "sha256:503facb40e9913ccfcee54e278035f138fe8900e73dcdf5082d08aecf10eba74"
         },
         {
-          "name": "Gen2Recomped-0.8.63-macos.zip",
-          "size": 59089872,
+          "name": "Gen2Recomped-0.8.68-macos.zip",
+          "size": 59168893,
           "contentType": "application/zip",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.63/Gen2Recomped-0.8.63-macos.zip",
-          "mirrorName": "gen2recomp--v0.8.63--Gen2Recomped-0.8.63-macos.zip",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.63--Gen2Recomped-0.8.63-macos.zip",
-          "digest": "sha256:fc88a8dc1549fdb839ccea3a4b5ede29e06a24919181234a35ff41a14ce8ef9a"
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.68/Gen2Recomped-0.8.68-macos.zip",
+          "mirrorName": "gen2recomp--v0.8.68--Gen2Recomped-0.8.68-macos.zip",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.68--Gen2Recomped-0.8.68-macos.zip",
+          "digest": "sha256:596c6de605b0d5fc44ddd2e18cbde97b71a31f918109392df0a31fbbf2be6740"
         },
         {
-          "name": "Gen2Recomped-0.8.63-rg34xxsp-stockos64-mod.zip",
-          "size": 74344574,
+          "name": "Gen2Recomped-0.8.68-ps5.zip",
+          "size": 43766022,
           "contentType": "application/zip",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.63/Gen2Recomped-0.8.63-rg34xxsp-stockos64-mod.zip",
-          "mirrorName": "gen2recomp--v0.8.63--Gen2Recomped-0.8.63-rg34xxsp-stockos64-mod.zip",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.63--Gen2Recomped-0.8.63-rg34xxsp-stockos64-mod.zip",
-          "digest": "sha256:591553604989274fdf2d2ac782f0ce63dac9fb564ea889d1eccf7b78c28ee95f"
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.68/Gen2Recomped-0.8.68-ps5.zip",
+          "mirrorName": "gen2recomp--v0.8.68--Gen2Recomped-0.8.68-ps5.zip",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.68--Gen2Recomped-0.8.68-ps5.zip",
+          "digest": "sha256:4a52afd988d16fc67bcb0a765810f717ab464c8e27f90294a3d394e8b1a2a2a8"
         },
         {
-          "name": "Gen2Recomped-0.8.63-switch.zip",
-          "size": 36905696,
+          "name": "Gen2Recomped-0.8.68-rg34xxsp-stockos64-mod.zip",
+          "size": 74424190,
           "contentType": "application/zip",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.63/Gen2Recomped-0.8.63-switch.zip",
-          "mirrorName": "gen2recomp--v0.8.63--Gen2Recomped-0.8.63-switch.zip",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.63--Gen2Recomped-0.8.63-switch.zip",
-          "digest": "sha256:8dca5a5cd4d23d9072f7c51c6d7394b69e436a392b5bd4c2699f3fac91b2bdbf"
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.68/Gen2Recomped-0.8.68-rg34xxsp-stockos64-mod.zip",
+          "mirrorName": "gen2recomp--v0.8.68--Gen2Recomped-0.8.68-rg34xxsp-stockos64-mod.zip",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.68--Gen2Recomped-0.8.68-rg34xxsp-stockos64-mod.zip",
+          "digest": "sha256:84c43d2852a5827f8aae0673180fbef6686f0aa925d8b938f7f9d215fffaff33"
         },
         {
-          "name": "Gen2Recomped-0.8.63-switch.zip.sha256",
+          "name": "Gen2Recomped-0.8.68-switch.zip",
+          "size": 36982196,
+          "contentType": "application/zip",
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.68/Gen2Recomped-0.8.68-switch.zip",
+          "mirrorName": "gen2recomp--v0.8.68--Gen2Recomped-0.8.68-switch.zip",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.68--Gen2Recomped-0.8.68-switch.zip",
+          "digest": "sha256:0691912be792cca260b9d3347f99e8015767e16d2cf0fd912050ab555b34d94a"
+        },
+        {
+          "name": "Gen2Recomped-0.8.68-switch.zip.sha256",
           "size": 148,
           "contentType": "application/octet-stream",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.63/Gen2Recomped-0.8.63-switch.zip.sha256",
-          "mirrorName": "gen2recomp--v0.8.63--Gen2Recomped-0.8.63-switch.zip.sha256",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.63--Gen2Recomped-0.8.63-switch.zip.sha256",
-          "digest": "sha256:a65365189c0bc6d354f2bce2f6e352a9c2705bbaaff1179c79640e3b30c01ee8"
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.68/Gen2Recomped-0.8.68-switch.zip.sha256",
+          "mirrorName": "gen2recomp--v0.8.68--Gen2Recomped-0.8.68-switch.zip.sha256",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.68--Gen2Recomped-0.8.68-switch.zip.sha256",
+          "digest": "sha256:e05df6b71711c8437fd362204d49711579d155b20ca0989922f5927557d52f97"
         },
         {
-          "name": "Gen2Recomped-0.8.63-windows.cer",
+          "name": "Gen2Recomped-0.8.68-windows.cer",
           "size": 784,
           "contentType": "application/pkix-cert",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.63/Gen2Recomped-0.8.63-windows.cer",
-          "mirrorName": "gen2recomp--v0.8.63--Gen2Recomped-0.8.63-windows.cer",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.63--Gen2Recomped-0.8.63-windows.cer",
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.68/Gen2Recomped-0.8.68-windows.cer",
+          "mirrorName": "gen2recomp--v0.8.68--Gen2Recomped-0.8.68-windows.cer",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.68--Gen2Recomped-0.8.68-windows.cer",
           "digest": "sha256:83c119dc19b69b0e8c235196f3044fe913699a9cfb28cb8839565536ccdba406"
         },
         {
-          "name": "Gen2Recomped-0.8.63-windows.msix",
-          "size": 76126773,
+          "name": "Gen2Recomped-0.8.68-windows.msix",
+          "size": 76204851,
           "contentType": "application/msix",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.63/Gen2Recomped-0.8.63-windows.msix",
-          "mirrorName": "gen2recomp--v0.8.63--Gen2Recomped-0.8.63-windows.msix",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.63--Gen2Recomped-0.8.63-windows.msix",
-          "digest": "sha256:402bc003a08d8dec6f8ef1aee23aaa92c256a32406d984f3c060a7d29f1a646a"
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.68/Gen2Recomped-0.8.68-windows.msix",
+          "mirrorName": "gen2recomp--v0.8.68--Gen2Recomped-0.8.68-windows.msix",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.68--Gen2Recomped-0.8.68-windows.msix",
+          "digest": "sha256:a7f2922934adeae26e5651490a3da1f56022efb920811306523a73d039d98901"
         },
         {
-          "name": "Gen2Recomped-0.8.63-windows.zip",
-          "size": 75854097,
+          "name": "Gen2Recomped-0.8.68-windows.zip",
+          "size": 75928606,
           "contentType": "application/zip",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.63/Gen2Recomped-0.8.63-windows.zip",
-          "mirrorName": "gen2recomp--v0.8.63--Gen2Recomped-0.8.63-windows.zip",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.63--Gen2Recomped-0.8.63-windows.zip",
-          "digest": "sha256:7003f43ecb3e95ddfdaf3b76c389075282f39eb1bde5f897566ee6ab375a4558"
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.68/Gen2Recomped-0.8.68-windows.zip",
+          "mirrorName": "gen2recomp--v0.8.68--Gen2Recomped-0.8.68-windows.zip",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.68--Gen2Recomped-0.8.68-windows.zip",
+          "digest": "sha256:b18aadc85e90f8752c08c7158194e6e86749b8d430fc75eeb63aeecf8f8793fe"
         },
         {
-          "name": "Gen2Recomped-0.8.63-xbox-uwp.zip",
-          "size": 39853775,
+          "name": "Gen2Recomped-0.8.68-xbox-uwp.zip",
+          "size": 39930055,
           "contentType": "application/zip",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.63/Gen2Recomped-0.8.63-xbox-uwp.zip",
-          "mirrorName": "gen2recomp--v0.8.63--Gen2Recomped-0.8.63-xbox-uwp.zip",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.63--Gen2Recomped-0.8.63-xbox-uwp.zip",
-          "digest": "sha256:690b315017a845a9a27c31a30a71e4fc266b5e7d540c278ae03846d0bd7fe35e"
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.68/Gen2Recomped-0.8.68-xbox-uwp.zip",
+          "mirrorName": "gen2recomp--v0.8.68--Gen2Recomped-0.8.68-xbox-uwp.zip",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.68--Gen2Recomped-0.8.68-xbox-uwp.zip",
+          "digest": "sha256:1b4ddc6279d2426fdff837ede1ba6bdc2d50ad391c7cc34d41bf65f3598c89fa"
         },
         {
-          "name": "Gen2Recomped-0.8.63.love",
-          "size": 30568200,
+          "name": "Gen2Recomped-0.8.68.love",
+          "size": 30646718,
           "contentType": "application/octet-stream",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.63/Gen2Recomped-0.8.63.love",
-          "mirrorName": "gen2recomp--v0.8.63--Gen2Recomped-0.8.63.love",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.63--Gen2Recomped-0.8.63.love",
-          "digest": "sha256:edf879156494dc00b6c13002df5ba2aefcfe3757fba90ebb6facecf9f032347a"
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.68/Gen2Recomped-0.8.68.love",
+          "mirrorName": "gen2recomp--v0.8.68--Gen2Recomped-0.8.68.love",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.68--Gen2Recomped-0.8.68.love",
+          "digest": "sha256:095b029700d63e3717bd0386538da33da995b4f252732e79ab821b322e09bd20"
         },
         {
           "name": "sha256sums.txt",
-          "size": 1183,
+          "size": 1277,
           "contentType": "text/plain; charset=utf-8",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.63/sha256sums.txt",
-          "mirrorName": "gen2recomp--v0.8.63--sha256sums.txt",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.63--sha256sums.txt",
-          "digest": "sha256:b04bc186405d6b26567b133f0e9f9828dc08bf6a2b3da9a19356499f38e67b46"
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.68/sha256sums.txt",
+          "mirrorName": "gen2recomp--v0.8.68--sha256sums.txt",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.68--sha256sums.txt",
+          "digest": "sha256:e463699d4d47f523658a558fca652f20b74289c746bcad389ee7a9b31fdd5dea"
         },
         {
           "name": "source.zip",
           "size": null,
           "contentType": "application/zip",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/archive/refs/tags/v0.8.63.zip",
-          "mirrorName": "gen2recomp--v0.8.63--source.zip",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.63--source.zip",
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/archive/refs/tags/v0.8.68.zip",
+          "mirrorName": "gen2recomp--v0.8.68--source.zip",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.68--source.zip",
           "digest": null,
           "source": true
         }
@@ -371,171 +380,171 @@
       "repo": "mamesj/fulldex",
       "folder": "Pokemon fulldex",
       "games": [],
-      "version": "v1.9.0",
-      "releaseName": "FullDex 1.9",
-      "publishedAt": "2026-12-08T20:57:19Z",
-      "releasePage": "https://github.com/mamesj/fulldex/releases/tag/v1.9.0",
+      "version": "v1.9.1",
+      "releaseName": "FullDex 1.9.1",
+      "publishedAt": "2026-12-09T22:55:03Z",
+      "releasePage": "https://github.com/mamesj/fulldex/releases/tag/v1.9.1",
       "assets": [
         {
           "name": "HOW-TO-ANDROID.txt",
           "size": 1563,
           "contentType": "text/plain; charset=utf-8",
-          "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.0/HOW-TO-ANDROID.txt",
-          "mirrorName": "fulldex--v1.9.0--HOW-TO-ANDROID.txt",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.0--HOW-TO-ANDROID.txt",
+          "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.1/HOW-TO-ANDROID.txt",
+          "mirrorName": "fulldex--v1.9.1--HOW-TO-ANDROID.txt",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.1--HOW-TO-ANDROID.txt",
           "digest": "sha256:45ae401938232001be263737271f15f58da5726ac34b996f6ff75d8875799ac4"
         },
         {
           "name": "HOW-TO-IPHONE-IPAD.txt",
           "size": 1472,
           "contentType": "text/plain; charset=utf-8",
-          "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.0/HOW-TO-IPHONE-IPAD.txt",
-          "mirrorName": "fulldex--v1.9.0--HOW-TO-IPHONE-IPAD.txt",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.0--HOW-TO-IPHONE-IPAD.txt",
+          "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.1/HOW-TO-IPHONE-IPAD.txt",
+          "mirrorName": "fulldex--v1.9.1--HOW-TO-IPHONE-IPAD.txt",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.1--HOW-TO-IPHONE-IPAD.txt",
           "digest": "sha256:5cac9d23b3fb4cc1d71f56dde65b6f58516f181652dbd56b61871a0acae50d44"
         },
         {
           "name": "HOW-TO-LINUX-APPIMAGE.txt",
           "size": 1383,
           "contentType": "text/plain; charset=utf-8",
-          "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.0/HOW-TO-LINUX-APPIMAGE.txt",
-          "mirrorName": "fulldex--v1.9.0--HOW-TO-LINUX-APPIMAGE.txt",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.0--HOW-TO-LINUX-APPIMAGE.txt",
+          "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.1/HOW-TO-LINUX-APPIMAGE.txt",
+          "mirrorName": "fulldex--v1.9.1--HOW-TO-LINUX-APPIMAGE.txt",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.1--HOW-TO-LINUX-APPIMAGE.txt",
           "digest": "sha256:fb4bee8a0c06edc79ef3e742ab470621ba89bba0f79c236e9d7340a6720f9c58"
         },
         {
           "name": "HOW-TO-MAC.txt",
           "size": 1166,
           "contentType": "text/plain; charset=utf-8",
-          "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.0/HOW-TO-MAC.txt",
-          "mirrorName": "fulldex--v1.9.0--HOW-TO-MAC.txt",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.0--HOW-TO-MAC.txt",
+          "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.1/HOW-TO-MAC.txt",
+          "mirrorName": "fulldex--v1.9.1--HOW-TO-MAC.txt",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.1--HOW-TO-MAC.txt",
           "digest": "sha256:d49222bc34cf722d107fcde334626d61d1c981920b5157cbfcf54f93ea4ec98b"
         },
         {
           "name": "pokemon-ds-wide-all-switch.zip",
-          "size": 18809104,
+          "size": 18865718,
           "contentType": "application/zip",
-          "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.0/pokemon-ds-wide-all-switch.zip",
-          "mirrorName": "fulldex--v1.9.0--pokemon-ds-wide-all-switch.zip",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.0--pokemon-ds-wide-all-switch.zip",
-          "digest": "sha256:c148fa6b44491d6bb1ed71c45928f9b5cc2fc3a8db0dc3df17c0c3796d600b81"
+          "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.1/pokemon-ds-wide-all-switch.zip",
+          "mirrorName": "fulldex--v1.9.1--pokemon-ds-wide-all-switch.zip",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.1--pokemon-ds-wide-all-switch.zip",
+          "digest": "sha256:d7a2abaadb4c46d627832ed34f08f730ea14ee55895e06dba42fce460f1f74a5"
         },
         {
           "name": "pokemon-ds-wide-android.apk",
-          "size": 112513150,
+          "size": 116658304,
           "contentType": "application/vnd.android.package-archive",
-          "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.0/pokemon-ds-wide-android.apk",
-          "mirrorName": "fulldex--v1.9.0--pokemon-ds-wide-android.apk",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.0--pokemon-ds-wide-android.apk",
-          "digest": "sha256:c0a839a158699ef8540d5aec9bc683cdd8f44d1b980151eeb60dc1eb1dc45394"
+          "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.1/pokemon-ds-wide-android.apk",
+          "mirrorName": "fulldex--v1.9.1--pokemon-ds-wide-android.apk",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.1--pokemon-ds-wide-android.apk",
+          "digest": "sha256:eb8572615a21ebb20a0dd6efcd773c4d57e05fcaf1bad79c2da2b33904fe2e84"
         },
         {
           "name": "pokemon-ds-wide-ios.ipa",
-          "size": 23511786,
+          "size": 25121340,
           "contentType": "application/octet-stream",
-          "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.0/pokemon-ds-wide-ios.ipa",
-          "mirrorName": "fulldex--v1.9.0--pokemon-ds-wide-ios.ipa",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.0--pokemon-ds-wide-ios.ipa",
-          "digest": "sha256:a64ddddc141a81a6ddaa8fde323566ab60141bb954c4178b7e3b9e833f21c796"
+          "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.1/pokemon-ds-wide-ios.ipa",
+          "mirrorName": "fulldex--v1.9.1--pokemon-ds-wide-ios.ipa",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.1--pokemon-ds-wide-ios.ipa",
+          "digest": "sha256:312f84db30487d65f1c69e05a76af74d2b4e4276113ae412c000382827d562ca"
         },
         {
           "name": "pokemon-ds-wide-pc-linux-aarch64.AppImage",
-          "size": 17136136,
+          "size": 17037832,
           "contentType": "application/vnd.appimage",
-          "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.0/pokemon-ds-wide-pc-linux-aarch64.AppImage",
-          "mirrorName": "fulldex--v1.9.0--pokemon-ds-wide-pc-linux-aarch64.AppImage",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.0--pokemon-ds-wide-pc-linux-aarch64.AppImage",
-          "digest": "sha256:d5cf0e3bd66291fa0f7c5726872d4e56fb26c7fa0e5cbd99f6b6d3656ec90503"
+          "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.1/pokemon-ds-wide-pc-linux-aarch64.AppImage",
+          "mirrorName": "fulldex--v1.9.1--pokemon-ds-wide-pc-linux-aarch64.AppImage",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.1--pokemon-ds-wide-pc-linux-aarch64.AppImage",
+          "digest": "sha256:c27b50445507799c173f0ff26a861c41f03353c1cb7a45ab04b8f7e435d31e82"
         },
         {
           "name": "pokemon-ds-wide-pc-linux-aarch64.AppImage.zsync",
-          "size": 58829,
+          "size": 58493,
           "contentType": "application/octet-stream",
-          "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.0/pokemon-ds-wide-pc-linux-aarch64.AppImage.zsync",
-          "mirrorName": "fulldex--v1.9.0--pokemon-ds-wide-pc-linux-aarch64.AppImage.zsync",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.0--pokemon-ds-wide-pc-linux-aarch64.AppImage.zsync",
-          "digest": "sha256:620c47d184d07b77a28c972ae831c0757481ea373793b900e6fe6e41ed001e55"
+          "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.1/pokemon-ds-wide-pc-linux-aarch64.AppImage.zsync",
+          "mirrorName": "fulldex--v1.9.1--pokemon-ds-wide-pc-linux-aarch64.AppImage.zsync",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.1--pokemon-ds-wide-pc-linux-aarch64.AppImage.zsync",
+          "digest": "sha256:492462e2777fca7188dbbc7564b0d4ead3643289c238e64d513627038dc0fb07"
         },
         {
           "name": "pokemon-ds-wide-pc-linux-aarch64.tar.gz",
-          "size": 17860946,
+          "size": 17752726,
           "contentType": "application/x-gtar",
-          "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.0/pokemon-ds-wide-pc-linux-aarch64.tar.gz",
-          "mirrorName": "fulldex--v1.9.0--pokemon-ds-wide-pc-linux-aarch64.tar.gz",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.0--pokemon-ds-wide-pc-linux-aarch64.tar.gz",
-          "digest": "sha256:1504fdd3cac04969a2f4d2325ef249117b14fd7a128cf8da840f05b10fdc70e0"
+          "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.1/pokemon-ds-wide-pc-linux-aarch64.tar.gz",
+          "mirrorName": "fulldex--v1.9.1--pokemon-ds-wide-pc-linux-aarch64.tar.gz",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.1--pokemon-ds-wide-pc-linux-aarch64.tar.gz",
+          "digest": "sha256:e1350107ef1522707d340bd9d95eb3c358c7590d7f3fba1c5fe16dbb931e6238"
         },
         {
           "name": "pokemon-ds-wide-pc-linux-x86_64.AppImage",
-          "size": 109554168,
+          "size": 109689336,
           "contentType": "application/vnd.appimage",
-          "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.0/pokemon-ds-wide-pc-linux-x86_64.AppImage",
-          "mirrorName": "fulldex--v1.9.0--pokemon-ds-wide-pc-linux-x86_64.AppImage",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.0--pokemon-ds-wide-pc-linux-x86_64.AppImage",
-          "digest": "sha256:9faf4fb80f0cbde4cd4735c471707b643b78a59ab9f812f4ceae8c21a535e8f2"
+          "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.1/pokemon-ds-wide-pc-linux-x86_64.AppImage",
+          "mirrorName": "fulldex--v1.9.1--pokemon-ds-wide-pc-linux-x86_64.AppImage",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.1--pokemon-ds-wide-pc-linux-x86_64.AppImage",
+          "digest": "sha256:0d5306924c896756bc14435a8626100d065599ea0070302740a8bdd8e5d82380"
         },
         {
           "name": "pokemon-ds-wide-pc-linux-x86_64.AppImage.zsync",
-          "size": 187481,
+          "size": 187712,
           "contentType": "application/octet-stream",
-          "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.0/pokemon-ds-wide-pc-linux-x86_64.AppImage.zsync",
-          "mirrorName": "fulldex--v1.9.0--pokemon-ds-wide-pc-linux-x86_64.AppImage.zsync",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.0--pokemon-ds-wide-pc-linux-x86_64.AppImage.zsync",
-          "digest": "sha256:5e6d2df769cd4d9db4274cfacf42fddb854a9a400f1c09019c420d9f60bed214"
+          "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.1/pokemon-ds-wide-pc-linux-x86_64.AppImage.zsync",
+          "mirrorName": "fulldex--v1.9.1--pokemon-ds-wide-pc-linux-x86_64.AppImage.zsync",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.1--pokemon-ds-wide-pc-linux-x86_64.AppImage.zsync",
+          "digest": "sha256:9c7998add85239540c1b7314b11aa6a2c1b321b9ba7a4372ac754bff850b5764"
         },
         {
           "name": "pokemon-ds-wide-pc-linux-x86_64.tar.gz",
-          "size": 122110267,
+          "size": 122247134,
           "contentType": "application/x-gtar",
-          "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.0/pokemon-ds-wide-pc-linux-x86_64.tar.gz",
-          "mirrorName": "fulldex--v1.9.0--pokemon-ds-wide-pc-linux-x86_64.tar.gz",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.0--pokemon-ds-wide-pc-linux-x86_64.tar.gz",
-          "digest": "sha256:49abbcbee532fae41b557d4c07b7d2b6e4e5b854aee127367a94b35a003dfe9f"
+          "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.1/pokemon-ds-wide-pc-linux-x86_64.tar.gz",
+          "mirrorName": "fulldex--v1.9.1--pokemon-ds-wide-pc-linux-x86_64.tar.gz",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.1--pokemon-ds-wide-pc-linux-x86_64.tar.gz",
+          "digest": "sha256:20cffae1348cabd84419dde71315fe4c5900097a10fcd7fc5a8e3f1175179cc8"
         },
         {
           "name": "pokemon-ds-wide-pc-macos-arm64.zip",
-          "size": 131264024,
+          "size": 133077808,
           "contentType": "application/zip",
-          "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.0/pokemon-ds-wide-pc-macos-arm64.zip",
-          "mirrorName": "fulldex--v1.9.0--pokemon-ds-wide-pc-macos-arm64.zip",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.0--pokemon-ds-wide-pc-macos-arm64.zip",
-          "digest": "sha256:9cb660f30a41f0fd52cb5557c2427a694792d19dd12f57dde334c0247404cdf5"
+          "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.1/pokemon-ds-wide-pc-macos-arm64.zip",
+          "mirrorName": "fulldex--v1.9.1--pokemon-ds-wide-pc-macos-arm64.zip",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.1--pokemon-ds-wide-pc-macos-arm64.zip",
+          "digest": "sha256:aa588c73b3d680aa440ed15f7c1266fb9ee5ecb4eeceafd8dd4c5b7fdafae86f"
         },
         {
           "name": "pokemon-ds-wide-pc-macos-x86_64.zip",
-          "size": 16240946,
+          "size": 17898687,
           "contentType": "application/zip",
-          "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.0/pokemon-ds-wide-pc-macos-x86_64.zip",
-          "mirrorName": "fulldex--v1.9.0--pokemon-ds-wide-pc-macos-x86_64.zip",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.0--pokemon-ds-wide-pc-macos-x86_64.zip",
-          "digest": "sha256:39575aafabea8c189875190cdb560c382677352bb4fbbd3637cef63a281465bd"
+          "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.1/pokemon-ds-wide-pc-macos-x86_64.zip",
+          "mirrorName": "fulldex--v1.9.1--pokemon-ds-wide-pc-macos-x86_64.zip",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.1--pokemon-ds-wide-pc-macos-x86_64.zip",
+          "digest": "sha256:91bcc0dbdb75da54cbe7ce7a805c1879486e39a912138efca2c086f083f2c59d"
         },
         {
           "name": "pokemon-ds-wide-pc-windows-x86_64.zip",
-          "size": 102888026,
+          "size": 102971765,
           "contentType": "application/zip",
-          "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.0/pokemon-ds-wide-pc-windows-x86_64.zip",
-          "mirrorName": "fulldex--v1.9.0--pokemon-ds-wide-pc-windows-x86_64.zip",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.0--pokemon-ds-wide-pc-windows-x86_64.zip",
-          "digest": "sha256:74f99c5c6122876b4eb9f0cb11337347e088f808e413892743af5cb84302896d"
+          "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.1/pokemon-ds-wide-pc-windows-x86_64.zip",
+          "mirrorName": "fulldex--v1.9.1--pokemon-ds-wide-pc-windows-x86_64.zip",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.1--pokemon-ds-wide-pc-windows-x86_64.zip",
+          "digest": "sha256:93eb6077a062fc06e6a2e570bf6ac870492653283d31cab7b758db79cb17d2fe"
         },
         {
           "name": "SHA256SUMS.txt",
           "size": 1588,
           "contentType": "text/plain; charset=utf-8",
-          "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.0/SHA256SUMS.txt",
-          "mirrorName": "fulldex--v1.9.0--SHA256SUMS.txt",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.0--SHA256SUMS.txt",
-          "digest": "sha256:1d27fbf45899d48ff6c1ada723caccc5e14c3ac6e1007f8a3460c47a3fe824ca"
+          "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.1/SHA256SUMS.txt",
+          "mirrorName": "fulldex--v1.9.1--SHA256SUMS.txt",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.1--SHA256SUMS.txt",
+          "digest": "sha256:d6cb666f4618e21a498207d1809b7730a62882d391a7a69c15afe9c6fbfc2010"
         },
         {
           "name": "source.zip",
           "size": null,
           "contentType": "application/zip",
-          "download": "https://github.com/mamesj/fulldex/archive/refs/tags/v1.9.0.zip",
-          "mirrorName": "fulldex--v1.9.0--source.zip",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.0--source.zip",
+          "download": "https://github.com/mamesj/fulldex/archive/refs/tags/v1.9.1.zip",
+          "mirrorName": "fulldex--v1.9.1--source.zip",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.1--source.zip",
           "digest": null,
           "source": true
         }
@@ -2680,6 +2689,50 @@
       "catalogSource": "gen1"
     },
     {
+      "id": "somekindawizard@day_night",
+      "title": "Day & Night",
+      "author": "somekindawizard",
+      "summary": "Morning, day, evening and night on Emerald, Ruby and Sapphire's outdoor maps, following the game's clock, with lit windows and doors after dark.",
+      "version": "1.1.0",
+      "categories": [
+        "ART"
+      ],
+      "tags": [
+        "time of day",
+        "night",
+        "lighting",
+        "visual",
+        "emerald",
+        "ruby",
+        "sapphire"
+      ],
+      "api": 2,
+      "profile": "content",
+      "permissions": [
+        "engine_internals"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "license": "MIT",
+      "games": [
+        "emerald",
+        "ruby",
+        "sapphire"
+      ],
+      "apps": [
+        "gen1recomp"
+      ],
+      "repo": "https://github.com/somekindawizard/rse-day-night",
+      "releasePage": "https://github.com/somekindawizard/rse-day-night",
+      "download": "https://github.com/somekindawizard/rse-day-night/releases/download/v1.1.0/day_night-1.1.0.zip",
+      "size": 194444,
+      "mirrorName": "mod--somekindawizard-day_night-1.1.0--day_night-1.1.0.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--somekindawizard-day_night-1.1.0--day_night-1.1.0.zip",
+      "kind": "mod",
+      "available": true,
+      "catalogSource": "gen1"
+    },
+    {
       "id": "CapnJames95@daycare-viewer",
       "title": "Day Care Viewer",
       "author": "CapnJames95",
@@ -3966,7 +4019,7 @@
       "title": "Facets",
       "author": "ElvieBlooms",
       "summary": "New looks for all eleven games: every NPC, trainer and Pokémon, battle scenes and boxes, windows and Game Boy screen filters.",
-      "version": "1.3.4",
+      "version": "1.3.5",
       "categories": [
         "ART",
         "UI"
@@ -4007,10 +4060,10 @@
       ],
       "repo": "https://github.com/ElvieBlooms/facets",
       "releasePage": "https://github.com/ElvieBlooms/facets",
-      "download": "https://github.com/ElvieBlooms/facets/releases/download/v1.3.4/facets-1.3.4.zip",
-      "size": 5645248,
-      "mirrorName": "mod--ElvieBlooms-facets-1.3.4--facets-1.3.4.zip",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--ElvieBlooms-facets-1.3.4--facets-1.3.4.zip",
+      "download": "https://github.com/ElvieBlooms/facets/releases/download/v1.3.5/facets-1.3.5.zip",
+      "size": 5803626,
+      "mirrorName": "mod--ElvieBlooms-facets-1.3.5--facets-1.3.5.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--ElvieBlooms-facets-1.3.5--facets-1.3.5.zip",
       "kind": "mod",
       "available": true,
       "catalogSource": "gen1"
@@ -7850,6 +7903,46 @@
       "catalogSource": "gen1"
     },
     {
+      "id": "Connor-Miller@map_randomizer",
+      "title": "Map Randomizer",
+      "author": "Connor-Miller",
+      "summary": "Crystal door randomizer: every door and warp shuffled two-way, only seeds proven beatable without stranding you. Johto or full game, level scaling with three difficulties, optional level cap.",
+      "version": "0.2.9",
+      "categories": [
+        "GAMEPLAY"
+      ],
+      "tags": [
+        "randomizer",
+        "warps",
+        "doors",
+        "crystal",
+        "seeded"
+      ],
+      "api": 3,
+      "profile": "overhaul",
+      "permissions": [
+        "engine_internals"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "license": "MIT",
+      "games": [
+        "crystal"
+      ],
+      "apps": [
+        "gen1recomp"
+      ],
+      "repo": "https://github.com/Connor-Miller/map_randomizer",
+      "releasePage": "https://github.com/Connor-Miller/map_randomizer",
+      "download": "https://github.com/Connor-Miller/map_randomizer/releases/download/v0.2.9/map_randomizer-0.2.9.zip",
+      "size": 142946,
+      "mirrorName": "mod--Connor-Miller-map_randomizer-0.2.9--map_randomizer-0.2.9.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Connor-Miller-map_randomizer-0.2.9--map_randomizer-0.2.9.zip",
+      "kind": "mod",
+      "available": true,
+      "catalogSource": "gen1"
+    },
+    {
       "id": "hunter6571@max-bag-capacity-gen2",
       "title": "Max Bag Capacity Gen 2",
       "author": "hunter6571",
@@ -8563,6 +8656,59 @@
       "kind": "mod",
       "available": true,
       "catalogSource": "community-discovery"
+    },
+    {
+      "id": "rogazrok@mouse_touch_support",
+      "title": "Mouse & Touch Support",
+      "author": "rogazrok",
+      "summary": "Play with the mouse or by touch: point at menu rows, click to choose, drag party Pokémon to switch, type names on the keyboard. All 11 games.",
+      "version": "1.0.0",
+      "categories": [
+        "UI",
+        "QOL"
+      ],
+      "tags": [
+        "mouse",
+        "touch",
+        "controls",
+        "menus",
+        "keyboard",
+        "mobile",
+        "qol"
+      ],
+      "api": 2,
+      "profile": "content",
+      "permissions": [
+        "engine_internals"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "license": "MIT",
+      "games": [
+        "red",
+        "blue",
+        "yellow",
+        "gold",
+        "silver",
+        "crystal",
+        "firered",
+        "leafgreen",
+        "ruby",
+        "sapphire",
+        "emerald"
+      ],
+      "apps": [
+        "gen1recomp"
+      ],
+      "repo": "https://github.com/rogazrok/mouse-touch-support",
+      "releasePage": "https://github.com/rogazrok/mouse-touch-support",
+      "download": "https://github.com/rogazrok/mouse-touch-support/releases/download/v1.0.0/mouse_touch_support-1.0.0.zip",
+      "size": 96887,
+      "mirrorName": "mod--rogazrok-mouse_touch_support-1.0.0--mouse_touch_support-1.0.0.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--rogazrok-mouse_touch_support-1.0.0--mouse_touch_support-1.0.0.zip",
+      "kind": "mod",
+      "available": true,
+      "catalogSource": "gen1"
     },
     {
       "id": "javi5cript@click_to_move",
@@ -13650,6 +13796,223 @@
       "catalogSource": "gen1"
     },
     {
+      "id": "MarcoAFSchaefer@trainer_controls",
+      "title": "Trainer Controls",
+      "author": "MarcoAFSchaefer",
+      "summary": "Remap everything: game buttons, speed, quick save/load, zoom and field shortcuts (Cut, Surf, Fly, Bicycle...) on keyboard, mouse and gamepad, with PlayStation, Xbox and Nintendo button names.",
+      "version": "0.4.0",
+      "categories": [
+        "GAMEPLAY",
+        "QOL"
+      ],
+      "tags": [
+        "controls",
+        "keybinds",
+        "gamepad",
+        "shortcuts",
+        "frlg"
+      ],
+      "api": 3,
+      "profile": "content",
+      "permissions": [
+        "engine_internals"
+      ],
+      "dependencies": [],
+      "conflicts": [
+        "pad_shortcuts"
+      ],
+      "license": "MIT",
+      "games": [
+        "firered",
+        "leafgreen"
+      ],
+      "apps": [
+        "gen1recomp"
+      ],
+      "repo": "https://github.com/MarcoAFSchaefer/trainer-controls",
+      "releasePage": "https://github.com/MarcoAFSchaefer/trainer-controls",
+      "download": "https://github.com/MarcoAFSchaefer/trainer-controls/releases/download/v0.4.0/trainer_controls-0.4.0.zip",
+      "size": 74301,
+      "mirrorName": "mod--MarcoAFSchaefer-trainer_controls-0.4.0--trainer_controls-0.4.0.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MarcoAFSchaefer-trainer_controls-0.4.0--trainer_controls-0.4.0.zip",
+      "kind": "mod",
+      "available": true,
+      "catalogSource": "gen1"
+    },
+    {
+      "id": "MarcoAFSchaefer@trainer_desk",
+      "title": "Trainer Desk",
+      "author": "MarcoAFSchaefer",
+      "summary": "An IDE-style layout: the game in the middle, dockable tabbed panels from other mods around it, with draggable dividers and themes.",
+      "version": "0.9.0",
+      "categories": [
+        "UI",
+        "LIBRARY"
+      ],
+      "tags": [
+        "ide",
+        "dock",
+        "panels",
+        "layout",
+        "frlg"
+      ],
+      "api": 3,
+      "profile": "content",
+      "permissions": [
+        "engine_internals"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "license": "MIT",
+      "games": [
+        "firered",
+        "leafgreen",
+        "ruby",
+        "sapphire",
+        "emerald"
+      ],
+      "apps": [
+        "gen1recomp"
+      ],
+      "repo": "https://github.com/MarcoAFSchaefer/trainer-desk",
+      "releasePage": "https://github.com/MarcoAFSchaefer/trainer-desk",
+      "download": "https://github.com/MarcoAFSchaefer/trainer-desk/releases/download/v0.9.0/trainer_desk-0.9.0.zip",
+      "size": 105800,
+      "mirrorName": "mod--MarcoAFSchaefer-trainer_desk-0.9.0--trainer_desk-0.9.0.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MarcoAFSchaefer-trainer_desk-0.9.0--trainer_desk-0.9.0.zip",
+      "kind": "mod",
+      "available": true,
+      "catalogSource": "gen1"
+    },
+    {
+      "id": "MarcoAFSchaefer@trainer_journey",
+      "title": "Trainer Journey",
+      "author": "MarcoAFSchaefer",
+      "summary": "Where to go next in FireRed/LeafGreen: story steps, HMs and key items, obstacles, post-game and Pokédex rewards, read from your save. Spoiler-free by default.",
+      "version": "0.5.0",
+      "categories": [
+        "UI",
+        "QOL"
+      ],
+      "tags": [
+        "guide",
+        "walkthrough",
+        "objectives",
+        "frlg"
+      ],
+      "api": 3,
+      "profile": "content",
+      "permissions": [
+        "engine_internals"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "license": "MIT",
+      "games": [
+        "firered",
+        "leafgreen"
+      ],
+      "apps": [
+        "gen1recomp"
+      ],
+      "repo": "https://github.com/MarcoAFSchaefer/trainer-journey",
+      "releasePage": "https://github.com/MarcoAFSchaefer/trainer-journey",
+      "download": "https://github.com/MarcoAFSchaefer/trainer-journey/releases/download/v0.5.0/trainer_journey-0.5.0.zip",
+      "size": 119136,
+      "mirrorName": "mod--MarcoAFSchaefer-trainer_journey-0.5.0--trainer_journey-0.5.0.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MarcoAFSchaefer-trainer_journey-0.5.0--trainer_journey-0.5.0.zip",
+      "kind": "mod",
+      "available": true,
+      "catalogSource": "gen1"
+    },
+    {
+      "id": "MarcoAFSchaefer@trainer_lens",
+      "title": "Trainer Lens",
+      "author": "MarcoAFSchaefer",
+      "summary": "18 panels for FireRed/LeafGreen: catch chances, area Pokémon, IV/EV sheets, held items, maps, Pokédex, PC sorting, field tools and more.",
+      "version": "2.17.0",
+      "categories": [
+        "UI",
+        "QOL"
+      ],
+      "tags": [
+        "panels",
+        "ivs",
+        "evs",
+        "pokedex",
+        "maps",
+        "frlg"
+      ],
+      "api": 3,
+      "profile": "content",
+      "permissions": [
+        "engine_internals",
+        "compute"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "license": "MIT",
+      "games": [
+        "firered",
+        "leafgreen"
+      ],
+      "apps": [
+        "gen1recomp"
+      ],
+      "repo": "https://github.com/MarcoAFSchaefer/trainer-lens",
+      "releasePage": "https://github.com/MarcoAFSchaefer/trainer-lens",
+      "download": "https://github.com/MarcoAFSchaefer/trainer-lens/releases/download/v2.17.0/trainer_lens-2.17.0.zip",
+      "size": 156704,
+      "mirrorName": "mod--MarcoAFSchaefer-trainer_lens-2.17.0--trainer_lens-2.17.0.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MarcoAFSchaefer-trainer_lens-2.17.0--trainer_lens-2.17.0.zip",
+      "kind": "mod",
+      "available": true,
+      "catalogSource": "gen1"
+    },
+    {
+      "id": "MarcoAFSchaefer@trainer_pilot",
+      "title": "Trainer Pilot",
+      "author": "MarcoAFSchaefer",
+      "summary": "A training and hunting bot that plays with the game's own buttons: routes, healing, EV training, shiny and IV hunting, catching, reset hunting.",
+      "version": "0.36.0",
+      "categories": [
+        "GAMEPLAY",
+        "QOL",
+        "TOOL"
+      ],
+      "tags": [
+        "bot",
+        "training",
+        "shiny hunting",
+        "ev training",
+        "frlg"
+      ],
+      "api": 3,
+      "profile": "content",
+      "permissions": [
+        "engine_internals"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "license": "MIT",
+      "games": [
+        "firered",
+        "leafgreen"
+      ],
+      "apps": [
+        "gen1recomp"
+      ],
+      "repo": "https://github.com/MarcoAFSchaefer/trainer-pilot",
+      "releasePage": "https://github.com/MarcoAFSchaefer/trainer-pilot",
+      "download": "https://github.com/MarcoAFSchaefer/trainer-pilot/releases/download/v0.36.0/trainer_pilot-0.36.0.zip",
+      "size": 162868,
+      "mirrorName": "mod--MarcoAFSchaefer-trainer_pilot-0.36.0--trainer_pilot-0.36.0.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MarcoAFSchaefer-trainer_pilot-0.36.0--trainer_pilot-0.36.0.zip",
+      "kind": "mod",
+      "available": true,
+      "catalogSource": "gen1"
+    },
+    {
       "id": "ShaneMcGovernIE@trainer_rematch",
       "title": "Trainer Rematch",
       "author": "ShaneMcGovernIE",
@@ -13738,6 +14101,48 @@
       "size": 1899698,
       "mirrorName": "mod--DarkwarePX-trainer_skins-0.2.0--trainer_skins-0.2.0.zip",
       "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--DarkwarePX-trainer_skins-0.2.0--trainer_skins-0.2.0.zip",
+      "kind": "mod",
+      "available": true,
+      "catalogSource": "gen1"
+    },
+    {
+      "id": "MarcoAFSchaefer@trainer_tactics",
+      "title": "Trainer Tactics",
+      "author": "MarcoAFSchaefer",
+      "summary": "A battle brain: the best play each turn with real damage numbers, shown as advice on the battle screen or played for you (moves, status, set-up, switches). Trainer Pilot uses it when installed.",
+      "version": "0.3.0",
+      "categories": [
+        "GAMEPLAY",
+        "QOL"
+      ],
+      "tags": [
+        "battle",
+        "ai",
+        "advisor",
+        "damage-calc",
+        "frlg"
+      ],
+      "api": 3,
+      "profile": "content",
+      "permissions": [
+        "engine_internals"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "license": "MIT",
+      "games": [
+        "firered",
+        "leafgreen"
+      ],
+      "apps": [
+        "gen1recomp"
+      ],
+      "repo": "https://github.com/MarcoAFSchaefer/trainer-tactics",
+      "releasePage": "https://github.com/MarcoAFSchaefer/trainer-tactics",
+      "download": "https://github.com/MarcoAFSchaefer/trainer-tactics/releases/download/v0.3.0/trainer_tactics-0.3.0.zip",
+      "size": 68653,
+      "mirrorName": "mod--MarcoAFSchaefer-trainer_tactics-0.3.0--trainer_tactics-0.3.0.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MarcoAFSchaefer-trainer_tactics-0.3.0--trainer_tactics-0.3.0.zip",
       "kind": "mod",
       "available": true,
       "catalogSource": "gen1"
@@ -14321,6 +14726,61 @@
       "catalogSource": "gen1"
     },
     {
+      "id": "Wooble@wilds_of_hoenn",
+      "title": "Vivid Worlds",
+      "author": "Wooble",
+      "summary": "Visible, reactive wild Pokémon that live like their kind, plus a partner that follows, forages and battles. For Ruby, Sapphire, Emerald, FireRed and LeafGreen (formerly Wilds of Hoenn).",
+      "version": "2.2.0",
+      "categories": [
+        "GAMEPLAY",
+        "CONTENT",
+        "ART",
+        "OTHER"
+      ],
+      "tags": [
+        "gen3",
+        "wild",
+        "overworld"
+      ],
+      "api": 2,
+      "profile": "content",
+      "permissions": [
+        "engine_internals"
+      ],
+      "dependencies": [],
+      "conflicts": [
+        "wildfollowers",
+        "wilds_of_firered",
+        "untamed_advanced"
+      ],
+      "license": "MIT",
+      "games": [
+        "red",
+        "blue",
+        "yellow",
+        "gold",
+        "silver",
+        "crystal",
+        "firered",
+        "leafgreen",
+        "ruby",
+        "sapphire",
+        "emerald"
+      ],
+      "apps": [
+        "gen1recomp"
+      ],
+      "repo": "https://github.com/poooooby/wilds-of-hoenn",
+      "releasePage": "https://github.com/poooooby/wilds-of-hoenn",
+      "download": "https://github.com/poooooby/wilds-of-hoenn/releases/download/v2.2.0/vivid-worlds-v2.2.0.zip",
+      "size": 28893020,
+      "mirrorName": "mod--Wooble-wilds_of_hoenn-2.2.0--vivid-worlds-v2.2.0.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-wilds_of_hoenn-2.2.0--vivid-worlds-v2.2.0.zip",
+      "kind": "mod",
+      "available": true,
+      "catalogSource": "gen1"
+    },
+    {
       "id": "DavidSchuchert@VOXEL_DEX",
       "title": "Voxel 3D Pokedex",
       "author": "DavidSchuchert",
@@ -14846,62 +15306,6 @@
       "catalogSource": "gen1"
     },
     {
-      "id": "Wooble@wilds_of_hoenn",
-      "title": "Wilds of Hoenn",
-      "author": "Wooble",
-      "summary": "Wild Pokémon in the overworld for all Gen3 games.",
-      "version": "2.1.3",
-      "categories": [
-        "GAMEPLAY",
-        "CONTENT",
-        "ART",
-        "OTHER"
-      ],
-      "tags": [
-        "gen3",
-        "wild",
-        "overworld"
-      ],
-      "api": 2,
-      "profile": "content",
-      "permissions": [
-        "engine_internals"
-      ],
-      "dependencies": [],
-      "conflicts": [
-        "wildfollowers",
-        "wilds_of_firered",
-        "untamed_advanced",
-        "wilds_of_kanto_gen3"
-      ],
-      "license": "MIT",
-      "games": [
-        "red",
-        "blue",
-        "yellow",
-        "gold",
-        "silver",
-        "crystal",
-        "firered",
-        "leafgreen",
-        "ruby",
-        "sapphire",
-        "emerald"
-      ],
-      "apps": [
-        "gen1recomp"
-      ],
-      "repo": "https://github.com/poooooby/wilds-of-hoenn",
-      "releasePage": "https://github.com/poooooby/wilds-of-hoenn",
-      "download": "https://github.com/poooooby/wilds-of-hoenn/releases/download/v2.1.3/vivid-worlds-v2.1.3.zip",
-      "size": 39248960,
-      "mirrorName": "mod--Wooble-wilds_of_hoenn-2.1.3--vivid-worlds-v2.1.3.zip",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-wilds_of_hoenn-2.1.3--vivid-worlds-v2.1.3.zip",
-      "kind": "mod",
-      "available": true,
-      "catalogSource": "gen1"
-    },
-    {
       "id": "YoDrehDenSwagAuf@overworld_wild_spawns",
       "title": "Wilds of Kanto",
       "author": "YoDrehDenSwagAuf",
@@ -15008,7 +15412,7 @@
       "title": "WoobleDex",
       "author": "Wooble",
       "summary": "Data Only: All 1025 Pokémon in FireRed, LeafGreen, Ruby, Sapphire and Emerald. Catch, train, evolve and battle with every species from Turtwig to Pecharunt.",
-      "version": "1.22.3",
+      "version": "1.23.0",
       "categories": [
         "CONTENT"
       ],
@@ -15041,10 +15445,10 @@
       ],
       "repo": "https://github.com/poooooby/national_dex_gen3",
       "releasePage": "https://github.com/poooooby/national_dex_gen3",
-      "download": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.22.3/national_dex_gen3-1.22.3.zip",
-      "size": 18491621,
-      "mirrorName": "mod--Wooble-national_dex_gen3-1.22.3--national_dex_gen3-1.22.3.zip",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-national_dex_gen3-1.22.3--national_dex_gen3-1.22.3.zip",
+      "download": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.23.0/national_dex_gen3-1.23.0.zip",
+      "size": 18585985,
+      "mirrorName": "mod--Wooble-national_dex_gen3-1.23.0--national_dex_gen3-1.23.0.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-national_dex_gen3-1.23.0--national_dex_gen3-1.23.0.zip",
       "kind": "mod",
       "available": true,
       "catalogSource": "gen1"
@@ -15054,7 +15458,7 @@
       "title": "WoobleSpritePack",
       "author": "Wooble",
       "summary": "Animated, true-color battle, Pokedex and summary pics for every National Dex species (#1-1025) and party icons for #387-1025 on FireRed, LeafGreen, Ruby, Sapphire and Emerald. Drawn from packed atlase",
-      "version": "1.9.3",
+      "version": "1.11.1",
       "categories": [
         "OTHER"
       ],
@@ -15089,10 +15493,10 @@
       ],
       "repo": "https://github.com/poooooby/g9-battle-sprites-gen3",
       "releasePage": "https://github.com/poooooby/g9-battle-sprites-gen3",
-      "download": "https://github.com/poooooby/g9-battle-sprites-gen3/releases/download/v1.9.3/g9-battle-sprites-gen3-1.9.3.zip",
-      "size": 44464813,
-      "mirrorName": "mod--Wooble-g9-battle-sprites-gen3-1.9.3--g9-battle-sprites-gen3-1.9.3.zip",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-g9-battle-sprites-gen3-1.9.3--g9-battle-sprites-gen3-1.9.3.zip",
+      "download": "https://github.com/poooooby/g9-battle-sprites-gen3/releases/download/v1.11.1/g9-battle-sprites-gen3-1.11.1.zip",
+      "size": 48471993,
+      "mirrorName": "mod--Wooble-g9-battle-sprites-gen3-1.11.1--g9-battle-sprites-gen3-1.11.1.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-g9-battle-sprites-gen3-1.11.1--g9-battle-sprites-gen3-1.11.1.zip",
       "kind": "mod",
       "available": true,
       "catalogSource": "gen1"
@@ -15102,7 +15506,7 @@
       "title": "WoobOS",
       "author": "Wooble",
       "summary": "Every PC in a Pokémon Center, and the one in your bedroom, opens a desktop in a sleek monitor instead of a text menu.",
-      "version": "0.33.0",
+      "version": "0.34.0",
       "categories": [
         "UI"
       ],
@@ -15137,10 +15541,10 @@
       ],
       "repo": "https://github.com/poooooby/woob_os",
       "releasePage": "https://github.com/poooooby/woob_os",
-      "download": "https://github.com/poooooby/woob_os/releases/download/v0.33.0/woob_os-0.33.0.zip",
-      "size": 3691089,
-      "mirrorName": "mod--Wooble-woob_os-0.33.0--woob_os-0.33.0.zip",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-woob_os-0.33.0--woob_os-0.33.0.zip",
+      "download": "https://github.com/poooooby/woob_os/releases/download/v0.34.0/woob_os-0.34.0.zip",
+      "size": 3699549,
+      "mirrorName": "mod--Wooble-woob_os-0.34.0--woob_os-0.34.0.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-woob_os-0.34.0--woob_os-0.34.0.zip",
       "kind": "mod",
       "available": true,
       "catalogSource": "gen1"

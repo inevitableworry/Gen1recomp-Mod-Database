@@ -4,171 +4,171 @@
   "repo": "mamesj/fulldex",
   "folder": "Pokemon fulldex",
   "games": [],
-  "version": "v1.9.0",
-  "releaseName": "FullDex 1.9",
-  "publishedAt": "2026-12-08T20:57:19Z",
-  "releasePage": "https://github.com/mamesj/fulldex/releases/tag/v1.9.0",
+  "version": "v1.9.1",
+  "releaseName": "FullDex 1.9.1",
+  "publishedAt": "2026-12-09T22:55:03Z",
+  "releasePage": "https://github.com/mamesj/fulldex/releases/tag/v1.9.1",
   "assets": [
     {
       "name": "HOW-TO-ANDROID.txt",
       "size": 1563,
       "contentType": "text/plain; charset=utf-8",
-      "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.0/HOW-TO-ANDROID.txt",
-      "mirrorName": "fulldex--v1.9.0--HOW-TO-ANDROID.txt",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.0--HOW-TO-ANDROID.txt",
+      "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.1/HOW-TO-ANDROID.txt",
+      "mirrorName": "fulldex--v1.9.1--HOW-TO-ANDROID.txt",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.1--HOW-TO-ANDROID.txt",
       "digest": "sha256:45ae401938232001be263737271f15f58da5726ac34b996f6ff75d8875799ac4"
     },
     {
       "name": "HOW-TO-IPHONE-IPAD.txt",
       "size": 1472,
       "contentType": "text/plain; charset=utf-8",
-      "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.0/HOW-TO-IPHONE-IPAD.txt",
-      "mirrorName": "fulldex--v1.9.0--HOW-TO-IPHONE-IPAD.txt",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.0--HOW-TO-IPHONE-IPAD.txt",
+      "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.1/HOW-TO-IPHONE-IPAD.txt",
+      "mirrorName": "fulldex--v1.9.1--HOW-TO-IPHONE-IPAD.txt",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.1--HOW-TO-IPHONE-IPAD.txt",
       "digest": "sha256:5cac9d23b3fb4cc1d71f56dde65b6f58516f181652dbd56b61871a0acae50d44"
     },
     {
       "name": "HOW-TO-LINUX-APPIMAGE.txt",
       "size": 1383,
       "contentType": "text/plain; charset=utf-8",
-      "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.0/HOW-TO-LINUX-APPIMAGE.txt",
-      "mirrorName": "fulldex--v1.9.0--HOW-TO-LINUX-APPIMAGE.txt",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.0--HOW-TO-LINUX-APPIMAGE.txt",
+      "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.1/HOW-TO-LINUX-APPIMAGE.txt",
+      "mirrorName": "fulldex--v1.9.1--HOW-TO-LINUX-APPIMAGE.txt",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.1--HOW-TO-LINUX-APPIMAGE.txt",
       "digest": "sha256:fb4bee8a0c06edc79ef3e742ab470621ba89bba0f79c236e9d7340a6720f9c58"
     },
     {
       "name": "HOW-TO-MAC.txt",
       "size": 1166,
       "contentType": "text/plain; charset=utf-8",
-      "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.0/HOW-TO-MAC.txt",
-      "mirrorName": "fulldex--v1.9.0--HOW-TO-MAC.txt",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.0--HOW-TO-MAC.txt",
+      "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.1/HOW-TO-MAC.txt",
+      "mirrorName": "fulldex--v1.9.1--HOW-TO-MAC.txt",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.1--HOW-TO-MAC.txt",
       "digest": "sha256:d49222bc34cf722d107fcde334626d61d1c981920b5157cbfcf54f93ea4ec98b"
     },
     {
       "name": "pokemon-ds-wide-all-switch.zip",
-      "size": 18809104,
+      "size": 18865718,
       "contentType": "application/zip",
-      "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.0/pokemon-ds-wide-all-switch.zip",
-      "mirrorName": "fulldex--v1.9.0--pokemon-ds-wide-all-switch.zip",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.0--pokemon-ds-wide-all-switch.zip",
-      "digest": "sha256:c148fa6b44491d6bb1ed71c45928f9b5cc2fc3a8db0dc3df17c0c3796d600b81"
+      "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.1/pokemon-ds-wide-all-switch.zip",
+      "mirrorName": "fulldex--v1.9.1--pokemon-ds-wide-all-switch.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.1--pokemon-ds-wide-all-switch.zip",
+      "digest": "sha256:d7a2abaadb4c46d627832ed34f08f730ea14ee55895e06dba42fce460f1f74a5"
     },
     {
       "name": "pokemon-ds-wide-android.apk",
-      "size": 112513150,
+      "size": 116658304,
       "contentType": "application/vnd.android.package-archive",
-      "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.0/pokemon-ds-wide-android.apk",
-      "mirrorName": "fulldex--v1.9.0--pokemon-ds-wide-android.apk",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.0--pokemon-ds-wide-android.apk",
-      "digest": "sha256:c0a839a158699ef8540d5aec9bc683cdd8f44d1b980151eeb60dc1eb1dc45394"
+      "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.1/pokemon-ds-wide-android.apk",
+      "mirrorName": "fulldex--v1.9.1--pokemon-ds-wide-android.apk",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.1--pokemon-ds-wide-android.apk",
+      "digest": "sha256:eb8572615a21ebb20a0dd6efcd773c4d57e05fcaf1bad79c2da2b33904fe2e84"
     },
     {
       "name": "pokemon-ds-wide-ios.ipa",
-      "size": 23511786,
+      "size": 25121340,
       "contentType": "application/octet-stream",
-      "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.0/pokemon-ds-wide-ios.ipa",
-      "mirrorName": "fulldex--v1.9.0--pokemon-ds-wide-ios.ipa",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.0--pokemon-ds-wide-ios.ipa",
-      "digest": "sha256:a64ddddc141a81a6ddaa8fde323566ab60141bb954c4178b7e3b9e833f21c796"
+      "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.1/pokemon-ds-wide-ios.ipa",
+      "mirrorName": "fulldex--v1.9.1--pokemon-ds-wide-ios.ipa",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.1--pokemon-ds-wide-ios.ipa",
+      "digest": "sha256:312f84db30487d65f1c69e05a76af74d2b4e4276113ae412c000382827d562ca"
     },
     {
       "name": "pokemon-ds-wide-pc-linux-aarch64.AppImage",
-      "size": 17136136,
+      "size": 17037832,
       "contentType": "application/vnd.appimage",
-      "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.0/pokemon-ds-wide-pc-linux-aarch64.AppImage",
-      "mirrorName": "fulldex--v1.9.0--pokemon-ds-wide-pc-linux-aarch64.AppImage",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.0--pokemon-ds-wide-pc-linux-aarch64.AppImage",
-      "digest": "sha256:d5cf0e3bd66291fa0f7c5726872d4e56fb26c7fa0e5cbd99f6b6d3656ec90503"
+      "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.1/pokemon-ds-wide-pc-linux-aarch64.AppImage",
+      "mirrorName": "fulldex--v1.9.1--pokemon-ds-wide-pc-linux-aarch64.AppImage",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.1--pokemon-ds-wide-pc-linux-aarch64.AppImage",
+      "digest": "sha256:c27b50445507799c173f0ff26a861c41f03353c1cb7a45ab04b8f7e435d31e82"
     },
     {
       "name": "pokemon-ds-wide-pc-linux-aarch64.AppImage.zsync",
-      "size": 58829,
+      "size": 58493,
       "contentType": "application/octet-stream",
-      "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.0/pokemon-ds-wide-pc-linux-aarch64.AppImage.zsync",
-      "mirrorName": "fulldex--v1.9.0--pokemon-ds-wide-pc-linux-aarch64.AppImage.zsync",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.0--pokemon-ds-wide-pc-linux-aarch64.AppImage.zsync",
-      "digest": "sha256:620c47d184d07b77a28c972ae831c0757481ea373793b900e6fe6e41ed001e55"
+      "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.1/pokemon-ds-wide-pc-linux-aarch64.AppImage.zsync",
+      "mirrorName": "fulldex--v1.9.1--pokemon-ds-wide-pc-linux-aarch64.AppImage.zsync",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.1--pokemon-ds-wide-pc-linux-aarch64.AppImage.zsync",
+      "digest": "sha256:492462e2777fca7188dbbc7564b0d4ead3643289c238e64d513627038dc0fb07"
     },
     {
       "name": "pokemon-ds-wide-pc-linux-aarch64.tar.gz",
-      "size": 17860946,
+      "size": 17752726,
       "contentType": "application/x-gtar",
-      "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.0/pokemon-ds-wide-pc-linux-aarch64.tar.gz",
-      "mirrorName": "fulldex--v1.9.0--pokemon-ds-wide-pc-linux-aarch64.tar.gz",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.0--pokemon-ds-wide-pc-linux-aarch64.tar.gz",
-      "digest": "sha256:1504fdd3cac04969a2f4d2325ef249117b14fd7a128cf8da840f05b10fdc70e0"
+      "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.1/pokemon-ds-wide-pc-linux-aarch64.tar.gz",
+      "mirrorName": "fulldex--v1.9.1--pokemon-ds-wide-pc-linux-aarch64.tar.gz",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.1--pokemon-ds-wide-pc-linux-aarch64.tar.gz",
+      "digest": "sha256:e1350107ef1522707d340bd9d95eb3c358c7590d7f3fba1c5fe16dbb931e6238"
     },
     {
       "name": "pokemon-ds-wide-pc-linux-x86_64.AppImage",
-      "size": 109554168,
+      "size": 109689336,
       "contentType": "application/vnd.appimage",
-      "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.0/pokemon-ds-wide-pc-linux-x86_64.AppImage",
-      "mirrorName": "fulldex--v1.9.0--pokemon-ds-wide-pc-linux-x86_64.AppImage",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.0--pokemon-ds-wide-pc-linux-x86_64.AppImage",
-      "digest": "sha256:9faf4fb80f0cbde4cd4735c471707b643b78a59ab9f812f4ceae8c21a535e8f2"
+      "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.1/pokemon-ds-wide-pc-linux-x86_64.AppImage",
+      "mirrorName": "fulldex--v1.9.1--pokemon-ds-wide-pc-linux-x86_64.AppImage",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.1--pokemon-ds-wide-pc-linux-x86_64.AppImage",
+      "digest": "sha256:0d5306924c896756bc14435a8626100d065599ea0070302740a8bdd8e5d82380"
     },
     {
       "name": "pokemon-ds-wide-pc-linux-x86_64.AppImage.zsync",
-      "size": 187481,
+      "size": 187712,
       "contentType": "application/octet-stream",
-      "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.0/pokemon-ds-wide-pc-linux-x86_64.AppImage.zsync",
-      "mirrorName": "fulldex--v1.9.0--pokemon-ds-wide-pc-linux-x86_64.AppImage.zsync",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.0--pokemon-ds-wide-pc-linux-x86_64.AppImage.zsync",
-      "digest": "sha256:5e6d2df769cd4d9db4274cfacf42fddb854a9a400f1c09019c420d9f60bed214"
+      "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.1/pokemon-ds-wide-pc-linux-x86_64.AppImage.zsync",
+      "mirrorName": "fulldex--v1.9.1--pokemon-ds-wide-pc-linux-x86_64.AppImage.zsync",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.1--pokemon-ds-wide-pc-linux-x86_64.AppImage.zsync",
+      "digest": "sha256:9c7998add85239540c1b7314b11aa6a2c1b321b9ba7a4372ac754bff850b5764"
     },
     {
       "name": "pokemon-ds-wide-pc-linux-x86_64.tar.gz",
-      "size": 122110267,
+      "size": 122247134,
       "contentType": "application/x-gtar",
-      "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.0/pokemon-ds-wide-pc-linux-x86_64.tar.gz",
-      "mirrorName": "fulldex--v1.9.0--pokemon-ds-wide-pc-linux-x86_64.tar.gz",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.0--pokemon-ds-wide-pc-linux-x86_64.tar.gz",
-      "digest": "sha256:49abbcbee532fae41b557d4c07b7d2b6e4e5b854aee127367a94b35a003dfe9f"
+      "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.1/pokemon-ds-wide-pc-linux-x86_64.tar.gz",
+      "mirrorName": "fulldex--v1.9.1--pokemon-ds-wide-pc-linux-x86_64.tar.gz",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.1--pokemon-ds-wide-pc-linux-x86_64.tar.gz",
+      "digest": "sha256:20cffae1348cabd84419dde71315fe4c5900097a10fcd7fc5a8e3f1175179cc8"
     },
     {
       "name": "pokemon-ds-wide-pc-macos-arm64.zip",
-      "size": 131264024,
+      "size": 133077808,
       "contentType": "application/zip",
-      "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.0/pokemon-ds-wide-pc-macos-arm64.zip",
-      "mirrorName": "fulldex--v1.9.0--pokemon-ds-wide-pc-macos-arm64.zip",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.0--pokemon-ds-wide-pc-macos-arm64.zip",
-      "digest": "sha256:9cb660f30a41f0fd52cb5557c2427a694792d19dd12f57dde334c0247404cdf5"
+      "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.1/pokemon-ds-wide-pc-macos-arm64.zip",
+      "mirrorName": "fulldex--v1.9.1--pokemon-ds-wide-pc-macos-arm64.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.1--pokemon-ds-wide-pc-macos-arm64.zip",
+      "digest": "sha256:aa588c73b3d680aa440ed15f7c1266fb9ee5ecb4eeceafd8dd4c5b7fdafae86f"
     },
     {
       "name": "pokemon-ds-wide-pc-macos-x86_64.zip",
-      "size": 16240946,
+      "size": 17898687,
       "contentType": "application/zip",
-      "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.0/pokemon-ds-wide-pc-macos-x86_64.zip",
-      "mirrorName": "fulldex--v1.9.0--pokemon-ds-wide-pc-macos-x86_64.zip",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.0--pokemon-ds-wide-pc-macos-x86_64.zip",
-      "digest": "sha256:39575aafabea8c189875190cdb560c382677352bb4fbbd3637cef63a281465bd"
+      "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.1/pokemon-ds-wide-pc-macos-x86_64.zip",
+      "mirrorName": "fulldex--v1.9.1--pokemon-ds-wide-pc-macos-x86_64.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.1--pokemon-ds-wide-pc-macos-x86_64.zip",
+      "digest": "sha256:91bcc0dbdb75da54cbe7ce7a805c1879486e39a912138efca2c086f083f2c59d"
     },
     {
       "name": "pokemon-ds-wide-pc-windows-x86_64.zip",
-      "size": 102888026,
+      "size": 102971765,
       "contentType": "application/zip",
-      "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.0/pokemon-ds-wide-pc-windows-x86_64.zip",
-      "mirrorName": "fulldex--v1.9.0--pokemon-ds-wide-pc-windows-x86_64.zip",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.0--pokemon-ds-wide-pc-windows-x86_64.zip",
-      "digest": "sha256:74f99c5c6122876b4eb9f0cb11337347e088f808e413892743af5cb84302896d"
+      "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.1/pokemon-ds-wide-pc-windows-x86_64.zip",
+      "mirrorName": "fulldex--v1.9.1--pokemon-ds-wide-pc-windows-x86_64.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.1--pokemon-ds-wide-pc-windows-x86_64.zip",
+      "digest": "sha256:93eb6077a062fc06e6a2e570bf6ac870492653283d31cab7b758db79cb17d2fe"
     },
     {
       "name": "SHA256SUMS.txt",
       "size": 1588,
       "contentType": "text/plain; charset=utf-8",
-      "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.0/SHA256SUMS.txt",
-      "mirrorName": "fulldex--v1.9.0--SHA256SUMS.txt",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.0--SHA256SUMS.txt",
-      "digest": "sha256:1d27fbf45899d48ff6c1ada723caccc5e14c3ac6e1007f8a3460c47a3fe824ca"
+      "download": "https://github.com/mamesj/fulldex/releases/download/v1.9.1/SHA256SUMS.txt",
+      "mirrorName": "fulldex--v1.9.1--SHA256SUMS.txt",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.1--SHA256SUMS.txt",
+      "digest": "sha256:d6cb666f4618e21a498207d1809b7730a62882d391a7a69c15afe9c6fbfc2010"
     },
     {
       "name": "source.zip",
       "size": null,
       "contentType": "application/zip",
-      "download": "https://github.com/mamesj/fulldex/archive/refs/tags/v1.9.0.zip",
-      "mirrorName": "fulldex--v1.9.0--source.zip",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.0--source.zip",
+      "download": "https://github.com/mamesj/fulldex/archive/refs/tags/v1.9.1.zip",
+      "mirrorName": "fulldex--v1.9.1--source.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/fulldex--v1.9.1--source.zip",
       "digest": null,
       "source": true
     }

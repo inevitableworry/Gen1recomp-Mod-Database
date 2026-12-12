@@ -10719,7 +10719,7 @@
     "title": "Vivid Worlds",
     "author": "Wooble",
     "summary": "Visible, reactive wild Pokémon that live like their kind, plus a partner that follows, forages and battles. For Ruby, Sapphire, Emerald, FireRed and LeafGreen (formerly Wilds of Hoenn).",
-    "version": "2.2.0",
+    "version": "2.2.3",
     "categories": [
       "GAMEPLAY",
       "CONTENT",
@@ -10761,10 +10761,10 @@
     ],
     "repo": "https://github.com/poooooby/wilds-of-hoenn",
     "releasePage": "https://github.com/poooooby/wilds-of-hoenn",
-    "download": "https://github.com/poooooby/wilds-of-hoenn/releases/download/v2.2.0/vivid-worlds-v2.2.0.zip",
-    "size": 28893020,
-    "mirrorName": "mod--Wooble-wilds_of_hoenn-2.2.0--vivid-worlds-v2.2.0.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-wilds_of_hoenn-2.2.0--vivid-worlds-v2.2.0.zip",
+    "download": "https://github.com/poooooby/wilds-of-hoenn/releases/download/v2.2.3/vivid-worlds-v2.2.3.zip",
+    "size": 28909122,
+    "mirrorName": "mod--Wooble-wilds_of_hoenn-2.2.3--vivid-worlds-v2.2.3.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-wilds_of_hoenn-2.2.3--vivid-worlds-v2.2.3.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"
@@ -11321,7 +11321,7 @@
     "title": "WoobleDex",
     "author": "Wooble",
     "summary": "Data Only: All 1025 Pokémon in FireRed, LeafGreen, Ruby, Sapphire and Emerald. Catch, train, evolve and battle with every species from Turtwig to Pecharunt.",
-    "version": "1.23.0",
+    "version": "1.24.0",
     "categories": [
       "CONTENT"
     ],
@@ -11354,10 +11354,10 @@
     ],
     "repo": "https://github.com/poooooby/national_dex_gen3",
     "releasePage": "https://github.com/poooooby/national_dex_gen3",
-    "download": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.23.0/national_dex_gen3-1.23.0.zip",
-    "size": 18585985,
-    "mirrorName": "mod--Wooble-national_dex_gen3-1.23.0--national_dex_gen3-1.23.0.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-national_dex_gen3-1.23.0--national_dex_gen3-1.23.0.zip",
+    "download": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.24.0/national_dex_gen3-1.24.0.zip",
+    "size": 18757735,
+    "mirrorName": "mod--Wooble-national_dex_gen3-1.24.0--national_dex_gen3-1.24.0.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-national_dex_gen3-1.24.0--national_dex_gen3-1.24.0.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"
@@ -11367,7 +11367,7 @@
     "title": "WoobleSpritePack",
     "author": "Wooble",
     "summary": "Animated, true-color battle, Pokedex and summary pics for every National Dex species (#1-1025) and party icons for #387-1025 on FireRed, LeafGreen, Ruby, Sapphire and Emerald. Drawn from packed atlase",
-    "version": "1.11.1",
+    "version": "1.11.3",
     "categories": [
       "OTHER"
     ],
@@ -11402,10 +11402,10 @@
     ],
     "repo": "https://github.com/poooooby/g9-battle-sprites-gen3",
     "releasePage": "https://github.com/poooooby/g9-battle-sprites-gen3",
-    "download": "https://github.com/poooooby/g9-battle-sprites-gen3/releases/download/v1.11.1/g9-battle-sprites-gen3-1.11.1.zip",
-    "size": 48471993,
-    "mirrorName": "mod--Wooble-g9-battle-sprites-gen3-1.11.1--g9-battle-sprites-gen3-1.11.1.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-g9-battle-sprites-gen3-1.11.1--g9-battle-sprites-gen3-1.11.1.zip",
+    "download": "https://github.com/poooooby/g9-battle-sprites-gen3/releases/download/v1.11.3/g9-battle-sprites-gen3-1.11.3.zip",
+    "size": 48603077,
+    "mirrorName": "mod--Wooble-g9-battle-sprites-gen3-1.11.3--g9-battle-sprites-gen3-1.11.3.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-g9-battle-sprites-gen3-1.11.3--g9-battle-sprites-gen3-1.11.3.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"
@@ -11415,7 +11415,7 @@
     "title": "WoobOS",
     "author": "Wooble",
     "summary": "Every PC in a Pokémon Center, and the one in your bedroom, opens a desktop in a sleek monitor instead of a text menu.",
-    "version": "0.34.0",
+    "version": "0.35.1",
     "categories": [
       "UI"
     ],
@@ -11450,10 +11450,10 @@
     ],
     "repo": "https://github.com/poooooby/woob_os",
     "releasePage": "https://github.com/poooooby/woob_os",
-    "download": "https://github.com/poooooby/woob_os/releases/download/v0.34.0/woob_os-0.34.0.zip",
-    "size": 3699549,
-    "mirrorName": "mod--Wooble-woob_os-0.34.0--woob_os-0.34.0.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-woob_os-0.34.0--woob_os-0.34.0.zip",
+    "download": "https://github.com/poooooby/woob_os/releases/download/v0.35.1/woob_os-0.35.1.zip",
+    "size": 3710748,
+    "mirrorName": "mod--Wooble-woob_os-0.35.1--woob_os-0.35.1.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-woob_os-0.35.1--woob_os-0.35.1.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"

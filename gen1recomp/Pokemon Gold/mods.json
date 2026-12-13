@@ -11415,7 +11415,7 @@
     "title": "WoobOS",
     "author": "Wooble",
     "summary": "Every PC in a Pokémon Center, and the one in your bedroom, opens a desktop in a sleek monitor instead of a text menu.",
-    "version": "0.35.1",
+    "version": "0.36.0",
     "categories": [
       "UI"
     ],
@@ -11450,10 +11450,10 @@
     ],
     "repo": "https://github.com/poooooby/woob_os",
     "releasePage": "https://github.com/poooooby/woob_os",
-    "download": "https://github.com/poooooby/woob_os/releases/download/v0.35.1/woob_os-0.35.1.zip",
-    "size": 3710748,
-    "mirrorName": "mod--Wooble-woob_os-0.35.1--woob_os-0.35.1.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-woob_os-0.35.1--woob_os-0.35.1.zip",
+    "download": "https://github.com/poooooby/woob_os/releases/download/v0.36.0/woob_os-0.36.0.zip",
+    "size": 3757526,
+    "mirrorName": "mod--Wooble-woob_os-0.36.0--woob_os-0.36.0.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-woob_os-0.36.0--woob_os-0.36.0.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"

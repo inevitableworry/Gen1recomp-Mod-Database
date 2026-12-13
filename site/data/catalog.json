@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T06:47:59.587Z",
+  "generatedAt": "2026-12-13T07:22:09.025Z",
   "sources": [
     {
       "id": "gen1",
       "url": "https://raw.githubusercontent.com/bryanthaboi/gen1recomp-mod-index/main/site/data/index.json",
-      "generatedAt": "2026-12-12T05:29:10.195Z"
+      "generatedAt": "2026-12-12T21:48:37.320Z"
     },
     {
       "id": "gen2",
       "url": "https://raw.githubusercontent.com/DuskPromised/gen2recomp-mod-index/main/site/data/index.json",
-      "generatedAt": "2026-12-12T03:18:29.073988+00:00"
+      "generatedAt": "2026-12-13T01:58:44.971089+00:00"
     }
   ],
   "games": [
@@ -15506,7 +15506,7 @@
       "title": "WoobOS",
       "author": "Wooble",
       "summary": "Every PC in a Pokémon Center, and the one in your bedroom, opens a desktop in a sleek monitor instead of a text menu.",
-      "version": "0.35.1",
+      "version": "0.36.0",
       "categories": [
         "UI"
       ],
@@ -15541,10 +15541,10 @@
       ],
       "repo": "https://github.com/poooooby/woob_os",
       "releasePage": "https://github.com/poooooby/woob_os",
-      "download": "https://github.com/poooooby/woob_os/releases/download/v0.35.1/woob_os-0.35.1.zip",
-      "size": 3710748,
-      "mirrorName": "mod--Wooble-woob_os-0.35.1--woob_os-0.35.1.zip",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-woob_os-0.35.1--woob_os-0.35.1.zip",
+      "download": "https://github.com/poooooby/woob_os/releases/download/v0.36.0/woob_os-0.36.0.zip",
+      "size": 3757526,
+      "mirrorName": "mod--Wooble-woob_os-0.36.0--woob_os-0.36.0.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-woob_os-0.36.0--woob_os-0.36.0.zip",
       "kind": "mod",
       "available": true,
       "catalogSource": "gen1"

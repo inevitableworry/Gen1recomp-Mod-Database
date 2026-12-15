@@ -16,144 +16,144 @@
     "sapphire",
     "emerald"
   ],
-  "version": "v0.4.12",
-  "releaseName": "0.4.12",
-  "publishedAt": "2026-12-13T14:47:24Z",
-  "releasePage": "https://github.com/bryanthaboi/gen1recomp/releases/tag/v0.4.12",
+  "version": "v0.4.13",
+  "releaseName": "0.4.13",
+  "publishedAt": "2026-12-14T22:14:32Z",
+  "releasePage": "https://github.com/bryanthaboi/gen1recomp/releases/tag/v0.4.13",
   "assets": [
     {
-      "name": "gen1recomp++-0.4.12-ios.ipa",
-      "size": 44826256,
+      "name": "gen1recomp++-0.4.13-ios.ipa",
+      "size": 44831193,
       "contentType": "application/octet-stream",
-      "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.12/gen1recomp%2B%2B-0.4.12-ios.ipa",
-      "mirrorName": "gen1recomp--v0.4.12--gen1recomp--0.4.12-ios.ipa",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.12--gen1recomp--0.4.12-ios.ipa",
-      "digest": "sha256:78c6f091ee55d40e18ac12e61b95f55453a562f163b7167de9066769f27c30ae"
+      "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.13/gen1recomp%2B%2B-0.4.13-ios.ipa",
+      "mirrorName": "gen1recomp--v0.4.13--gen1recomp--0.4.13-ios.ipa",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.13--gen1recomp--0.4.13-ios.ipa",
+      "digest": "sha256:7dce05c7ca19683a1c19a630be715f61e5253318ea2942e3192cf4600d2eec7f"
     },
     {
-      "name": "gen1recomp-0.4.12-android.apk",
-      "size": 46596414,
+      "name": "gen1recomp-0.4.13-android.apk",
+      "size": 46593162,
       "contentType": "application/vnd.android.package-archive",
-      "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.12/gen1recomp-0.4.12-android.apk",
-      "mirrorName": "gen1recomp--v0.4.12--gen1recomp-0.4.12-android.apk",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.12--gen1recomp-0.4.12-android.apk",
-      "digest": "sha256:dd88f4194e7d770875f2711d1d14880dacc0225b773a00648986533e38212236"
+      "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.13/gen1recomp-0.4.13-android.apk",
+      "mirrorName": "gen1recomp--v0.4.13--gen1recomp-0.4.13-android.apk",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.13--gen1recomp-0.4.13-android.apk",
+      "digest": "sha256:5be179168b90f2527c5ab5e4002c4ac0c9a97540fa387fe3de2e005624026212"
     },
     {
-      "name": "gen1recomp-0.4.12-linux-arm64.AppImage",
+      "name": "gen1recomp-0.4.13-linux-arm64.AppImage",
       "size": 62908936,
       "contentType": "application/vnd.appimage",
-      "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.12/gen1recomp-0.4.12-linux-arm64.AppImage",
-      "mirrorName": "gen1recomp--v0.4.12--gen1recomp-0.4.12-linux-arm64.AppImage",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.12--gen1recomp-0.4.12-linux-arm64.AppImage",
-      "digest": "sha256:e3238008694bd4d2305157072ab69f69edda94e29212b54345b1b430ee7a9723"
+      "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.13/gen1recomp-0.4.13-linux-arm64.AppImage",
+      "mirrorName": "gen1recomp--v0.4.13--gen1recomp-0.4.13-linux-arm64.AppImage",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.13--gen1recomp-0.4.13-linux-arm64.AppImage",
+      "digest": "sha256:4da312f91289b7af107a6e37c170f522da283757de595534f09feffd350bc24e"
     },
     {
-      "name": "gen1recomp-0.4.12-linux-x86_64.AppImage",
+      "name": "gen1recomp-0.4.13-linux-x86_64.AppImage",
       "size": 39568576,
       "contentType": "application/vnd.appimage",
-      "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.12/gen1recomp-0.4.12-linux-x86_64.AppImage",
-      "mirrorName": "gen1recomp--v0.4.12--gen1recomp-0.4.12-linux-x86_64.AppImage",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.12--gen1recomp-0.4.12-linux-x86_64.AppImage",
-      "digest": "sha256:a6da2263bb100c8a677a13e414340c4d3783aecc287d6737775f7e4c39f92aa7"
+      "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.13/gen1recomp-0.4.13-linux-x86_64.AppImage",
+      "mirrorName": "gen1recomp--v0.4.13--gen1recomp-0.4.13-linux-x86_64.AppImage",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.13--gen1recomp-0.4.13-linux-x86_64.AppImage",
+      "digest": "sha256:dd760695e53145a2640136a3240d8ec83e23c43004818c8159c75c4472747498"
     },
     {
-      "name": "gen1recomp-0.4.12-linux.flatpak",
-      "size": 39681544,
+      "name": "gen1recomp-0.4.13-linux.flatpak",
+      "size": 39672528,
       "contentType": "application/vnd.flatpak",
-      "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.12/gen1recomp-0.4.12-linux.flatpak",
-      "mirrorName": "gen1recomp--v0.4.12--gen1recomp-0.4.12-linux.flatpak",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.12--gen1recomp-0.4.12-linux.flatpak",
-      "digest": "sha256:1b7732c1dc6446dcbe27655e13e5bab66085678b7bae87a38e318d9016d8afa1"
+      "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.13/gen1recomp-0.4.13-linux.flatpak",
+      "mirrorName": "gen1recomp--v0.4.13--gen1recomp-0.4.13-linux.flatpak",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.13--gen1recomp-0.4.13-linux.flatpak",
+      "digest": "sha256:7d5a1562070e2d62bac97c34bedacbc518de0b09fa6549cb5cc9ca7307d687de"
     },
     {
-      "name": "gen1recomp-0.4.12-macos.zip",
-      "size": 49842499,
+      "name": "gen1recomp-0.4.13-macos.zip",
+      "size": 49843059,
       "contentType": "application/zip",
-      "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.12/gen1recomp-0.4.12-macos.zip",
-      "mirrorName": "gen1recomp--v0.4.12--gen1recomp-0.4.12-macos.zip",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.12--gen1recomp-0.4.12-macos.zip",
-      "digest": "sha256:fedfc8df543bd5c8b64ec97418ad5fd3768ec8a613b03ce1564c0f02de982533"
+      "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.13/gen1recomp-0.4.13-macos.zip",
+      "mirrorName": "gen1recomp--v0.4.13--gen1recomp-0.4.13-macos.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.13--gen1recomp-0.4.13-macos.zip",
+      "digest": "sha256:249f8a45d1f441c1fd306dd07cce42c7c6c217c7a48a2eaa259556f39e3a52b6"
     },
     {
-      "name": "gen1recomp-0.4.12-ps4.pkg",
+      "name": "gen1recomp-0.4.13-ps4.pkg",
       "size": 88997888,
       "contentType": "application/x-xar",
-      "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.12/gen1recomp-0.4.12-ps4.pkg",
-      "mirrorName": "gen1recomp--v0.4.12--gen1recomp-0.4.12-ps4.pkg",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.12--gen1recomp-0.4.12-ps4.pkg",
-      "digest": "sha256:0a65fd5e98e3c5d1db82a1364324b1a4a32c2d262352d03c7f0792f64d56b1d3"
+      "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.13/gen1recomp-0.4.13-ps4.pkg",
+      "mirrorName": "gen1recomp--v0.4.13--gen1recomp-0.4.13-ps4.pkg",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.13--gen1recomp-0.4.13-ps4.pkg",
+      "digest": "sha256:9511037d2fab8b89bf666b34ce577e22f5ee25fac0cb47555a9e7b18634de65b"
     },
     {
-      "name": "gen1recomp-0.4.12-rg34xxsp-stockos64-mod.zip",
-      "size": 48872630,
+      "name": "gen1recomp-0.4.13-rg34xxsp-stockos64-mod.zip",
+      "size": 48873228,
       "contentType": "application/zip",
-      "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.12/gen1recomp-0.4.12-rg34xxsp-stockos64-mod.zip",
-      "mirrorName": "gen1recomp--v0.4.12--gen1recomp-0.4.12-rg34xxsp-stockos64-mod.zip",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.12--gen1recomp-0.4.12-rg34xxsp-stockos64-mod.zip",
-      "digest": "sha256:8c1c40210fb2fd1b55faab08bb5923c9c2d52572a8faf098fdfdd94946aee62d"
+      "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.13/gen1recomp-0.4.13-rg34xxsp-stockos64-mod.zip",
+      "mirrorName": "gen1recomp--v0.4.13--gen1recomp-0.4.13-rg34xxsp-stockos64-mod.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.13--gen1recomp-0.4.13-rg34xxsp-stockos64-mod.zip",
+      "digest": "sha256:980593dccfc618df2fc79801abc7b86f9cb54ff6d36884af6c22bddecb4e6940"
     },
     {
-      "name": "gen1recomp-0.4.12-sbc-portmaster.zip",
-      "size": 48892777,
+      "name": "gen1recomp-0.4.13-sbc-portmaster.zip",
+      "size": 48893375,
       "contentType": "application/zip",
-      "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.12/gen1recomp-0.4.12-sbc-portmaster.zip",
-      "mirrorName": "gen1recomp--v0.4.12--gen1recomp-0.4.12-sbc-portmaster.zip",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.12--gen1recomp-0.4.12-sbc-portmaster.zip",
-      "digest": "sha256:7c96b894fab50b09277e2ab6a8f1b25eade18b740acec28b048b7cc632da9fa5"
+      "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.13/gen1recomp-0.4.13-sbc-portmaster.zip",
+      "mirrorName": "gen1recomp--v0.4.13--gen1recomp-0.4.13-sbc-portmaster.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.13--gen1recomp-0.4.13-sbc-portmaster.zip",
+      "digest": "sha256:b0e989d7cfaf45d5825c82ed200cced50d92ce1726e1d4b8af318b8fe4599912"
     },
     {
-      "name": "gen1recomp-0.4.12-switch.zip",
-      "size": 37604483,
+      "name": "gen1recomp-0.4.13-switch.zip",
+      "size": 37604507,
       "contentType": "application/zip",
-      "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.12/gen1recomp-0.4.12-switch.zip",
-      "mirrorName": "gen1recomp--v0.4.12--gen1recomp-0.4.12-switch.zip",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.12--gen1recomp-0.4.12-switch.zip",
-      "digest": "sha256:337489f1d324e07a6b7cc50f610e0915b5561ac6d0ab5697393b746775c0a593"
+      "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.13/gen1recomp-0.4.13-switch.zip",
+      "mirrorName": "gen1recomp--v0.4.13--gen1recomp-0.4.13-switch.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.13--gen1recomp-0.4.13-switch.zip",
+      "digest": "sha256:e7f7f3783e931f2daeae3b6b3cae089211f80bf4eec970aa0945583d81d0a5ab"
     },
     {
-      "name": "gen1recomp-0.4.12-windows.zip",
-      "size": 39793764,
+      "name": "gen1recomp-0.4.13-windows.zip",
+      "size": 39794510,
       "contentType": "application/zip",
-      "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.12/gen1recomp-0.4.12-windows.zip",
-      "mirrorName": "gen1recomp--v0.4.12--gen1recomp-0.4.12-windows.zip",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.12--gen1recomp-0.4.12-windows.zip",
-      "digest": "sha256:d24b4d7d224945bba395da56834e9a51a8651118cc63f9ba12fef02151544a61"
+      "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.13/gen1recomp-0.4.13-windows.zip",
+      "mirrorName": "gen1recomp--v0.4.13--gen1recomp-0.4.13-windows.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.13--gen1recomp-0.4.13-windows.zip",
+      "digest": "sha256:bdb3a6160069b6bd40529769a057fffdcc329cbbac74b27f296c399066fa3c4d"
     },
     {
-      "name": "gen1recomp-0.4.12-xbox-uwp.zip",
-      "size": 40625798,
+      "name": "gen1recomp-0.4.13-xbox-uwp.zip",
+      "size": 40623522,
       "contentType": "application/zip",
-      "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.12/gen1recomp-0.4.12-xbox-uwp.zip",
-      "mirrorName": "gen1recomp--v0.4.12--gen1recomp-0.4.12-xbox-uwp.zip",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.12--gen1recomp-0.4.12-xbox-uwp.zip",
-      "digest": "sha256:0a8e98a10e8830cb840bad53d3de835d147368bf766ffb7a3df9beeb6aa239d2"
+      "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.13/gen1recomp-0.4.13-xbox-uwp.zip",
+      "mirrorName": "gen1recomp--v0.4.13--gen1recomp-0.4.13-xbox-uwp.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.13--gen1recomp-0.4.13-xbox-uwp.zip",
+      "digest": "sha256:36c5a0e02b8e73ba14503d611719975a39c5e1630e7a91eb77c2c0ac6ae18b97"
     },
     {
-      "name": "gen1recomp-0.4.12.love",
-      "size": 31348559,
+      "name": "gen1recomp-0.4.13.love",
+      "size": 31349183,
       "contentType": "application/octet-stream",
-      "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.12/gen1recomp-0.4.12.love",
-      "mirrorName": "gen1recomp--v0.4.12--gen1recomp-0.4.12.love",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.12--gen1recomp-0.4.12.love",
-      "digest": "sha256:bb2933b95d26e19d14174d54e5a6e54fb8c18816daa7b176c07ba2d985a80486"
+      "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.13/gen1recomp-0.4.13.love",
+      "mirrorName": "gen1recomp--v0.4.13--gen1recomp-0.4.13.love",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.13--gen1recomp-0.4.13.love",
+      "digest": "sha256:09ccaa4f8bc61af62936a8c044efac7143cae84badccb6b24706e80106efc0e2"
     },
     {
       "name": "sha256sums.txt",
       "size": 1182,
       "contentType": "text/plain; charset=utf-8",
-      "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.12/sha256sums.txt",
-      "mirrorName": "gen1recomp--v0.4.12--sha256sums.txt",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.12--sha256sums.txt",
-      "digest": "sha256:b403de7dd68ad1d747d1987c02650eb1188057f6ef4aef76f5bf17bd129c5860"
+      "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.13/sha256sums.txt",
+      "mirrorName": "gen1recomp--v0.4.13--sha256sums.txt",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.13--sha256sums.txt",
+      "digest": "sha256:28dab5ccb379a0ec418cde83217e1d69387c5f715ef872d46744bc7ad7db5a97"
     },
     {
       "name": "source.zip",
       "size": null,
       "contentType": "application/zip",
-      "download": "https://github.com/bryanthaboi/gen1recomp/archive/refs/tags/v0.4.12.zip",
-      "mirrorName": "gen1recomp--v0.4.12--source.zip",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.12--source.zip",
+      "download": "https://github.com/bryanthaboi/gen1recomp/archive/refs/tags/v0.4.13.zip",
+      "mirrorName": "gen1recomp--v0.4.13--source.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.13--source.zip",
       "digest": null,
       "source": true
     }

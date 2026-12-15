@@ -7107,7 +7107,7 @@
     "title": "RBY MMO",
     "author": "alamops",
     "summary": "Play Kanto with friends: shared overworld presence, nameplates and chat, parties of two, co-op 2-on-2 battles, ranked PVP, and trade or battle requests from anywhere.",
-    "version": "1.4.20",
+    "version": "1.5.0",
     "categories": [
       "GAMEPLAY"
     ],
@@ -7149,10 +7149,10 @@
     ],
     "repo": "https://github.com/alamops/RBYMMOMod",
     "releasePage": "https://github.com/alamops/RBYMMOMod",
-    "download": "https://github.com/alamops/RBYMMOMod/releases/download/v1.4.20/rby_mmo-1.4.20.zip",
-    "size": 2085473,
-    "mirrorName": "mod--alamops-rby_mmo-1.4.20--rby_mmo-1.4.20.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--alamops-rby_mmo-1.4.20--rby_mmo-1.4.20.zip",
+    "download": "https://github.com/alamops/RBYMMOMod/releases/download/v1.5.0/rby_mmo-1.5.0.zip",
+    "size": 3783165,
+    "mirrorName": "mod--alamops-rby_mmo-1.5.0--rby_mmo-1.5.0.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--alamops-rby_mmo-1.5.0--rby_mmo-1.5.0.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"
@@ -9602,7 +9602,7 @@
     "title": "Vivid Worlds",
     "author": "Wooble",
     "summary": "Visible, reactive wild Pokémon that live like their kind, plus a partner that follows, forages and battles. For Ruby, Sapphire, Emerald, FireRed and LeafGreen (formerly Wilds of Hoenn).",
-    "version": "2.2.3",
+    "version": "2.2.4",
     "categories": [
       "GAMEPLAY",
       "CONTENT",
@@ -9644,10 +9644,10 @@
     ],
     "repo": "https://github.com/poooooby/wilds-of-hoenn",
     "releasePage": "https://github.com/poooooby/wilds-of-hoenn",
-    "download": "https://github.com/poooooby/wilds-of-hoenn/releases/download/v2.2.3/vivid-worlds-v2.2.3.zip",
-    "size": 28909122,
-    "mirrorName": "mod--Wooble-wilds_of_hoenn-2.2.3--vivid-worlds-v2.2.3.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-wilds_of_hoenn-2.2.3--vivid-worlds-v2.2.3.zip",
+    "download": "https://github.com/poooooby/wilds-of-hoenn/releases/download/v2.2.4/vivid-worlds-v2.2.4.zip",
+    "size": 28911045,
+    "mirrorName": "mod--Wooble-wilds_of_hoenn-2.2.4--vivid-worlds-v2.2.4.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-wilds_of_hoenn-2.2.4--vivid-worlds-v2.2.4.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"

@@ -212,7 +212,7 @@
     "title": "Crystal Player Sprite",
     "author": "dburton95",
     "summary": "A player sprite mod for gen1recomp",
-    "version": "2.2.1",
+    "version": "3.0.0",
     "categories": [
       "ART"
     ],
@@ -233,11 +233,11 @@
       "gen2recomp"
     ],
     "repo": "https://github.com/dburton95/crystal",
-    "releasePage": "https://github.com/dburton95/crystal/releases/tag/2.2.1",
-    "download": "https://github.com/dburton95/crystal/releases/download/2.2.1/crystal-2.2.1.zip",
-    "size": 136247,
-    "mirrorName": "community--dburton95-crystal-player-2.2.1--crystal-2.2.1.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/community--dburton95-crystal-player-2.2.1--crystal-2.2.1.zip",
+    "releasePage": "https://github.com/dburton95/crystal/releases/tag/3.0.0",
+    "download": "https://github.com/dburton95/crystal/releases/download/3.0.0/crystal-3.0.0.zip",
+    "size": 81231,
+    "mirrorName": "community--dburton95-crystal-player-3.0.0--crystal-3.0.0.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/community--dburton95-crystal-player-3.0.0--crystal-3.0.0.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "community-discovery"

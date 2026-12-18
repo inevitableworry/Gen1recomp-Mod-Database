@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T05:59:18.713Z",
+  "generatedAt": "2026-12-18T05:59:04.328Z",
   "sources": [
     {
       "id": "gen1",
       "url": "https://raw.githubusercontent.com/bryanthaboi/gen1recomp-mod-index/main/site/data/index.json",
-      "generatedAt": "2026-12-17T05:10:21.449Z"
+      "generatedAt": "2026-12-18T04:37:47.802Z"
     },
     {
       "id": "gen2",
       "url": "https://raw.githubusercontent.com/DuskPromised/gen2recomp-mod-index/main/site/data/index.json",
-      "generatedAt": "2026-12-16T19:54:26.787841+00:00"
+      "generatedAt": "2026-12-17T16:29:59.901127+00:00"
     }
   ],
   "games": [
@@ -78,144 +78,144 @@
         "sapphire",
         "emerald"
       ],
-      "version": "v0.4.16",
-      "releaseName": "0.4.16",
-      "publishedAt": "2026-12-16T18:21:28Z",
-      "releasePage": "https://github.com/bryanthaboi/gen1recomp/releases/tag/v0.4.16",
+      "version": "v0.4.18",
+      "releaseName": "0.4.18",
+      "publishedAt": "2026-12-17T20:59:18Z",
+      "releasePage": "https://github.com/bryanthaboi/gen1recomp/releases/tag/v0.4.18",
       "assets": [
         {
-          "name": "gen1recomp++-0.4.16-ios.ipa",
-          "size": 44829675,
+          "name": "gen1recomp++-0.4.18-ios.ipa",
+          "size": 44836681,
           "contentType": "application/octet-stream",
-          "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.16/gen1recomp%2B%2B-0.4.16-ios.ipa",
-          "mirrorName": "gen1recomp--v0.4.16--gen1recomp--0.4.16-ios.ipa",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.16--gen1recomp--0.4.16-ios.ipa",
-          "digest": "sha256:3c4716f676eff48fc0250a4ccd2e8910bf5485b5bc9898a458086b875801b996"
+          "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.18/gen1recomp%2B%2B-0.4.18-ios.ipa",
+          "mirrorName": "gen1recomp--v0.4.18--gen1recomp--0.4.18-ios.ipa",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.18--gen1recomp--0.4.18-ios.ipa",
+          "digest": "sha256:cf0724429f30f997acca4195599e9f54c9b7f68f717fbe7b89bab4c66b44f0b8"
         },
         {
-          "name": "gen1recomp-0.4.16-android.apk",
-          "size": 46595684,
+          "name": "gen1recomp-0.4.18-android.apk",
+          "size": 46599359,
           "contentType": "application/vnd.android.package-archive",
-          "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.16/gen1recomp-0.4.16-android.apk",
-          "mirrorName": "gen1recomp--v0.4.16--gen1recomp-0.4.16-android.apk",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.16--gen1recomp-0.4.16-android.apk",
-          "digest": "sha256:5b336093df525cd06412c305a9da5fff72ef15576dffc27cd69125367fce3cc1"
+          "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.18/gen1recomp-0.4.18-android.apk",
+          "mirrorName": "gen1recomp--v0.4.18--gen1recomp-0.4.18-android.apk",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.18--gen1recomp-0.4.18-android.apk",
+          "digest": "sha256:ec8f19182e3b85e6e0e2d6add1d2596fa37dd8b0cebccd83a16e4df9c46d03d0"
         },
         {
-          "name": "gen1recomp-0.4.16-linux-arm64.AppImage",
-          "size": 62913032,
+          "name": "gen1recomp-0.4.18-linux-arm64.AppImage",
+          "size": 62917128,
           "contentType": "application/vnd.appimage",
-          "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.16/gen1recomp-0.4.16-linux-arm64.AppImage",
-          "mirrorName": "gen1recomp--v0.4.16--gen1recomp-0.4.16-linux-arm64.AppImage",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.16--gen1recomp-0.4.16-linux-arm64.AppImage",
-          "digest": "sha256:9438c4f4f0ae8f329553a1e354934e379862f1b4642c41f1c6cf52a20bf7330a"
+          "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.18/gen1recomp-0.4.18-linux-arm64.AppImage",
+          "mirrorName": "gen1recomp--v0.4.18--gen1recomp-0.4.18-linux-arm64.AppImage",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.18--gen1recomp-0.4.18-linux-arm64.AppImage",
+          "digest": "sha256:dc29ae7b066a56604afdb7acddf502d5cb3791807dafd3b20dfb90e755a80f93"
         },
         {
-          "name": "gen1recomp-0.4.16-linux-x86_64.AppImage",
-          "size": 39572672,
+          "name": "gen1recomp-0.4.18-linux-x86_64.AppImage",
+          "size": 39576768,
           "contentType": "application/vnd.appimage",
-          "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.16/gen1recomp-0.4.16-linux-x86_64.AppImage",
-          "mirrorName": "gen1recomp--v0.4.16--gen1recomp-0.4.16-linux-x86_64.AppImage",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.16--gen1recomp-0.4.16-linux-x86_64.AppImage",
-          "digest": "sha256:5d99f758dba292afb2cd0b2cb64b1a5bdd16b2f2efb781af12531a5558b6068a"
+          "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.18/gen1recomp-0.4.18-linux-x86_64.AppImage",
+          "mirrorName": "gen1recomp--v0.4.18--gen1recomp-0.4.18-linux-x86_64.AppImage",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.18--gen1recomp-0.4.18-linux-x86_64.AppImage",
+          "digest": "sha256:a0c4ecd713258aa92b7dc272b0df1f50d0692a3f6dc7bcb87ff0c5ab11234bc1"
         },
         {
-          "name": "gen1recomp-0.4.16-linux.flatpak",
-          "size": 39675232,
+          "name": "gen1recomp-0.4.18-linux.flatpak",
+          "size": 39736960,
           "contentType": "application/vnd.flatpak",
-          "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.16/gen1recomp-0.4.16-linux.flatpak",
-          "mirrorName": "gen1recomp--v0.4.16--gen1recomp-0.4.16-linux.flatpak",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.16--gen1recomp-0.4.16-linux.flatpak",
-          "digest": "sha256:0cec8f4eefa9c46a4e6d833b5c9538f5f503cfb78f5f785091845e863e26c00a"
+          "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.18/gen1recomp-0.4.18-linux.flatpak",
+          "mirrorName": "gen1recomp--v0.4.18--gen1recomp-0.4.18-linux.flatpak",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.18--gen1recomp-0.4.18-linux.flatpak",
+          "digest": "sha256:d3eafe2dbb866af26306bd274e8a7ecd2167476a0486a3ef180cf080d2519058"
         },
         {
-          "name": "gen1recomp-0.4.16-macos.zip",
-          "size": 49845422,
+          "name": "gen1recomp-0.4.18-macos.zip",
+          "size": 49848816,
           "contentType": "application/zip",
-          "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.16/gen1recomp-0.4.16-macos.zip",
-          "mirrorName": "gen1recomp--v0.4.16--gen1recomp-0.4.16-macos.zip",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.16--gen1recomp-0.4.16-macos.zip",
-          "digest": "sha256:0e1fc8b60063414957b3125dfe8bd4f540f06e635ee262229d1b6b6901bff131"
+          "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.18/gen1recomp-0.4.18-macos.zip",
+          "mirrorName": "gen1recomp--v0.4.18--gen1recomp-0.4.18-macos.zip",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.18--gen1recomp-0.4.18-macos.zip",
+          "digest": "sha256:e0f46fda0d56a4caa66c8bb43561573a2716973245f19f7e237bff07485b13fd"
         },
         {
-          "name": "gen1recomp-0.4.16-ps4.pkg",
+          "name": "gen1recomp-0.4.18-ps4.pkg",
           "size": 88997888,
           "contentType": "application/x-xar",
-          "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.16/gen1recomp-0.4.16-ps4.pkg",
-          "mirrorName": "gen1recomp--v0.4.16--gen1recomp-0.4.16-ps4.pkg",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.16--gen1recomp-0.4.16-ps4.pkg",
-          "digest": "sha256:92e4e324faf8000305ab06dd3fa2dbef30067d00779476ac208d76fa41ef60be"
+          "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.18/gen1recomp-0.4.18-ps4.pkg",
+          "mirrorName": "gen1recomp--v0.4.18--gen1recomp-0.4.18-ps4.pkg",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.18--gen1recomp-0.4.18-ps4.pkg",
+          "digest": "sha256:a9bfd9e8967f281beaa6c55556cb3a66085f625be124e1139db96fef298da46c"
         },
         {
-          "name": "gen1recomp-0.4.16-rg34xxsp-stockos64-mod.zip",
-          "size": 48875556,
+          "name": "gen1recomp-0.4.18-rg34xxsp-stockos64-mod.zip",
+          "size": 48878567,
           "contentType": "application/zip",
-          "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.16/gen1recomp-0.4.16-rg34xxsp-stockos64-mod.zip",
-          "mirrorName": "gen1recomp--v0.4.16--gen1recomp-0.4.16-rg34xxsp-stockos64-mod.zip",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.16--gen1recomp-0.4.16-rg34xxsp-stockos64-mod.zip",
-          "digest": "sha256:c3ca494c12312ca510a08bd2ff0df42cbd8594342b18dc7d5f382b73b1991add"
+          "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.18/gen1recomp-0.4.18-rg34xxsp-stockos64-mod.zip",
+          "mirrorName": "gen1recomp--v0.4.18--gen1recomp-0.4.18-rg34xxsp-stockos64-mod.zip",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.18--gen1recomp-0.4.18-rg34xxsp-stockos64-mod.zip",
+          "digest": "sha256:0003de4706b9eb43d4a52be3dbd3e8903e638b4d27c4f54604c943b7a4640ad4"
         },
         {
-          "name": "gen1recomp-0.4.16-sbc-portmaster.zip",
-          "size": 48895711,
+          "name": "gen1recomp-0.4.18-sbc-portmaster.zip",
+          "size": 48898738,
           "contentType": "application/zip",
-          "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.16/gen1recomp-0.4.16-sbc-portmaster.zip",
-          "mirrorName": "gen1recomp--v0.4.16--gen1recomp-0.4.16-sbc-portmaster.zip",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.16--gen1recomp-0.4.16-sbc-portmaster.zip",
-          "digest": "sha256:868216ceab75d0e3663a13ce97335b5571d323bd0a0e42e67e4d769549adb3bd"
+          "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.18/gen1recomp-0.4.18-sbc-portmaster.zip",
+          "mirrorName": "gen1recomp--v0.4.18--gen1recomp-0.4.18-sbc-portmaster.zip",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.18--gen1recomp-0.4.18-sbc-portmaster.zip",
+          "digest": "sha256:de790660e409e64bc3a81521967480ccb02374137ecde25a90ee08597de4ffdc"
         },
         {
-          "name": "gen1recomp-0.4.16-switch.zip",
-          "size": 37806350,
+          "name": "gen1recomp-0.4.18-switch.zip",
+          "size": 37805954,
           "contentType": "application/zip",
-          "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.16/gen1recomp-0.4.16-switch.zip",
-          "mirrorName": "gen1recomp--v0.4.16--gen1recomp-0.4.16-switch.zip",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.16--gen1recomp-0.4.16-switch.zip",
-          "digest": "sha256:15b457043bed56e2be81a6e1c9d1692bba4f80061658e2ebd44766868b2ea581"
+          "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.18/gen1recomp-0.4.18-switch.zip",
+          "mirrorName": "gen1recomp--v0.4.18--gen1recomp-0.4.18-switch.zip",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.18--gen1recomp-0.4.18-switch.zip",
+          "digest": "sha256:06cd9c8d6206bde2c8e9809c8a809d35eae7162da7ccf4a1041ea4cb0e09bd19"
         },
         {
-          "name": "gen1recomp-0.4.16-windows.zip",
-          "size": 39795586,
+          "name": "gen1recomp-0.4.18-windows.zip",
+          "size": 39799377,
           "contentType": "application/zip",
-          "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.16/gen1recomp-0.4.16-windows.zip",
-          "mirrorName": "gen1recomp--v0.4.16--gen1recomp-0.4.16-windows.zip",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.16--gen1recomp-0.4.16-windows.zip",
-          "digest": "sha256:ddb97c5cd5b2b60d572213d8188aeb4ef35eb3b0fa9d37d06485cec16798121b"
+          "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.18/gen1recomp-0.4.18-windows.zip",
+          "mirrorName": "gen1recomp--v0.4.18--gen1recomp-0.4.18-windows.zip",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.18--gen1recomp-0.4.18-windows.zip",
+          "digest": "sha256:2f59bc31806af1cfd95ad124388ce804ca99ee6ef5c0cae11c294f13500cb994"
         },
         {
-          "name": "gen1recomp-0.4.16-xbox-uwp.zip",
-          "size": 40627610,
+          "name": "gen1recomp-0.4.18-xbox-uwp.zip",
+          "size": 40630673,
           "contentType": "application/zip",
-          "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.16/gen1recomp-0.4.16-xbox-uwp.zip",
-          "mirrorName": "gen1recomp--v0.4.16--gen1recomp-0.4.16-xbox-uwp.zip",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.16--gen1recomp-0.4.16-xbox-uwp.zip",
-          "digest": "sha256:72e2488f362e12108bfff9830c7290c3a01a37dd0d2e16000f3b12009f9cb718"
+          "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.18/gen1recomp-0.4.18-xbox-uwp.zip",
+          "mirrorName": "gen1recomp--v0.4.18--gen1recomp-0.4.18-xbox-uwp.zip",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.18--gen1recomp-0.4.18-xbox-uwp.zip",
+          "digest": "sha256:3a17875995e8866c056d07f60c42ec2292744576b016d19ff825d31d76971cea"
         },
         {
-          "name": "gen1recomp-0.4.16.love",
-          "size": 31351829,
+          "name": "gen1recomp-0.4.18.love",
+          "size": 31354819,
           "contentType": "application/octet-stream",
-          "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.16/gen1recomp-0.4.16.love",
-          "mirrorName": "gen1recomp--v0.4.16--gen1recomp-0.4.16.love",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.16--gen1recomp-0.4.16.love",
-          "digest": "sha256:3d99bba802f5eb4d09e3e45ee33bce76578691e4473d797d3326214db31c0d6b"
+          "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.18/gen1recomp-0.4.18.love",
+          "mirrorName": "gen1recomp--v0.4.18--gen1recomp-0.4.18.love",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.18--gen1recomp-0.4.18.love",
+          "digest": "sha256:06524ed7c1258c6241595a495a08f84acb10a5225b867dbcbd9d22d0693333f4"
         },
         {
           "name": "sha256sums.txt",
           "size": 1182,
           "contentType": "text/plain; charset=utf-8",
-          "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.16/sha256sums.txt",
-          "mirrorName": "gen1recomp--v0.4.16--sha256sums.txt",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.16--sha256sums.txt",
-          "digest": "sha256:1dc95752b229673654e003cfee7a0a50fd72a1e1f1b9da36645540a2edc6d2d4"
+          "download": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.18/sha256sums.txt",
+          "mirrorName": "gen1recomp--v0.4.18--sha256sums.txt",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.18--sha256sums.txt",
+          "digest": "sha256:792f4053d3eed092cfab7498c314e80cf8e48b8d39c0baf1bcfda24fe72548af"
         },
         {
           "name": "source.zip",
           "size": null,
           "contentType": "application/zip",
-          "download": "https://github.com/bryanthaboi/gen1recomp/archive/refs/tags/v0.4.16.zip",
-          "mirrorName": "gen1recomp--v0.4.16--source.zip",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.16--source.zip",
+          "download": "https://github.com/bryanthaboi/gen1recomp/archive/refs/tags/v0.4.18.zip",
+          "mirrorName": "gen1recomp--v0.4.18--source.zip",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen1recomp--v0.4.18--source.zip",
           "digest": null,
           "source": true
         }
@@ -231,144 +231,144 @@
         "silver",
         "crystal"
       ],
-      "version": "v0.8.69",
-      "releaseName": "0.8.69",
-      "publishedAt": "2026-12-16T06:19:44Z",
-      "releasePage": "https://github.com/UNDERdecoded/Gen2Recomped/releases/tag/v0.8.69",
+      "version": "v0.8.72",
+      "releaseName": "0.8.72",
+      "publishedAt": "2026-12-17T09:29:04Z",
+      "releasePage": "https://github.com/UNDERdecoded/Gen2Recomped/releases/tag/v0.8.72",
       "assets": [
         {
-          "name": "Gen2Recomped-0.8.69-android.apk",
-          "size": 137195571,
+          "name": "Gen2Recomped-0.8.72-android.apk",
+          "size": 142714030,
           "contentType": "application/vnd.android.package-archive",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.69/Gen2Recomped-0.8.69-android.apk",
-          "mirrorName": "gen2recomp--v0.8.69--Gen2Recomped-0.8.69-android.apk",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.69--Gen2Recomped-0.8.69-android.apk",
-          "digest": "sha256:8276fe3ada99dc38cec7e4470adbf0f28df797cdada4b49d56e99e1620646886"
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.72/Gen2Recomped-0.8.72-android.apk",
+          "mirrorName": "gen2recomp--v0.8.72--Gen2Recomped-0.8.72-android.apk",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.72--Gen2Recomped-0.8.72-android.apk",
+          "digest": "sha256:f404a9b4b1218a830105fc09171478a9273a9473309c7df86220e80d0c43b4dd"
         },
         {
-          "name": "Gen2Recomped-0.8.69-ios.ipa",
-          "size": 37948373,
+          "name": "Gen2Recomped-0.8.72-ios.ipa",
+          "size": 43453907,
           "contentType": "application/octet-stream",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.69/Gen2Recomped-0.8.69-ios.ipa",
-          "mirrorName": "gen2recomp--v0.8.69--Gen2Recomped-0.8.69-ios.ipa",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.69--Gen2Recomped-0.8.69-ios.ipa",
-          "digest": "sha256:395fbb9e2706ddaf271c4d1cb3bb5e3399185cbda280390524d9b34f90d78ec2"
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.72/Gen2Recomped-0.8.72-ios.ipa",
+          "mirrorName": "gen2recomp--v0.8.72--Gen2Recomped-0.8.72-ios.ipa",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.72--Gen2Recomped-0.8.72-ios.ipa",
+          "digest": "sha256:279eb12646373928b926bdf04c2519c8d4aea8432698b78d148f8c51735f30f7"
         },
         {
-          "name": "Gen2Recomped-0.8.69-linux.zip",
-          "size": 101281289,
+          "name": "Gen2Recomped-0.8.72-linux.zip",
+          "size": 106803351,
           "contentType": "application/zip",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.69/Gen2Recomped-0.8.69-linux.zip",
-          "mirrorName": "gen2recomp--v0.8.69--Gen2Recomped-0.8.69-linux.zip",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.69--Gen2Recomped-0.8.69-linux.zip",
-          "digest": "sha256:78f929ee0d4d3148e6bf914b6a430ff03d93a6252ee18bcee1c2deeda0b51011"
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.72/Gen2Recomped-0.8.72-linux.zip",
+          "mirrorName": "gen2recomp--v0.8.72--Gen2Recomped-0.8.72-linux.zip",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.72--Gen2Recomped-0.8.72-linux.zip",
+          "digest": "sha256:84601ee4d40358cf8f9d27b19ba6766d3d694ed822f55650b5dd112d5730b46d"
         },
         {
-          "name": "Gen2Recomped-0.8.69-macos.zip",
-          "size": 59168014,
+          "name": "Gen2Recomped-0.8.72-macos.zip",
+          "size": 64680688,
           "contentType": "application/zip",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.69/Gen2Recomped-0.8.69-macos.zip",
-          "mirrorName": "gen2recomp--v0.8.69--Gen2Recomped-0.8.69-macos.zip",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.69--Gen2Recomped-0.8.69-macos.zip",
-          "digest": "sha256:fcaa4b085bd03ccd25fe8277e2a79a6573fedeb03e4c5a85d08e9cefa4a028b7"
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.72/Gen2Recomped-0.8.72-macos.zip",
+          "mirrorName": "gen2recomp--v0.8.72--Gen2Recomped-0.8.72-macos.zip",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.72--Gen2Recomped-0.8.72-macos.zip",
+          "digest": "sha256:126823c73b5ddd7ce31724a92c684ae9fb287b9a34345463e38ed2ad0504fe62"
         },
         {
-          "name": "Gen2Recomped-0.8.69-ps5.zip",
-          "size": 43766435,
+          "name": "Gen2Recomped-0.8.72-ps5.zip",
+          "size": 49279344,
           "contentType": "application/zip",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.69/Gen2Recomped-0.8.69-ps5.zip",
-          "mirrorName": "gen2recomp--v0.8.69--Gen2Recomped-0.8.69-ps5.zip",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.69--Gen2Recomped-0.8.69-ps5.zip",
-          "digest": "sha256:753284db6c2def9f61baf063331b1d32fc73c51543c07e08ccc3ffae1f3ff24f"
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.72/Gen2Recomped-0.8.72-ps5.zip",
+          "mirrorName": "gen2recomp--v0.8.72--Gen2Recomped-0.8.72-ps5.zip",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.72--Gen2Recomped-0.8.72-ps5.zip",
+          "digest": "sha256:aeda46ebd0fce216df3fc4c33fc023c64371c019f598da8d001e399d5fc6881d"
         },
         {
-          "name": "Gen2Recomped-0.8.69-rg34xxsp-stockos64-mod.zip",
-          "size": 74423751,
+          "name": "Gen2Recomped-0.8.72-rg34xxsp-stockos64-mod.zip",
+          "size": 80143583,
           "contentType": "application/zip",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.69/Gen2Recomped-0.8.69-rg34xxsp-stockos64-mod.zip",
-          "mirrorName": "gen2recomp--v0.8.69--Gen2Recomped-0.8.69-rg34xxsp-stockos64-mod.zip",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.69--Gen2Recomped-0.8.69-rg34xxsp-stockos64-mod.zip",
-          "digest": "sha256:ede72b3b0ab7cac2b0c7b86e23eaaf059058572bf24bf33ebbf506ca13f6eb15"
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.72/Gen2Recomped-0.8.72-rg34xxsp-stockos64-mod.zip",
+          "mirrorName": "gen2recomp--v0.8.72--Gen2Recomped-0.8.72-rg34xxsp-stockos64-mod.zip",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.72--Gen2Recomped-0.8.72-rg34xxsp-stockos64-mod.zip",
+          "digest": "sha256:ea6ba3ab8662c1f6b42813bdaf316273885625e83c94dbfe26215c953d8b8194"
         },
         {
-          "name": "Gen2Recomped-0.8.69-switch.zip",
-          "size": 36982130,
+          "name": "Gen2Recomped-0.8.72-switch.zip",
+          "size": 42495586,
           "contentType": "application/zip",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.69/Gen2Recomped-0.8.69-switch.zip",
-          "mirrorName": "gen2recomp--v0.8.69--Gen2Recomped-0.8.69-switch.zip",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.69--Gen2Recomped-0.8.69-switch.zip",
-          "digest": "sha256:24deb7b76d2ee3edd633ac2eeb4f031364226f79ecf89ceaa57d70f079da0c62"
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.72/Gen2Recomped-0.8.72-switch.zip",
+          "mirrorName": "gen2recomp--v0.8.72--Gen2Recomped-0.8.72-switch.zip",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.72--Gen2Recomped-0.8.72-switch.zip",
+          "digest": "sha256:1c0a097bbd04957a620b2e520fc7eaca28ee083327430bf3db793f5203e7dc93"
         },
         {
-          "name": "Gen2Recomped-0.8.69-switch.zip.sha256",
+          "name": "Gen2Recomped-0.8.72-switch.zip.sha256",
           "size": 148,
           "contentType": "application/octet-stream",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.69/Gen2Recomped-0.8.69-switch.zip.sha256",
-          "mirrorName": "gen2recomp--v0.8.69--Gen2Recomped-0.8.69-switch.zip.sha256",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.69--Gen2Recomped-0.8.69-switch.zip.sha256",
-          "digest": "sha256:47724a8ed9d418d4994bed1666e30680495a4fa60ab4aff00b7de193df4cda1a"
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.72/Gen2Recomped-0.8.72-switch.zip.sha256",
+          "mirrorName": "gen2recomp--v0.8.72--Gen2Recomped-0.8.72-switch.zip.sha256",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.72--Gen2Recomped-0.8.72-switch.zip.sha256",
+          "digest": "sha256:bcf44e42104849f4d7a3b28fedec6dadfffd2e85fc2a7ff6a58c41a0af66c05b"
         },
         {
-          "name": "Gen2Recomped-0.8.69-windows.cer",
+          "name": "Gen2Recomped-0.8.72-windows.cer",
           "size": 784,
           "contentType": "application/pkix-cert",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.69/Gen2Recomped-0.8.69-windows.cer",
-          "mirrorName": "gen2recomp--v0.8.69--Gen2Recomped-0.8.69-windows.cer",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.69--Gen2Recomped-0.8.69-windows.cer",
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.72/Gen2Recomped-0.8.72-windows.cer",
+          "mirrorName": "gen2recomp--v0.8.72--Gen2Recomped-0.8.72-windows.cer",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.72--Gen2Recomped-0.8.72-windows.cer",
           "digest": "sha256:83c119dc19b69b0e8c235196f3044fe913699a9cfb28cb8839565536ccdba406"
         },
         {
-          "name": "Gen2Recomped-0.8.69-windows.msix",
-          "size": 76205615,
+          "name": "Gen2Recomped-0.8.72-windows.msix",
+          "size": 81726273,
           "contentType": "application/msix",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.69/Gen2Recomped-0.8.69-windows.msix",
-          "mirrorName": "gen2recomp--v0.8.69--Gen2Recomped-0.8.69-windows.msix",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.69--Gen2Recomped-0.8.69-windows.msix",
-          "digest": "sha256:24008e40e6c9bc50c62f09793d3326be10798956fbea06530b4c0b91ed1a77b0"
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.72/Gen2Recomped-0.8.72-windows.msix",
+          "mirrorName": "gen2recomp--v0.8.72--Gen2Recomped-0.8.72-windows.msix",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.72--Gen2Recomped-0.8.72-windows.msix",
+          "digest": "sha256:46a9e1db2a8fd5dcdab59bf3cdf510d19a4b593f2ee716b9c0cd6c98fbd5ce7a"
         },
         {
-          "name": "Gen2Recomped-0.8.69-windows.zip",
-          "size": 75931799,
+          "name": "Gen2Recomped-0.8.72-windows.zip",
+          "size": 81441290,
           "contentType": "application/zip",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.69/Gen2Recomped-0.8.69-windows.zip",
-          "mirrorName": "gen2recomp--v0.8.69--Gen2Recomped-0.8.69-windows.zip",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.69--Gen2Recomped-0.8.69-windows.zip",
-          "digest": "sha256:b2a1206d148dacf83dd6e1742190acd13730c7484b311178c2bfd2d78b80a24d"
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.72/Gen2Recomped-0.8.72-windows.zip",
+          "mirrorName": "gen2recomp--v0.8.72--Gen2Recomped-0.8.72-windows.zip",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.72--Gen2Recomped-0.8.72-windows.zip",
+          "digest": "sha256:20b3442eb23f1bffcb0a5e31a020f1f208b1765cd27ab27b244c9ee32b023daa"
         },
         {
-          "name": "Gen2Recomped-0.8.69-xbox-uwp.zip",
-          "size": 39929875,
+          "name": "Gen2Recomped-0.8.72-xbox-uwp.zip",
+          "size": 45458372,
           "contentType": "application/zip",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.69/Gen2Recomped-0.8.69-xbox-uwp.zip",
-          "mirrorName": "gen2recomp--v0.8.69--Gen2Recomped-0.8.69-xbox-uwp.zip",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.69--Gen2Recomped-0.8.69-xbox-uwp.zip",
-          "digest": "sha256:c5f321346e4d28188ed15d2e07b7e19aa58294ddd27b2216492f7f41163eb229"
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.72/Gen2Recomped-0.8.72-xbox-uwp.zip",
+          "mirrorName": "gen2recomp--v0.8.72--Gen2Recomped-0.8.72-xbox-uwp.zip",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.72--Gen2Recomped-0.8.72-xbox-uwp.zip",
+          "digest": "sha256:7b1ebe9c1f9339855d27e1e5184ed115941c37a31737c7dfca3e36ca09955707"
         },
         {
-          "name": "Gen2Recomped-0.8.69.love",
-          "size": 30646719,
+          "name": "Gen2Recomped-0.8.72.love",
+          "size": 36271149,
           "contentType": "application/octet-stream",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.69/Gen2Recomped-0.8.69.love",
-          "mirrorName": "gen2recomp--v0.8.69--Gen2Recomped-0.8.69.love",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.69--Gen2Recomped-0.8.69.love",
-          "digest": "sha256:d39d0afc0b0426e059b65cb62c5e8f0f93b131fa2dff6cbff8c5a0dd5591dd0a"
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.72/Gen2Recomped-0.8.72.love",
+          "mirrorName": "gen2recomp--v0.8.72--Gen2Recomped-0.8.72.love",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.72--Gen2Recomped-0.8.72.love",
+          "digest": "sha256:4b6e8a58f780c91d644721cbf0e59b420e15c1de1224ed6533d87f6796e1474b"
         },
         {
           "name": "sha256sums.txt",
           "size": 1277,
           "contentType": "text/plain; charset=utf-8",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.69/sha256sums.txt",
-          "mirrorName": "gen2recomp--v0.8.69--sha256sums.txt",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.69--sha256sums.txt",
-          "digest": "sha256:9e2b65c0950e23ca27a9e40657dc01734b122730d1d25eb2122c94384f35fe1d"
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.72/sha256sums.txt",
+          "mirrorName": "gen2recomp--v0.8.72--sha256sums.txt",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.72--sha256sums.txt",
+          "digest": "sha256:6a7a1588ae89b6986c5fb453ea20dedb1a84d35b6901fcafbc2310d051cec146"
         },
         {
           "name": "source.zip",
           "size": null,
           "contentType": "application/zip",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/archive/refs/tags/v0.8.69.zip",
-          "mirrorName": "gen2recomp--v0.8.69--source.zip",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.69--source.zip",
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/archive/refs/tags/v0.8.72.zip",
+          "mirrorName": "gen2recomp--v0.8.72--source.zip",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.72--source.zip",
           "digest": null,
           "source": true
         }
@@ -13322,7 +13322,7 @@
       "title": "SuperVoxel69",
       "author": "bryanthaboi",
       "summary": "The overworld in 3D voxels for every game: Red, Blue, Yellow, Gold, Silver, Crystal, FireRed, LeafGreen, Ruby, Sapphire and Emerald.",
-      "version": "0.1.7",
+      "version": "0.1.9",
       "categories": [
         "ART"
       ],
@@ -13369,10 +13369,10 @@
       ],
       "repo": "https://github.com/bryanthaboi/supervoxel69",
       "releasePage": "https://github.com/bryanthaboi/supervoxel69",
-      "download": "https://github.com/bryanthaboi/supervoxel69/releases/download/v0.1.7/supervoxel69-0.1.7.zip",
-      "size": 6572405,
-      "mirrorName": "mod--bryanthaboi-supervoxel69-0.1.7--supervoxel69-0.1.7.zip",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--bryanthaboi-supervoxel69-0.1.7--supervoxel69-0.1.7.zip",
+      "download": "https://github.com/bryanthaboi/supervoxel69/releases/download/v0.1.9/supervoxel69-0.1.9.zip",
+      "size": 6589300,
+      "mirrorName": "mod--bryanthaboi-supervoxel69-0.1.9--supervoxel69-0.1.9.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--bryanthaboi-supervoxel69-0.1.9--supervoxel69-0.1.9.zip",
       "kind": "mod",
       "available": true,
       "catalogSource": "gen1"
@@ -14790,7 +14790,7 @@
       "title": "Vivid Worlds",
       "author": "Wooble",
       "summary": "Visible, reactive wild Pokémon that live like their kind, plus a partner that follows, forages and battles. For Ruby, Sapphire, Emerald, FireRed and LeafGreen (formerly Wilds of Hoenn).",
-      "version": "2.2.6",
+      "version": "2.3.0",
       "categories": [
         "GAMEPLAY",
         "CONTENT",
@@ -14832,10 +14832,10 @@
       ],
       "repo": "https://github.com/poooooby/wilds-of-hoenn",
       "releasePage": "https://github.com/poooooby/wilds-of-hoenn",
-      "download": "https://github.com/poooooby/wilds-of-hoenn/releases/download/v2.2.6/vivid-worlds-v2.2.6.zip",
-      "size": 28913901,
-      "mirrorName": "mod--Wooble-wilds_of_hoenn-2.2.6--vivid-worlds-v2.2.6.zip",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-wilds_of_hoenn-2.2.6--vivid-worlds-v2.2.6.zip",
+      "download": "https://github.com/poooooby/wilds-of-hoenn/releases/download/v2.3.0/vivid-worlds-v2.3.0.zip",
+      "size": 28939827,
+      "mirrorName": "mod--Wooble-wilds_of_hoenn-2.3.0--vivid-worlds-v2.3.0.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-wilds_of_hoenn-2.3.0--vivid-worlds-v2.3.0.zip",
       "kind": "mod",
       "available": true,
       "catalogSource": "gen1"
@@ -15518,7 +15518,7 @@
       "title": "WoobleSpritePack",
       "author": "Wooble",
       "summary": "Animated, true-color battle, Pokedex and summary pics for every National Dex species (#1-1025) and party icons for #387-1025 on FireRed, LeafGreen, Ruby, Sapphire and Emerald. Drawn from packed atlase",
-      "version": "1.11.3",
+      "version": "1.12.1",
       "categories": [
         "OTHER"
       ],
@@ -15553,10 +15553,10 @@
       ],
       "repo": "https://github.com/poooooby/g9-battle-sprites-gen3",
       "releasePage": "https://github.com/poooooby/g9-battle-sprites-gen3",
-      "download": "https://github.com/poooooby/g9-battle-sprites-gen3/releases/download/v1.11.3/g9-battle-sprites-gen3-1.11.3.zip",
-      "size": 48603077,
-      "mirrorName": "mod--Wooble-g9-battle-sprites-gen3-1.11.3--g9-battle-sprites-gen3-1.11.3.zip",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-g9-battle-sprites-gen3-1.11.3--g9-battle-sprites-gen3-1.11.3.zip",
+      "download": "https://github.com/poooooby/g9-battle-sprites-gen3/releases/download/v1.12.1/g9-battle-sprites-gen3-1.12.1.zip",
+      "size": 63553688,
+      "mirrorName": "mod--Wooble-g9-battle-sprites-gen3-1.12.1--g9-battle-sprites-gen3-1.12.1.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-g9-battle-sprites-gen3-1.12.1--g9-battle-sprites-gen3-1.12.1.zip",
       "kind": "mod",
       "available": true,
       "catalogSource": "gen1"

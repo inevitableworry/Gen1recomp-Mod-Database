@@ -3179,7 +3179,7 @@
     "title": "Gen 3 Box",
     "author": "MadeinTaly",
     "summary": "A Gen 3-style storage screen: a 5x4 grid, a cursor that picks a Pokemon up and puts it down, and ninety-one wallpapers across sixteen places.",
-    "version": "1.27.9",
+    "version": "1.27.10",
     "categories": [
       "UI",
       "QOL"
@@ -3218,10 +3218,10 @@
     ],
     "repo": "https://github.com/MadeinTaly/gen1recomp-gen3-boxes",
     "releasePage": "https://github.com/MadeinTaly/gen1recomp-gen3-boxes",
-    "download": "https://github.com/MadeinTaly/gen1recomp-gen3-boxes/releases/download/v1.27.9/gen3_box-1.27.9.zip",
-    "size": 2868045,
-    "mirrorName": "mod--MadeinTaly-gen3_box-1.27.9--gen3_box-1.27.9.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MadeinTaly-gen3_box-1.27.9--gen3_box-1.27.9.zip",
+    "download": "https://github.com/MadeinTaly/gen1recomp-gen3-boxes/releases/download/v1.27.10/gen3_box-1.27.10.zip",
+    "size": 2860503,
+    "mirrorName": "mod--MadeinTaly-gen3_box-1.27.10--gen3_box-1.27.10.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MadeinTaly-gen3_box-1.27.10--gen3_box-1.27.10.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"
@@ -5031,7 +5031,7 @@
     "title": "Modern Kanto",
     "author": "MadeinTaly",
     "summary": "Four fixes Gen 1 never got: the move split, the corrected type rows, an AI that multiplies, and an encounter atlas.",
-    "version": "0.3.1",
+    "version": "0.3.2",
     "categories": [
       "GAMEPLAY",
       "BALANCE",
@@ -5069,10 +5069,10 @@
     ],
     "repo": "https://github.com/MadeinTaly/gen1recomp-modern-kanto",
     "releasePage": "https://github.com/MadeinTaly/gen1recomp-modern-kanto",
-    "download": "https://github.com/MadeinTaly/gen1recomp-modern-kanto/releases/download/v0.3.1/modern_kanto-0.3.1.zip",
-    "size": 19641,
-    "mirrorName": "mod--MadeinTaly-modern_kanto-0.3.1--modern_kanto-0.3.1.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MadeinTaly-modern_kanto-0.3.1--modern_kanto-0.3.1.zip",
+    "download": "https://github.com/MadeinTaly/gen1recomp-modern-kanto/releases/download/v0.3.2/modern_kanto-0.3.2.zip",
+    "size": 17520,
+    "mirrorName": "mod--MadeinTaly-modern_kanto-0.3.2--modern_kanto-0.3.2.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MadeinTaly-modern_kanto-0.3.2--modern_kanto-0.3.2.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"
@@ -7518,7 +7518,7 @@
     "title": "Running Shoes",
     "author": "MadeinTaly",
     "summary": "Hold B to walk faster, at a speed you pick, with an optional trail and grass that really gets cut. Everything works on Gold.",
-    "version": "1.11.1",
+    "version": "1.11.2",
     "categories": [
       "QOL",
       "GAMEPLAY"
@@ -7554,10 +7554,10 @@
     ],
     "repo": "https://github.com/MadeinTaly/gen1recomp-running-shoes",
     "releasePage": "https://github.com/MadeinTaly/gen1recomp-running-shoes",
-    "download": "https://github.com/MadeinTaly/gen1recomp-running-shoes/releases/download/v1.11.1/running_shoes-1.11.1.zip",
-    "size": 79816,
-    "mirrorName": "mod--MadeinTaly-running_shoes-1.11.1--running_shoes-1.11.1.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MadeinTaly-running_shoes-1.11.1--running_shoes-1.11.1.zip",
+    "download": "https://github.com/MadeinTaly/gen1recomp-running-shoes/releases/download/v1.11.2/running_shoes-1.11.2.zip",
+    "size": 69199,
+    "mirrorName": "mod--MadeinTaly-running_shoes-1.11.2--running_shoes-1.11.2.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MadeinTaly-running_shoes-1.11.2--running_shoes-1.11.2.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"
@@ -10066,7 +10066,7 @@
     "title": "WoobOS",
     "author": "Wooble",
     "summary": "Every PC in a Pokémon Center, and the one in your bedroom, opens a desktop in a sleek monitor instead of a text menu.",
-    "version": "1.1.1",
+    "version": "1.1.2",
     "categories": [
       "UI"
     ],
@@ -10101,10 +10101,10 @@
     ],
     "repo": "https://github.com/poooooby/woob_os",
     "releasePage": "https://github.com/poooooby/woob_os",
-    "download": "https://github.com/poooooby/woob_os/releases/download/v1.1.1/woob_os-1.1.1.zip",
-    "size": 5455609,
-    "mirrorName": "mod--Wooble-woob_os-1.1.1--woob_os-1.1.1.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-woob_os-1.1.1--woob_os-1.1.1.zip",
+    "download": "https://github.com/poooooby/woob_os/releases/download/v1.1.2/woob_os-1.1.2.zip",
+    "size": 5455933,
+    "mirrorName": "mod--Wooble-woob_os-1.1.2--woob_os-1.1.2.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-woob_os-1.1.2--woob_os-1.1.2.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"

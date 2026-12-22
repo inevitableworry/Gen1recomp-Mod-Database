@@ -7069,7 +7069,7 @@
     "title": "RBY MMO",
     "author": "alamops",
     "summary": "Play Kanto with friends: shared overworld presence, nameplates and chat, parties of two, co-op 2-on-2 battles, ranked PVP, and trade or battle requests from anywhere.",
-    "version": "1.5.4",
+    "version": "1.5.10",
     "categories": [
       "GAMEPLAY"
     ],
@@ -7111,10 +7111,10 @@
     ],
     "repo": "https://github.com/alamops/RBYMMOMod",
     "releasePage": "https://github.com/alamops/RBYMMOMod",
-    "download": "https://github.com/alamops/RBYMMOMod/releases/download/v1.5.4/rby_mmo-1.5.4.zip",
-    "size": 3808583,
-    "mirrorName": "mod--alamops-rby_mmo-1.5.4--rby_mmo-1.5.4.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--alamops-rby_mmo-1.5.4--rby_mmo-1.5.4.zip",
+    "download": "https://github.com/alamops/RBYMMOMod/releases/download/v1.5.10/rby_mmo-1.5.10.zip",
+    "size": 3834971,
+    "mirrorName": "mod--alamops-rby_mmo-1.5.10--rby_mmo-1.5.10.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--alamops-rby_mmo-1.5.10--rby_mmo-1.5.10.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"
@@ -8375,7 +8375,7 @@
     "title": "SuperVoxel69",
     "author": "bryanthaboi",
     "summary": "The overworld in 3D voxels for every game: Red, Blue, Yellow, Gold, Silver, Crystal, FireRed, LeafGreen, Ruby, Sapphire and Emerald.",
-    "version": "0.1.9",
+    "version": "0.1.13",
     "categories": [
       "ART"
     ],
@@ -8422,10 +8422,10 @@
     ],
     "repo": "https://github.com/bryanthaboi/supervoxel69",
     "releasePage": "https://github.com/bryanthaboi/supervoxel69",
-    "download": "https://github.com/bryanthaboi/supervoxel69/releases/download/v0.1.9/supervoxel69-0.1.9.zip",
-    "size": 6589300,
-    "mirrorName": "mod--bryanthaboi-supervoxel69-0.1.9--supervoxel69-0.1.9.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--bryanthaboi-supervoxel69-0.1.9--supervoxel69-0.1.9.zip",
+    "download": "https://github.com/bryanthaboi/supervoxel69/releases/download/v0.1.13/supervoxel69-0.1.13.zip",
+    "size": 7277628,
+    "mirrorName": "mod--bryanthaboi-supervoxel69-0.1.13--supervoxel69-0.1.13.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--bryanthaboi-supervoxel69-0.1.13--supervoxel69-0.1.13.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"
@@ -9976,7 +9976,7 @@
     "title": "WoobleSpritePack",
     "author": "Wooble",
     "summary": "Animated, true-color battle, Pokedex and summary pics for every National Dex species (#1-1025) and party icons for #387-1025 on FireRed, LeafGreen, Ruby, Sapphire and Emerald. Drawn from packed atlase",
-    "version": "1.12.1",
+    "version": "1.13.0",
     "categories": [
       "OTHER"
     ],
@@ -10011,10 +10011,10 @@
     ],
     "repo": "https://github.com/poooooby/g9-battle-sprites-gen3",
     "releasePage": "https://github.com/poooooby/g9-battle-sprites-gen3",
-    "download": "https://github.com/poooooby/g9-battle-sprites-gen3/releases/download/v1.12.1/g9-battle-sprites-gen3-1.12.1.zip",
-    "size": 63553688,
-    "mirrorName": "mod--Wooble-g9-battle-sprites-gen3-1.12.1--g9-battle-sprites-gen3-1.12.1.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-g9-battle-sprites-gen3-1.12.1--g9-battle-sprites-gen3-1.12.1.zip",
+    "download": "https://github.com/poooooby/g9-battle-sprites-gen3/releases/download/v1.13.0/g9-battle-sprites-gen3-1.13.0.zip",
+    "size": 65746562,
+    "mirrorName": "mod--Wooble-g9-battle-sprites-gen3-1.13.0--g9-battle-sprites-gen3-1.13.0.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-g9-battle-sprites-gen3-1.13.0--g9-battle-sprites-gen3-1.13.0.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"

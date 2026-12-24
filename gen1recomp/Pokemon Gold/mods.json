@@ -1281,7 +1281,7 @@
     "title": "Childhood Myths Are Real",
     "author": "MadeinTaly",
     "summary": "The playground rumours of 1998, made true: the schoolyard legends every Gen 1 player swore were real, as opt-in switches.",
-    "version": "0.2.0",
+    "version": "0.3.0",
     "categories": [
       "GAMEPLAY",
       "CONTENT"
@@ -1318,10 +1318,10 @@
     ],
     "repo": "https://github.com/MadeinTaly/gen1recomp-childhood-myths-are-real",
     "releasePage": "https://github.com/MadeinTaly/gen1recomp-childhood-myths-are-real",
-    "download": "https://github.com/MadeinTaly/gen1recomp-childhood-myths-are-real/releases/download/v0.2.0/childhood_myths_are_real-0.2.0.zip",
-    "size": 15532,
-    "mirrorName": "mod--MadeinTaly-childhood_myths_are_real-0.2.0--childhood_myths_are_real-0.2.0.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MadeinTaly-childhood_myths_are_real-0.2.0--childhood_myths_are_real-0.2.0.zip",
+    "download": "https://github.com/MadeinTaly/gen1recomp-childhood-myths-are-real/releases/download/v0.3.0/childhood_myths_are_real-0.3.0.zip",
+    "size": 24098,
+    "mirrorName": "mod--MadeinTaly-childhood_myths_are_real-0.3.0--childhood_myths_are_real-0.3.0.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MadeinTaly-childhood_myths_are_real-0.3.0--childhood_myths_are_real-0.3.0.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"
@@ -3372,7 +3372,7 @@
     "title": "Gen 3 Box",
     "author": "MadeinTaly",
     "summary": "A Gen 3-style storage screen: a 5x4 grid, a cursor that picks a Pokemon up and puts it down, and ninety-one wallpapers across sixteen places.",
-    "version": "1.27.10",
+    "version": "1.28.0",
     "categories": [
       "UI",
       "QOL"
@@ -3411,10 +3411,10 @@
     ],
     "repo": "https://github.com/MadeinTaly/gen1recomp-gen3-boxes",
     "releasePage": "https://github.com/MadeinTaly/gen1recomp-gen3-boxes",
-    "download": "https://github.com/MadeinTaly/gen1recomp-gen3-boxes/releases/download/v1.27.10/gen3_box-1.27.10.zip",
-    "size": 2860503,
-    "mirrorName": "mod--MadeinTaly-gen3_box-1.27.10--gen3_box-1.27.10.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MadeinTaly-gen3_box-1.27.10--gen3_box-1.27.10.zip",
+    "download": "https://github.com/MadeinTaly/gen1recomp-gen3-boxes/releases/download/v1.28.0/gen3_box-1.28.0.zip",
+    "size": 2875026,
+    "mirrorName": "mod--MadeinTaly-gen3_box-1.28.0--gen3_box-1.28.0.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MadeinTaly-gen3_box-1.28.0--gen3_box-1.28.0.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"
@@ -3424,7 +3424,7 @@
     "title": "Gen 3 Dex",
     "author": "MadeinTaly",
     "summary": "The Pokedex as a grid of pictures instead of a list of names, with owned species in their own colours. Covers Johto on Gold, where the big grid works too.",
-    "version": "0.23.1",
+    "version": "0.24.0",
     "categories": [
       "UI",
       "ART"
@@ -3463,10 +3463,10 @@
     ],
     "repo": "https://github.com/MadeinTaly/gen1recomp-gen3-dex",
     "releasePage": "https://github.com/MadeinTaly/gen1recomp-gen3-dex",
-    "download": "https://github.com/MadeinTaly/gen1recomp-gen3-dex/releases/download/v0.23.1/gen3_dex-0.23.1.zip",
-    "size": 355541,
-    "mirrorName": "mod--MadeinTaly-gen3_dex-0.23.1--gen3_dex-0.23.1.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MadeinTaly-gen3_dex-0.23.1--gen3_dex-0.23.1.zip",
+    "download": "https://github.com/MadeinTaly/gen1recomp-gen3-dex/releases/download/v0.24.0/gen3_dex-0.24.0.zip",
+    "size": 350743,
+    "mirrorName": "mod--MadeinTaly-gen3_dex-0.24.0--gen3_dex-0.24.0.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MadeinTaly-gen3_dex-0.24.0--gen3_dex-0.24.0.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"
@@ -4440,7 +4440,7 @@
     "title": "Groovy Palette & Frames",
     "author": "MadeinTaly",
     "summary": "Thirty extra colour palettes and nine text-box frames, with a live preview. Both halves work on Gold.",
-    "version": "0.7.0",
+    "version": "0.8.0",
     "categories": [
       "ART",
       "UI"
@@ -4480,10 +4480,10 @@
     ],
     "repo": "https://github.com/MadeinTaly/gen1recomp-groovy-palette-frames",
     "releasePage": "https://github.com/MadeinTaly/gen1recomp-groovy-palette-frames",
-    "download": "https://github.com/MadeinTaly/gen1recomp-groovy-palette-frames/releases/download/v0.7.0/groovy_palette-0.7.0.zip",
-    "size": 34674,
-    "mirrorName": "mod--MadeinTaly-groovy_palette-0.7.0--groovy_palette-0.7.0.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MadeinTaly-groovy_palette-0.7.0--groovy_palette-0.7.0.zip",
+    "download": "https://github.com/MadeinTaly/gen1recomp-groovy-palette-frames/releases/download/v0.8.0/groovy_palette-0.8.0.zip",
+    "size": 41580,
+    "mirrorName": "mod--MadeinTaly-groovy_palette-0.8.0--groovy_palette-0.8.0.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MadeinTaly-groovy_palette-0.8.0--groovy_palette-0.8.0.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"
@@ -5107,7 +5107,7 @@
     "title": "Kanto Gear",
     "author": "AverageConsumer",
     "summary": "Pokégear and C-Gear companion for Pokémon Gen 1–3: live maps, touch battle controls, Pokédex, progress and notes. Use one screen, two displays or a local phone browser.",
-    "version": "4.6.5",
+    "version": "5.0.0",
     "categories": [
       "UI",
       "QOL"
@@ -5150,10 +5150,10 @@
     ],
     "repo": "https://github.com/AverageConsumer/kanto-gear",
     "releasePage": "https://github.com/AverageConsumer/kanto-gear",
-    "download": "https://github.com/AverageConsumer/kanto-gear/releases/download/v4.6.5/kanto_gear-4.6.5.zip",
-    "size": 2718972,
-    "mirrorName": "mod--AverageConsumer-kanto_gear-4.6.5--kanto_gear-4.6.5.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--AverageConsumer-kanto_gear-4.6.5--kanto_gear-4.6.5.zip",
+    "download": "https://github.com/AverageConsumer/kanto-gear/releases/download/v5.0.0/kanto_gear-5.0.0.zip",
+    "size": 2804800,
+    "mirrorName": "mod--AverageConsumer-kanto_gear-5.0.0--kanto_gear-5.0.0.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--AverageConsumer-kanto_gear-5.0.0--kanto_gear-5.0.0.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"
@@ -5667,7 +5667,7 @@
     "title": "Modern Johto",
     "author": "MadeinTaly",
     "summary": "The Gen 4 physical/special split for Pokemon Gold, decided per move instead of per type, plus an AI that reads type effectiveness where Gold left trainers type-blind.",
-    "version": "0.2.1",
+    "version": "0.3.0",
     "categories": [
       "GAMEPLAY",
       "BALANCE"
@@ -5705,10 +5705,10 @@
     ],
     "repo": "https://github.com/MadeinTaly/gen1recomp-modern-johto",
     "releasePage": "https://github.com/MadeinTaly/gen1recomp-modern-johto",
-    "download": "https://github.com/MadeinTaly/gen1recomp-modern-johto/releases/download/v0.2.1/modern_johto-0.2.1.zip",
-    "size": 18190,
-    "mirrorName": "mod--MadeinTaly-modern_johto-0.2.1--modern_johto-0.2.1.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MadeinTaly-modern_johto-0.2.1--modern_johto-0.2.1.zip",
+    "download": "https://github.com/MadeinTaly/gen1recomp-modern-johto/releases/download/v0.3.0/modern_johto-0.3.0.zip",
+    "size": 15926,
+    "mirrorName": "mod--MadeinTaly-modern_johto-0.3.0--modern_johto-0.3.0.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MadeinTaly-modern_johto-0.3.0--modern_johto-0.3.0.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"
@@ -5718,7 +5718,7 @@
     "title": "Modern Kanto",
     "author": "MadeinTaly",
     "summary": "Four fixes Gen 1 never got: the move split, the corrected type rows, an AI that multiplies, and an encounter atlas.",
-    "version": "0.3.2",
+    "version": "0.4.0",
     "categories": [
       "GAMEPLAY",
       "BALANCE",
@@ -5756,10 +5756,10 @@
     ],
     "repo": "https://github.com/MadeinTaly/gen1recomp-modern-kanto",
     "releasePage": "https://github.com/MadeinTaly/gen1recomp-modern-kanto",
-    "download": "https://github.com/MadeinTaly/gen1recomp-modern-kanto/releases/download/v0.3.2/modern_kanto-0.3.2.zip",
-    "size": 17520,
-    "mirrorName": "mod--MadeinTaly-modern_kanto-0.3.2--modern_kanto-0.3.2.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MadeinTaly-modern_kanto-0.3.2--modern_kanto-0.3.2.zip",
+    "download": "https://github.com/MadeinTaly/gen1recomp-modern-kanto/releases/download/v0.4.0/modern_kanto-0.4.0.zip",
+    "size": 18943,
+    "mirrorName": "mod--MadeinTaly-modern_kanto-0.4.0--modern_kanto-0.4.0.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MadeinTaly-modern_kanto-0.4.0--modern_kanto-0.4.0.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"
@@ -8001,7 +8001,7 @@
     "title": "RBY MMO",
     "author": "alamops",
     "summary": "Play Kanto with friends: shared overworld presence, nameplates and chat, parties of two, co-op 2-on-2 battles, ranked PVP, and trade or battle requests from anywhere.",
-    "version": "1.5.10",
+    "version": "1.5.12",
     "categories": [
       "GAMEPLAY"
     ],
@@ -8043,10 +8043,10 @@
     ],
     "repo": "https://github.com/alamops/RBYMMOMod",
     "releasePage": "https://github.com/alamops/RBYMMOMod",
-    "download": "https://github.com/alamops/RBYMMOMod/releases/download/v1.5.10/rby_mmo-1.5.10.zip",
-    "size": 3834971,
-    "mirrorName": "mod--alamops-rby_mmo-1.5.10--rby_mmo-1.5.10.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--alamops-rby_mmo-1.5.10--rby_mmo-1.5.10.zip",
+    "download": "https://github.com/alamops/RBYMMOMod/releases/download/v1.5.12/rby_mmo-1.5.12.zip",
+    "size": 3890826,
+    "mirrorName": "mod--alamops-rby_mmo-1.5.12--rby_mmo-1.5.12.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--alamops-rby_mmo-1.5.12--rby_mmo-1.5.12.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"
@@ -8583,7 +8583,7 @@
     "title": "Running Shoes",
     "author": "MadeinTaly",
     "summary": "Hold B to walk faster, at a speed you pick, with an optional trail and grass that really gets cut. Everything works on Gold.",
-    "version": "1.11.2",
+    "version": "1.12.0",
     "categories": [
       "QOL",
       "GAMEPLAY"
@@ -8619,10 +8619,10 @@
     ],
     "repo": "https://github.com/MadeinTaly/gen1recomp-running-shoes",
     "releasePage": "https://github.com/MadeinTaly/gen1recomp-running-shoes",
-    "download": "https://github.com/MadeinTaly/gen1recomp-running-shoes/releases/download/v1.11.2/running_shoes-1.11.2.zip",
-    "size": 69199,
-    "mirrorName": "mod--MadeinTaly-running_shoes-1.11.2--running_shoes-1.11.2.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MadeinTaly-running_shoes-1.11.2--running_shoes-1.11.2.zip",
+    "download": "https://github.com/MadeinTaly/gen1recomp-running-shoes/releases/download/v1.12.0/running_shoes-1.12.0.zip",
+    "size": 73650,
+    "mirrorName": "mod--MadeinTaly-running_shoes-1.12.0--running_shoes-1.12.0.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MadeinTaly-running_shoes-1.12.0--running_shoes-1.12.0.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"
@@ -10779,7 +10779,7 @@
     "title": "Vivid Worlds",
     "author": "Wooble",
     "summary": "Visible, reactive wild Pokémon that live like their kind, plus a partner that follows, forages and battles. For Ruby, Sapphire, Emerald, FireRed and LeafGreen (formerly Wilds of Hoenn).",
-    "version": "2.4.0",
+    "version": "2.4.4",
     "categories": [
       "GAMEPLAY",
       "CONTENT",
@@ -10821,10 +10821,10 @@
     ],
     "repo": "https://github.com/poooooby/wilds-of-hoenn",
     "releasePage": "https://github.com/poooooby/wilds-of-hoenn",
-    "download": "https://github.com/poooooby/wilds-of-hoenn/releases/download/v2.4.0/vivid-worlds-v2.4.0.zip",
-    "size": 28959028,
-    "mirrorName": "mod--Wooble-wilds_of_hoenn-2.4.0--vivid-worlds-v2.4.0.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-wilds_of_hoenn-2.4.0--vivid-worlds-v2.4.0.zip",
+    "download": "https://github.com/poooooby/wilds-of-hoenn/releases/download/v2.4.4/vivid-worlds-v2.4.4.zip",
+    "size": 28971733,
+    "mirrorName": "mod--Wooble-wilds_of_hoenn-2.4.4--vivid-worlds-v2.4.4.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-wilds_of_hoenn-2.4.4--vivid-worlds-v2.4.4.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"
@@ -11179,7 +11179,7 @@
     "title": "Wild Green",
     "author": "Wild",
     "summary": "The definitive way to play Red: every quality-of-life and visual upgrade in the Gen1Wild suite that still feels like Red, and all 151 catchable in one save, on one version, without trading.",
-    "version": "1.78.0",
+    "version": "1.79.0",
     "categories": [],
     "tags": [
       "cart",
@@ -11215,10 +11215,10 @@
     ],
     "repo": "https://github.com/wild1walker/Gen1WildGreen",
     "releasePage": "https://github.com/wild1walker/Gen1WildGreen",
-    "download": "https://github.com/wild1walker/Gen1WildGreen/releases/download/v1.78.0/wild_green-1.78.0.g1rcart",
+    "download": "https://github.com/wild1walker/Gen1WildGreen/releases/download/v1.79.0/wild_green-1.79.0.g1rcart",
     "size": 143983,
-    "mirrorName": "mod--Wild-wild_green-1.78.0--wild_green-1.78.0.g1rcart",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wild-wild_green-1.78.0--wild_green-1.78.0.g1rcart",
+    "mirrorName": "mod--Wild-wild_green-1.79.0--wild_green-1.79.0.g1rcart",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wild-wild_green-1.79.0--wild_green-1.79.0.g1rcart",
     "kind": "cart",
     "available": true,
     "catalogSource": "gen1"
@@ -11381,7 +11381,7 @@
     "title": "WoobleDex",
     "author": "Wooble",
     "summary": "Data Only: All 1025 Pokémon in FireRed, LeafGreen, Ruby, Sapphire and Emerald. Catch, train, evolve and battle with every species from Turtwig to Pecharunt.",
-    "version": "1.26.1",
+    "version": "1.27.2",
     "categories": [
       "CONTENT"
     ],
@@ -11414,10 +11414,10 @@
     ],
     "repo": "https://github.com/poooooby/national_dex_gen3",
     "releasePage": "https://github.com/poooooby/national_dex_gen3",
-    "download": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.26.1/national_dex_gen3-1.26.1.zip",
-    "size": 22600496,
-    "mirrorName": "mod--Wooble-national_dex_gen3-1.26.1--national_dex_gen3-1.26.1.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-national_dex_gen3-1.26.1--national_dex_gen3-1.26.1.zip",
+    "download": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.27.2/national_dex_gen3-1.27.2.zip",
+    "size": 22652779,
+    "mirrorName": "mod--Wooble-national_dex_gen3-1.27.2--national_dex_gen3-1.27.2.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-national_dex_gen3-1.27.2--national_dex_gen3-1.27.2.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"
@@ -11427,7 +11427,7 @@
     "title": "WoobleSpritePack",
     "author": "Wooble",
     "summary": "Animated, true-color battle, Pokedex and summary pics for every National Dex species (#1-1025) and party icons for #387-1025 on FireRed, LeafGreen, Ruby, Sapphire and Emerald. Drawn from packed atlase",
-    "version": "1.13.0",
+    "version": "1.13.1",
     "categories": [
       "OTHER"
     ],
@@ -11462,10 +11462,10 @@
     ],
     "repo": "https://github.com/poooooby/g9-battle-sprites-gen3",
     "releasePage": "https://github.com/poooooby/g9-battle-sprites-gen3",
-    "download": "https://github.com/poooooby/g9-battle-sprites-gen3/releases/download/v1.13.0/g9-battle-sprites-gen3-1.13.0.zip",
-    "size": 65746562,
-    "mirrorName": "mod--Wooble-g9-battle-sprites-gen3-1.13.0--g9-battle-sprites-gen3-1.13.0.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-g9-battle-sprites-gen3-1.13.0--g9-battle-sprites-gen3-1.13.0.zip",
+    "download": "https://github.com/poooooby/g9-battle-sprites-gen3/releases/download/v1.13.1/g9-battle-sprites-gen3-1.13.1.zip",
+    "size": 65746777,
+    "mirrorName": "mod--Wooble-g9-battle-sprites-gen3-1.13.1--g9-battle-sprites-gen3-1.13.1.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-g9-battle-sprites-gen3-1.13.1--g9-battle-sprites-gen3-1.13.1.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"
@@ -11475,7 +11475,7 @@
     "title": "WoobOS",
     "author": "Wooble",
     "summary": "Every PC in a Pokémon Center, and the one in your bedroom, opens a desktop in a sleek monitor instead of a text menu.",
-    "version": "1.1.2",
+    "version": "1.3.0",
     "categories": [
       "UI"
     ],
@@ -11510,10 +11510,10 @@
     ],
     "repo": "https://github.com/poooooby/woob_os",
     "releasePage": "https://github.com/poooooby/woob_os",
-    "download": "https://github.com/poooooby/woob_os/releases/download/v1.1.2/woob_os-1.1.2.zip",
-    "size": 5455933,
-    "mirrorName": "mod--Wooble-woob_os-1.1.2--woob_os-1.1.2.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-woob_os-1.1.2--woob_os-1.1.2.zip",
+    "download": "https://github.com/poooooby/woob_os/releases/download/v1.3.0/woob_os-1.3.0.zip",
+    "size": 4977676,
+    "mirrorName": "mod--Wooble-woob_os-1.3.0--woob_os-1.3.0.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-woob_os-1.3.0--woob_os-1.3.0.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"

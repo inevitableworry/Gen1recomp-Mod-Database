@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-22T06:06:51.934Z",
+  "generatedAt": "2026-12-24T06:08:31.055Z",
   "sources": [
     {
       "id": "gen1",
       "url": "https://raw.githubusercontent.com/bryanthaboi/gen1recomp-mod-index/main/site/data/index.json",
-      "generatedAt": "2026-12-22T00:12:37.617Z"
+      "generatedAt": "2026-12-24T05:27:30.815Z"
     },
     {
       "id": "gen2",
       "url": "https://raw.githubusercontent.com/DuskPromised/gen2recomp-mod-index/main/site/data/index.json",
-      "generatedAt": "2026-12-21T19:47:30.396710+00:00"
+      "generatedAt": "2026-12-23T17:13:36.743511+00:00"
     }
   ],
   "games": [
@@ -231,144 +231,171 @@
         "silver",
         "crystal"
       ],
-      "version": "v0.8.75",
-      "releaseName": "0.8.75",
-      "publishedAt": "2026-12-21T03:33:43Z",
-      "releasePage": "https://github.com/UNDERdecoded/Gen2Recomped/releases/tag/v0.8.75",
+      "version": "v0.8.81",
+      "releaseName": "0.8.81",
+      "publishedAt": "2026-12-23T16:19:47Z",
+      "releasePage": "https://github.com/UNDERdecoded/Gen2Recomped/releases/tag/v0.8.81",
       "assets": [
         {
-          "name": "Gen2Recomped-0.8.75-android.apk",
-          "size": 145928355,
+          "name": "Gen2Recomped-0.8.81-android.apk",
+          "size": 150898098,
           "contentType": "application/vnd.android.package-archive",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.75/Gen2Recomped-0.8.75-android.apk",
-          "mirrorName": "gen2recomp--v0.8.75--Gen2Recomped-0.8.75-android.apk",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.75--Gen2Recomped-0.8.75-android.apk",
-          "digest": "sha256:cd3c6ca078e0d9996598e51e1f7deae15936fa99a29dd1d4304551ce1acd0a62"
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.81/Gen2Recomped-0.8.81-android.apk",
+          "mirrorName": "gen2recomp--v0.8.81--Gen2Recomped-0.8.81-android.apk",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.81--Gen2Recomped-0.8.81-android.apk",
+          "digest": "sha256:383548e4fe26b03a8c1ebb604c1fc99e859a1631754d72ac5bac44e0d3f7a26f"
         },
         {
-          "name": "Gen2Recomped-0.8.75-ios.ipa",
-          "size": 46658386,
+          "name": "Gen2Recomped-0.8.81-ios.ipa",
+          "size": 51619564,
           "contentType": "application/octet-stream",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.75/Gen2Recomped-0.8.75-ios.ipa",
-          "mirrorName": "gen2recomp--v0.8.75--Gen2Recomped-0.8.75-ios.ipa",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.75--Gen2Recomped-0.8.75-ios.ipa",
-          "digest": "sha256:505ac1787dbfb49384df99684abe60c0a5d3a0adb313d71a23f3a215f28dd429"
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.81/Gen2Recomped-0.8.81-ios.ipa",
+          "mirrorName": "gen2recomp--v0.8.81--Gen2Recomped-0.8.81-ios.ipa",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.81--Gen2Recomped-0.8.81-ios.ipa",
+          "digest": "sha256:943f0dfb089db61782cbaab42291f19de0ffcd925ad7fe1e2ddd91a837cc9663"
         },
         {
-          "name": "Gen2Recomped-0.8.75-linux.zip",
-          "size": 110016381,
+          "name": "Gen2Recomped-0.8.81-linux.zip",
+          "size": 120233632,
           "contentType": "application/zip",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.75/Gen2Recomped-0.8.75-linux.zip",
-          "mirrorName": "gen2recomp--v0.8.75--Gen2Recomped-0.8.75-linux.zip",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.75--Gen2Recomped-0.8.75-linux.zip",
-          "digest": "sha256:b7d22ae3e406381ae212bb1fb5f620776cff5a3c4db4e858e3126102819e00fa"
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.81/Gen2Recomped-0.8.81-linux.zip",
+          "mirrorName": "gen2recomp--v0.8.81--Gen2Recomped-0.8.81-linux.zip",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.81--Gen2Recomped-0.8.81-linux.zip",
+          "digest": "sha256:38c5510b87eb6e3538f49dc338e9fd951915600d26c42c0de401b4d3dda442ae"
         },
         {
-          "name": "Gen2Recomped-0.8.75-macos.zip",
-          "size": 67887328,
+          "name": "Gen2Recomped-0.8.81-macos.zip",
+          "size": 81268021,
           "contentType": "application/zip",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.75/Gen2Recomped-0.8.75-macos.zip",
-          "mirrorName": "gen2recomp--v0.8.75--Gen2Recomped-0.8.75-macos.zip",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.75--Gen2Recomped-0.8.75-macos.zip",
-          "digest": "sha256:ee2220fdbe47c23769de29a823f295abfd8f55d8d7500b4ec0cca5051f2683d8"
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.81/Gen2Recomped-0.8.81-macos.zip",
+          "mirrorName": "gen2recomp--v0.8.81--Gen2Recomped-0.8.81-macos.zip",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.81--Gen2Recomped-0.8.81-macos.zip",
+          "digest": "sha256:40b3cd7a4e3f8b12b653490b783f5dcedcc2200db1d27b42291e9925222a6cf3"
         },
         {
-          "name": "Gen2Recomped-0.8.75-ps5.zip",
-          "size": 52494325,
+          "name": "Gen2Recomped-0.8.81-payload-linux-x64.love",
+          "size": 49945053,
+          "contentType": "application/octet-stream",
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.81/Gen2Recomped-0.8.81-payload-linux-x64.love",
+          "mirrorName": "gen2recomp--v0.8.81--Gen2Recomped-0.8.81-payload-linux-x64.love",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.81--Gen2Recomped-0.8.81-payload-linux-x64.love",
+          "digest": "sha256:b6c02e7f1e84988346a1d4b64279265731ca3d63d077e37824e3d2d9635a5d41"
+        },
+        {
+          "name": "Gen2Recomped-0.8.81-payload-macos.love",
+          "size": 53155507,
+          "contentType": "application/octet-stream",
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.81/Gen2Recomped-0.8.81-payload-macos.love",
+          "mirrorName": "gen2recomp--v0.8.81--Gen2Recomped-0.8.81-payload-macos.love",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.81--Gen2Recomped-0.8.81-payload-macos.love",
+          "digest": "sha256:8166b572dff098bebe2ef93cb655af45635bed878e7cb82e8b1b5c405dfdb983"
+        },
+        {
+          "name": "Gen2Recomped-0.8.81-payload-windows-x64.love",
+          "size": 49122048,
+          "contentType": "application/octet-stream",
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.81/Gen2Recomped-0.8.81-payload-windows-x64.love",
+          "mirrorName": "gen2recomp--v0.8.81--Gen2Recomped-0.8.81-payload-windows-x64.love",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.81--Gen2Recomped-0.8.81-payload-windows-x64.love",
+          "digest": "sha256:d30fa5ad633a74c70ad54b4d429d54bf43c5faecf3b6dcd047cff4f018f9f9d9"
+        },
+        {
+          "name": "Gen2Recomped-0.8.81-ps5.zip",
+          "size": 57461345,
           "contentType": "application/zip",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.75/Gen2Recomped-0.8.75-ps5.zip",
-          "mirrorName": "gen2recomp--v0.8.75--Gen2Recomped-0.8.75-ps5.zip",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.75--Gen2Recomped-0.8.75-ps5.zip",
-          "digest": "sha256:bc926a6d1fec6bf838fa6a382438cb41735ca59d6a513ddab8d8c773cad83c18"
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.81/Gen2Recomped-0.8.81-ps5.zip",
+          "mirrorName": "gen2recomp--v0.8.81--Gen2Recomped-0.8.81-ps5.zip",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.81--Gen2Recomped-0.8.81-ps5.zip",
+          "digest": "sha256:6018321f75b2dac58768987fef2fe73e5c969eeb7adf3870f4309f47f210dc06"
         },
         {
-          "name": "Gen2Recomped-0.8.75-rg34xxsp-stockos64-mod.zip",
-          "size": 83519789,
+          "name": "Gen2Recomped-0.8.81-rg34xxsp-stockos64-mod.zip",
+          "size": 88669626,
           "contentType": "application/zip",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.75/Gen2Recomped-0.8.75-rg34xxsp-stockos64-mod.zip",
-          "mirrorName": "gen2recomp--v0.8.75--Gen2Recomped-0.8.75-rg34xxsp-stockos64-mod.zip",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.75--Gen2Recomped-0.8.75-rg34xxsp-stockos64-mod.zip",
-          "digest": "sha256:dbac8c4cb0b344551083e51c946b30ee99ef2ba91648702764589f8d8b611e05"
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.81/Gen2Recomped-0.8.81-rg34xxsp-stockos64-mod.zip",
+          "mirrorName": "gen2recomp--v0.8.81--Gen2Recomped-0.8.81-rg34xxsp-stockos64-mod.zip",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.81--Gen2Recomped-0.8.81-rg34xxsp-stockos64-mod.zip",
+          "digest": "sha256:db09c8c49d5da6d405e429cf0c36317bf9af0ddb91f2c019d6cad910cb44c2d2"
         },
         {
-          "name": "Gen2Recomped-0.8.75-switch.zip",
-          "size": 45711379,
+          "name": "Gen2Recomped-0.8.81-switch.zip",
+          "size": 50678480,
           "contentType": "application/zip",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.75/Gen2Recomped-0.8.75-switch.zip",
-          "mirrorName": "gen2recomp--v0.8.75--Gen2Recomped-0.8.75-switch.zip",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.75--Gen2Recomped-0.8.75-switch.zip",
-          "digest": "sha256:547cc3d514894b0a497a9bbb34fa467af449842b3e5dc91ef3ece8261e8f3f7f"
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.81/Gen2Recomped-0.8.81-switch.zip",
+          "mirrorName": "gen2recomp--v0.8.81--Gen2Recomped-0.8.81-switch.zip",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.81--Gen2Recomped-0.8.81-switch.zip",
+          "digest": "sha256:ec17673fb6f01c2934f36b6eb415cd1ee80127813183b595f0a51a966474978d"
         },
         {
-          "name": "Gen2Recomped-0.8.75-switch.zip.sha256",
+          "name": "Gen2Recomped-0.8.81-switch.zip.sha256",
           "size": 148,
           "contentType": "application/octet-stream",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.75/Gen2Recomped-0.8.75-switch.zip.sha256",
-          "mirrorName": "gen2recomp--v0.8.75--Gen2Recomped-0.8.75-switch.zip.sha256",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.75--Gen2Recomped-0.8.75-switch.zip.sha256",
-          "digest": "sha256:5363e8c8910f263b16c0e0abb34ea96f732fdd63dbaae90e24023fe035843a99"
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.81/Gen2Recomped-0.8.81-switch.zip.sha256",
+          "mirrorName": "gen2recomp--v0.8.81--Gen2Recomped-0.8.81-switch.zip.sha256",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.81--Gen2Recomped-0.8.81-switch.zip.sha256",
+          "digest": "sha256:cbf277379f4039e76f5940b3496985e6f55ee2ed59727a848ee0fcff6972c30d"
         },
         {
-          "name": "Gen2Recomped-0.8.75-windows.cer",
+          "name": "Gen2Recomped-0.8.81-windows.cer",
           "size": 784,
           "contentType": "application/pkix-cert",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.75/Gen2Recomped-0.8.75-windows.cer",
-          "mirrorName": "gen2recomp--v0.8.75--Gen2Recomped-0.8.75-windows.cer",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.75--Gen2Recomped-0.8.75-windows.cer",
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.81/Gen2Recomped-0.8.81-windows.cer",
+          "mirrorName": "gen2recomp--v0.8.81--Gen2Recomped-0.8.81-windows.cer",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.81--Gen2Recomped-0.8.81-windows.cer",
           "digest": "sha256:83c119dc19b69b0e8c235196f3044fe913699a9cfb28cb8839565536ccdba406"
         },
         {
-          "name": "Gen2Recomped-0.8.75-windows.msix",
-          "size": 84943629,
+          "name": "Gen2Recomped-0.8.81-windows.msix",
+          "size": 94407672,
           "contentType": "application/msix",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.75/Gen2Recomped-0.8.75-windows.msix",
-          "mirrorName": "gen2recomp--v0.8.75--Gen2Recomped-0.8.75-windows.msix",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.75--Gen2Recomped-0.8.75-windows.msix",
-          "digest": "sha256:4cccc0f2662f7ab42dc6d928b1201c419b1a4fc7a302c9c0c394a9917a7b6737"
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.81/Gen2Recomped-0.8.81-windows.msix",
+          "mirrorName": "gen2recomp--v0.8.81--Gen2Recomped-0.8.81-windows.msix",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.81--Gen2Recomped-0.8.81-windows.msix",
+          "digest": "sha256:ff6e2d6a627b2c2f424fb7cf791897397ebe61f29504f8bb352ae50cc207f992"
         },
         {
-          "name": "Gen2Recomped-0.8.75-windows.zip",
-          "size": 84646504,
+          "name": "Gen2Recomped-0.8.81-windows.zip",
+          "size": 93970444,
           "contentType": "application/zip",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.75/Gen2Recomped-0.8.75-windows.zip",
-          "mirrorName": "gen2recomp--v0.8.75--Gen2Recomped-0.8.75-windows.zip",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.75--Gen2Recomped-0.8.75-windows.zip",
-          "digest": "sha256:1cd623d505a0e1bcfccde45161b8fe22e4ac441f05f59a344f8585339f052869"
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.81/Gen2Recomped-0.8.81-windows.zip",
+          "mirrorName": "gen2recomp--v0.8.81--Gen2Recomped-0.8.81-windows.zip",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.81--Gen2Recomped-0.8.81-windows.zip",
+          "digest": "sha256:94a47c08256660a1e02ed5fa1855b540e3e3ee8edf494fea587e66e8a1abb555"
         },
         {
-          "name": "Gen2Recomped-0.8.75-xbox-uwp.zip",
-          "size": 48681988,
+          "name": "Gen2Recomped-0.8.81-xbox-uwp.zip",
+          "size": 53663508,
           "contentType": "application/zip",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.75/Gen2Recomped-0.8.75-xbox-uwp.zip",
-          "mirrorName": "gen2recomp--v0.8.75--Gen2Recomped-0.8.75-xbox-uwp.zip",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.75--Gen2Recomped-0.8.75-xbox-uwp.zip",
-          "digest": "sha256:68da6218e57d146f0bbd07880dee6349ff2e1ee564bd56128092923168008df7"
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.81/Gen2Recomped-0.8.81-xbox-uwp.zip",
+          "mirrorName": "gen2recomp--v0.8.81--Gen2Recomped-0.8.81-xbox-uwp.zip",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.81--Gen2Recomped-0.8.81-xbox-uwp.zip",
+          "digest": "sha256:a29ebff3f21db9cd14d63d8fcf860dad38c64bbd28fde61e0e38834a04c92fcd"
         },
         {
-          "name": "Gen2Recomped-0.8.75.love",
-          "size": 39583872,
+          "name": "Gen2Recomped-0.8.81.love",
+          "size": 44672719,
           "contentType": "application/octet-stream",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.75/Gen2Recomped-0.8.75.love",
-          "mirrorName": "gen2recomp--v0.8.75--Gen2Recomped-0.8.75.love",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.75--Gen2Recomped-0.8.75.love",
-          "digest": "sha256:b7b92137956f52c17ca0c91e8323e501c8372b918cd66f60a1784dfc3a240038"
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.81/Gen2Recomped-0.8.81.love",
+          "mirrorName": "gen2recomp--v0.8.81--Gen2Recomped-0.8.81.love",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.81--Gen2Recomped-0.8.81.love",
+          "digest": "sha256:8ec502ad33e7324c1960307b52e7fff526d7074bac8828f462e431e68c0e610a"
         },
         {
           "name": "sha256sums.txt",
-          "size": 1277,
+          "size": 1602,
           "contentType": "text/plain; charset=utf-8",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.75/sha256sums.txt",
-          "mirrorName": "gen2recomp--v0.8.75--sha256sums.txt",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.75--sha256sums.txt",
-          "digest": "sha256:19931de77c70a38ff8156b2ec53d3f8fb2eb50694974735c58386428902e3802"
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.81/sha256sums.txt",
+          "mirrorName": "gen2recomp--v0.8.81--sha256sums.txt",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.81--sha256sums.txt",
+          "digest": "sha256:5c0031efc1d97e410175ee9f7c64d8198b6a30ad7eff6ab640e246906b2231d7"
         },
         {
           "name": "source.zip",
           "size": null,
           "contentType": "application/zip",
-          "download": "https://github.com/UNDERdecoded/Gen2Recomped/archive/refs/tags/v0.8.75.zip",
-          "mirrorName": "gen2recomp--v0.8.75--source.zip",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.75--source.zip",
+          "download": "https://github.com/UNDERdecoded/Gen2Recomped/archive/refs/tags/v0.8.81.zip",
+          "mirrorName": "gen2recomp--v0.8.81--source.zip",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/gen2recomp--v0.8.81--source.zip",
           "digest": null,
           "source": true
         }
@@ -2243,7 +2270,7 @@
       "title": "Childhood Myths Are Real",
       "author": "MadeinTaly",
       "summary": "The playground rumours of 1998, made true: the schoolyard legends every Gen 1 player swore were real, as opt-in switches.",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "categories": [
         "GAMEPLAY",
         "CONTENT"
@@ -2280,10 +2307,10 @@
       ],
       "repo": "https://github.com/MadeinTaly/gen1recomp-childhood-myths-are-real",
       "releasePage": "https://github.com/MadeinTaly/gen1recomp-childhood-myths-are-real",
-      "download": "https://github.com/MadeinTaly/gen1recomp-childhood-myths-are-real/releases/download/v0.2.0/childhood_myths_are_real-0.2.0.zip",
-      "size": 15532,
-      "mirrorName": "mod--MadeinTaly-childhood_myths_are_real-0.2.0--childhood_myths_are_real-0.2.0.zip",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MadeinTaly-childhood_myths_are_real-0.2.0--childhood_myths_are_real-0.2.0.zip",
+      "download": "https://github.com/MadeinTaly/gen1recomp-childhood-myths-are-real/releases/download/v0.3.0/childhood_myths_are_real-0.3.0.zip",
+      "size": 24098,
+      "mirrorName": "mod--MadeinTaly-childhood_myths_are_real-0.3.0--childhood_myths_are_real-0.3.0.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MadeinTaly-childhood_myths_are_real-0.3.0--childhood_myths_are_real-0.3.0.zip",
       "kind": "mod",
       "available": true,
       "catalogSource": "gen1"
@@ -4918,7 +4945,7 @@
       "title": "Gen 3 Box",
       "author": "MadeinTaly",
       "summary": "A Gen 3-style storage screen: a 5x4 grid, a cursor that picks a Pokemon up and puts it down, and ninety-one wallpapers across sixteen places.",
-      "version": "1.27.10",
+      "version": "1.28.0",
       "categories": [
         "UI",
         "QOL"
@@ -4957,10 +4984,10 @@
       ],
       "repo": "https://github.com/MadeinTaly/gen1recomp-gen3-boxes",
       "releasePage": "https://github.com/MadeinTaly/gen1recomp-gen3-boxes",
-      "download": "https://github.com/MadeinTaly/gen1recomp-gen3-boxes/releases/download/v1.27.10/gen3_box-1.27.10.zip",
-      "size": 2860503,
-      "mirrorName": "mod--MadeinTaly-gen3_box-1.27.10--gen3_box-1.27.10.zip",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MadeinTaly-gen3_box-1.27.10--gen3_box-1.27.10.zip",
+      "download": "https://github.com/MadeinTaly/gen1recomp-gen3-boxes/releases/download/v1.28.0/gen3_box-1.28.0.zip",
+      "size": 2875026,
+      "mirrorName": "mod--MadeinTaly-gen3_box-1.28.0--gen3_box-1.28.0.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MadeinTaly-gen3_box-1.28.0--gen3_box-1.28.0.zip",
       "kind": "mod",
       "available": true,
       "catalogSource": "gen1"
@@ -4970,7 +4997,7 @@
       "title": "Gen 3 Dex",
       "author": "MadeinTaly",
       "summary": "The Pokedex as a grid of pictures instead of a list of names, with owned species in their own colours. Covers Johto on Gold, where the big grid works too.",
-      "version": "0.23.1",
+      "version": "0.24.0",
       "categories": [
         "UI",
         "ART"
@@ -5009,10 +5036,10 @@
       ],
       "repo": "https://github.com/MadeinTaly/gen1recomp-gen3-dex",
       "releasePage": "https://github.com/MadeinTaly/gen1recomp-gen3-dex",
-      "download": "https://github.com/MadeinTaly/gen1recomp-gen3-dex/releases/download/v0.23.1/gen3_dex-0.23.1.zip",
-      "size": 355541,
-      "mirrorName": "mod--MadeinTaly-gen3_dex-0.23.1--gen3_dex-0.23.1.zip",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MadeinTaly-gen3_dex-0.23.1--gen3_dex-0.23.1.zip",
+      "download": "https://github.com/MadeinTaly/gen1recomp-gen3-dex/releases/download/v0.24.0/gen3_dex-0.24.0.zip",
+      "size": 350743,
+      "mirrorName": "mod--MadeinTaly-gen3_dex-0.24.0--gen3_dex-0.24.0.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MadeinTaly-gen3_dex-0.24.0--gen3_dex-0.24.0.zip",
       "kind": "mod",
       "available": true,
       "catalogSource": "gen1"
@@ -5106,7 +5133,7 @@
       "title": "Gen151",
       "author": "Wild",
       "summary": "Every one of the 151 obtainable renewably in one save, on one version, without trading, while every vanilla encounter keeps its exact vanilla behaviour.",
-      "version": "1.8.0",
+      "version": "1.8.1",
       "categories": [
         "CONTENT",
         "GAMEPLAY"
@@ -5138,10 +5165,10 @@
       ],
       "repo": "https://github.com/wild1walker/Gen151",
       "releasePage": "https://github.com/wild1walker/Gen151",
-      "download": "https://github.com/wild1walker/Gen151/releases/download/v1.8.0/gen151-1.8.0.zip",
-      "size": 133020,
-      "mirrorName": "mod--Wild-gen151-1.8.0--gen151-1.8.0.zip",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wild-gen151-1.8.0--gen151-1.8.0.zip",
+      "download": "https://github.com/wild1walker/Gen151/releases/download/v1.8.1/gen151-1.8.1.zip",
+      "size": 133307,
+      "mirrorName": "mod--Wild-gen151-1.8.1--gen151-1.8.1.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wild-gen151-1.8.1--gen151-1.8.1.zip",
       "kind": "mod",
       "available": true,
       "catalogSource": "gen1"
@@ -5151,7 +5178,7 @@
       "title": "Gen1Arena",
       "author": "Wild",
       "summary": "2D backdrops behind battles, picked by map, tileset and how the encounter started.",
-      "version": "0.38.0",
+      "version": "0.38.1",
       "categories": [
         "ART",
         "CONTENT"
@@ -5181,10 +5208,10 @@
       ],
       "repo": "https://github.com/wild1walker/Gen1Arena",
       "releasePage": "https://github.com/wild1walker/Gen1Arena",
-      "download": "https://github.com/wild1walker/Gen1Arena/releases/download/v0.38.0/gen1arena-0.38.0.zip",
-      "size": 1277178,
-      "mirrorName": "mod--Wild-gen1arena-0.38.0--gen1arena-0.38.0.zip",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wild-gen1arena-0.38.0--gen1arena-0.38.0.zip",
+      "download": "https://github.com/wild1walker/Gen1Arena/releases/download/v0.38.1/gen1arena-0.38.1.zip",
+      "size": 1277908,
+      "mirrorName": "mod--Wild-gen1arena-0.38.1--gen1arena-0.38.1.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wild-gen1arena-0.38.1--gen1arena-0.38.1.zip",
       "kind": "mod",
       "available": true,
       "catalogSource": "gen1"
@@ -6015,7 +6042,7 @@
       "title": "Gen1WildQOL",
       "author": "Wild",
       "summary": "The quality-of-life half of the suite in one mod: sprinting, autosave, auto continue, sound, followers, all 151, EXP share, the move reminder and the mod manager.",
-      "version": "1.35.0",
+      "version": "1.35.1",
       "categories": [
         "QOL",
         "GAMEPLAY",
@@ -6049,10 +6076,10 @@
       ],
       "repo": "https://github.com/wild1walker/Gen1WildQOL",
       "releasePage": "https://github.com/wild1walker/Gen1WildQOL",
-      "download": "https://github.com/wild1walker/Gen1WildQOL/releases/download/v1.35.0/gen1_wild_qol-1.35.0.zip",
-      "size": 912529,
-      "mirrorName": "mod--Wild-gen1_wild_qol-1.35.0--gen1_wild_qol-1.35.0.zip",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wild-gen1_wild_qol-1.35.0--gen1_wild_qol-1.35.0.zip",
+      "download": "https://github.com/wild1walker/Gen1WildQOL/releases/download/v1.35.1/gen1_wild_qol-1.35.1.zip",
+      "size": 912776,
+      "mirrorName": "mod--Wild-gen1_wild_qol-1.35.1--gen1_wild_qol-1.35.1.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wild-gen1_wild_qol-1.35.1--gen1_wild_qol-1.35.1.zip",
       "kind": "mod",
       "available": true,
       "catalogSource": "gen1"
@@ -6062,7 +6089,7 @@
       "title": "Gen1WildUI",
       "author": "Wild",
       "summary": "The visual half of the suite in one mod: battle backdrops and intro, the battle menus, the Pokédex, the box, the party menu, the bag, item icons and descriptions, the lift panel.",
-      "version": "1.44.0",
+      "version": "1.44.1",
       "categories": [
         "UI",
         "ART"
@@ -6095,10 +6122,10 @@
       ],
       "repo": "https://github.com/wild1walker/Gen1WildUI",
       "releasePage": "https://github.com/wild1walker/Gen1WildUI",
-      "download": "https://github.com/wild1walker/Gen1WildUI/releases/download/v1.44.0/gen1_wild_ui-1.44.0.zip",
-      "size": 2000134,
-      "mirrorName": "mod--Wild-gen1_wild_ui-1.44.0--gen1_wild_ui-1.44.0.zip",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wild-gen1_wild_ui-1.44.0--gen1_wild_ui-1.44.0.zip",
+      "download": "https://github.com/wild1walker/Gen1WildUI/releases/download/v1.44.1/gen1_wild_ui-1.44.1.zip",
+      "size": 2001073,
+      "mirrorName": "mod--Wild-gen1_wild_ui-1.44.1--gen1_wild_ui-1.44.1.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wild-gen1_wild_ui-1.44.1--gen1_wild_ui-1.44.1.zip",
       "kind": "mod",
       "available": true,
       "catalogSource": "gen1"
@@ -6517,7 +6544,7 @@
       "title": "Groovy Palette & Frames",
       "author": "MadeinTaly",
       "summary": "Thirty extra colour palettes and nine text-box frames, with a live preview. Both halves work on Gold.",
-      "version": "0.7.0",
+      "version": "0.8.0",
       "categories": [
         "ART",
         "UI"
@@ -6557,10 +6584,10 @@
       ],
       "repo": "https://github.com/MadeinTaly/gen1recomp-groovy-palette-frames",
       "releasePage": "https://github.com/MadeinTaly/gen1recomp-groovy-palette-frames",
-      "download": "https://github.com/MadeinTaly/gen1recomp-groovy-palette-frames/releases/download/v0.7.0/groovy_palette-0.7.0.zip",
-      "size": 34674,
-      "mirrorName": "mod--MadeinTaly-groovy_palette-0.7.0--groovy_palette-0.7.0.zip",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MadeinTaly-groovy_palette-0.7.0--groovy_palette-0.7.0.zip",
+      "download": "https://github.com/MadeinTaly/gen1recomp-groovy-palette-frames/releases/download/v0.8.0/groovy_palette-0.8.0.zip",
+      "size": 41580,
+      "mirrorName": "mod--MadeinTaly-groovy_palette-0.8.0--groovy_palette-0.8.0.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MadeinTaly-groovy_palette-0.8.0--groovy_palette-0.8.0.zip",
       "kind": "mod",
       "available": true,
       "catalogSource": "gen1"
@@ -7443,7 +7470,7 @@
       "title": "Kanto Gear",
       "author": "AverageConsumer",
       "summary": "Pokégear and C-Gear companion for Pokémon Gen 1–3: live maps, touch battle controls, Pokédex, progress and notes. Use one screen, two displays or a local phone browser.",
-      "version": "4.6.5",
+      "version": "5.0.0",
       "categories": [
         "UI",
         "QOL"
@@ -7486,10 +7513,10 @@
       ],
       "repo": "https://github.com/AverageConsumer/kanto-gear",
       "releasePage": "https://github.com/AverageConsumer/kanto-gear",
-      "download": "https://github.com/AverageConsumer/kanto-gear/releases/download/v4.6.5/kanto_gear-4.6.5.zip",
-      "size": 2718972,
-      "mirrorName": "mod--AverageConsumer-kanto_gear-4.6.5--kanto_gear-4.6.5.zip",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--AverageConsumer-kanto_gear-4.6.5--kanto_gear-4.6.5.zip",
+      "download": "https://github.com/AverageConsumer/kanto-gear/releases/download/v5.0.0/kanto_gear-5.0.0.zip",
+      "size": 2804800,
+      "mirrorName": "mod--AverageConsumer-kanto_gear-5.0.0--kanto_gear-5.0.0.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--AverageConsumer-kanto_gear-5.0.0--kanto_gear-5.0.0.zip",
       "kind": "mod",
       "available": true,
       "catalogSource": "gen1"
@@ -8307,7 +8334,7 @@
       "title": "Modern Johto",
       "author": "MadeinTaly",
       "summary": "The Gen 4 physical/special split for Pokemon Gold, decided per move instead of per type, plus an AI that reads type effectiveness where Gold left trainers type-blind.",
-      "version": "0.2.1",
+      "version": "0.3.0",
       "categories": [
         "GAMEPLAY",
         "BALANCE"
@@ -8345,10 +8372,10 @@
       ],
       "repo": "https://github.com/MadeinTaly/gen1recomp-modern-johto",
       "releasePage": "https://github.com/MadeinTaly/gen1recomp-modern-johto",
-      "download": "https://github.com/MadeinTaly/gen1recomp-modern-johto/releases/download/v0.2.1/modern_johto-0.2.1.zip",
-      "size": 18190,
-      "mirrorName": "mod--MadeinTaly-modern_johto-0.2.1--modern_johto-0.2.1.zip",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MadeinTaly-modern_johto-0.2.1--modern_johto-0.2.1.zip",
+      "download": "https://github.com/MadeinTaly/gen1recomp-modern-johto/releases/download/v0.3.0/modern_johto-0.3.0.zip",
+      "size": 15926,
+      "mirrorName": "mod--MadeinTaly-modern_johto-0.3.0--modern_johto-0.3.0.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MadeinTaly-modern_johto-0.3.0--modern_johto-0.3.0.zip",
       "kind": "mod",
       "available": true,
       "catalogSource": "gen1"
@@ -8358,7 +8385,7 @@
       "title": "Modern Kanto",
       "author": "MadeinTaly",
       "summary": "Four fixes Gen 1 never got: the move split, the corrected type rows, an AI that multiplies, and an encounter atlas.",
-      "version": "0.3.2",
+      "version": "0.4.0",
       "categories": [
         "GAMEPLAY",
         "BALANCE",
@@ -8396,10 +8423,10 @@
       ],
       "repo": "https://github.com/MadeinTaly/gen1recomp-modern-kanto",
       "releasePage": "https://github.com/MadeinTaly/gen1recomp-modern-kanto",
-      "download": "https://github.com/MadeinTaly/gen1recomp-modern-kanto/releases/download/v0.3.2/modern_kanto-0.3.2.zip",
-      "size": 17520,
-      "mirrorName": "mod--MadeinTaly-modern_kanto-0.3.2--modern_kanto-0.3.2.zip",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MadeinTaly-modern_kanto-0.3.2--modern_kanto-0.3.2.zip",
+      "download": "https://github.com/MadeinTaly/gen1recomp-modern-kanto/releases/download/v0.4.0/modern_kanto-0.4.0.zip",
+      "size": 18943,
+      "mirrorName": "mod--MadeinTaly-modern_kanto-0.4.0--modern_kanto-0.4.0.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MadeinTaly-modern_kanto-0.4.0--modern_kanto-0.4.0.zip",
       "kind": "mod",
       "available": true,
       "catalogSource": "gen1"
@@ -9676,6 +9703,48 @@
       "mirror": null,
       "kind": "mod",
       "available": false,
+      "catalogSource": "gen1"
+    },
+    {
+      "id": "Nexhas28@papermon",
+      "title": "Papermon",
+      "author": "Nexhas28",
+      "summary": "HD-2D field renderer for FireRed: 3D towns, interiors, water, shadows and depth of field. Includes a small Crystal preview.",
+      "version": "1.12.4",
+      "categories": [
+        "ART"
+      ],
+      "tags": [
+        "hd-2d",
+        "3d",
+        "overworld",
+        "graphics",
+        "hgss",
+        "firered"
+      ],
+      "api": 2,
+      "profile": "content",
+      "permissions": [
+        "engine_internals"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "license": "GPL-3.0",
+      "games": [
+        "firered",
+        "crystal"
+      ],
+      "apps": [
+        "gen1recomp"
+      ],
+      "repo": "https://github.com/Nexhas28/papermon",
+      "releasePage": "https://github.com/Nexhas28/papermon",
+      "download": "https://github.com/Nexhas28/papermon/releases/download/v1.12.4/papermon-1.12.4.zip",
+      "size": 674005,
+      "mirrorName": "mod--Nexhas28-papermon-1.12.4--papermon-1.12.4.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Nexhas28-papermon-1.12.4--papermon-1.12.4.zip",
+      "kind": "mod",
+      "available": true,
       "catalogSource": "gen1"
     },
     {
@@ -11327,7 +11396,7 @@
       "title": "RBY MMO",
       "author": "alamops",
       "summary": "Play Kanto with friends: shared overworld presence, nameplates and chat, parties of two, co-op 2-on-2 battles, ranked PVP, and trade or battle requests from anywhere.",
-      "version": "1.5.10",
+      "version": "1.5.12",
       "categories": [
         "GAMEPLAY"
       ],
@@ -11369,10 +11438,10 @@
       ],
       "repo": "https://github.com/alamops/RBYMMOMod",
       "releasePage": "https://github.com/alamops/RBYMMOMod",
-      "download": "https://github.com/alamops/RBYMMOMod/releases/download/v1.5.10/rby_mmo-1.5.10.zip",
-      "size": 3834971,
-      "mirrorName": "mod--alamops-rby_mmo-1.5.10--rby_mmo-1.5.10.zip",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--alamops-rby_mmo-1.5.10--rby_mmo-1.5.10.zip",
+      "download": "https://github.com/alamops/RBYMMOMod/releases/download/v1.5.12/rby_mmo-1.5.12.zip",
+      "size": 3890826,
+      "mirrorName": "mod--alamops-rby_mmo-1.5.12--rby_mmo-1.5.12.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--alamops-rby_mmo-1.5.12--rby_mmo-1.5.12.zip",
       "kind": "mod",
       "available": true,
       "catalogSource": "gen1"
@@ -12015,7 +12084,7 @@
       "title": "Running Shoes",
       "author": "MadeinTaly",
       "summary": "Hold B to walk faster, at a speed you pick, with an optional trail and grass that really gets cut. Everything works on Gold.",
-      "version": "1.11.2",
+      "version": "1.12.0",
       "categories": [
         "QOL",
         "GAMEPLAY"
@@ -12051,10 +12120,10 @@
       ],
       "repo": "https://github.com/MadeinTaly/gen1recomp-running-shoes",
       "releasePage": "https://github.com/MadeinTaly/gen1recomp-running-shoes",
-      "download": "https://github.com/MadeinTaly/gen1recomp-running-shoes/releases/download/v1.11.2/running_shoes-1.11.2.zip",
-      "size": 69199,
-      "mirrorName": "mod--MadeinTaly-running_shoes-1.11.2--running_shoes-1.11.2.zip",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MadeinTaly-running_shoes-1.11.2--running_shoes-1.11.2.zip",
+      "download": "https://github.com/MadeinTaly/gen1recomp-running-shoes/releases/download/v1.12.0/running_shoes-1.12.0.zip",
+      "size": 73650,
+      "mirrorName": "mod--MadeinTaly-running_shoes-1.12.0--running_shoes-1.12.0.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--MadeinTaly-running_shoes-1.12.0--running_shoes-1.12.0.zip",
       "kind": "mod",
       "available": true,
       "catalogSource": "gen1"
@@ -14790,7 +14859,7 @@
       "title": "Vivid Worlds",
       "author": "Wooble",
       "summary": "Visible, reactive wild Pokémon that live like their kind, plus a partner that follows, forages and battles. For Ruby, Sapphire, Emerald, FireRed and LeafGreen (formerly Wilds of Hoenn).",
-      "version": "2.4.0",
+      "version": "2.4.4",
       "categories": [
         "GAMEPLAY",
         "CONTENT",
@@ -14832,10 +14901,10 @@
       ],
       "repo": "https://github.com/poooooby/wilds-of-hoenn",
       "releasePage": "https://github.com/poooooby/wilds-of-hoenn",
-      "download": "https://github.com/poooooby/wilds-of-hoenn/releases/download/v2.4.0/vivid-worlds-v2.4.0.zip",
-      "size": 28959028,
-      "mirrorName": "mod--Wooble-wilds_of_hoenn-2.4.0--vivid-worlds-v2.4.0.zip",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-wilds_of_hoenn-2.4.0--vivid-worlds-v2.4.0.zip",
+      "download": "https://github.com/poooooby/wilds-of-hoenn/releases/download/v2.4.4/vivid-worlds-v2.4.4.zip",
+      "size": 28971733,
+      "mirrorName": "mod--Wooble-wilds_of_hoenn-2.4.4--vivid-worlds-v2.4.4.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-wilds_of_hoenn-2.4.4--vivid-worlds-v2.4.4.zip",
       "kind": "mod",
       "available": true,
       "catalogSource": "gen1"
@@ -15270,7 +15339,7 @@
       "title": "Wild Green",
       "author": "Wild",
       "summary": "The definitive way to play Red: every quality-of-life and visual upgrade in the Gen1Wild suite that still feels like Red, and all 151 catchable in one save, on one version, without trading.",
-      "version": "1.78.0",
+      "version": "1.79.0",
       "categories": [],
       "tags": [
         "cart",
@@ -15306,10 +15375,10 @@
       ],
       "repo": "https://github.com/wild1walker/Gen1WildGreen",
       "releasePage": "https://github.com/wild1walker/Gen1WildGreen",
-      "download": "https://github.com/wild1walker/Gen1WildGreen/releases/download/v1.78.0/wild_green-1.78.0.g1rcart",
+      "download": "https://github.com/wild1walker/Gen1WildGreen/releases/download/v1.79.0/wild_green-1.79.0.g1rcart",
       "size": 143983,
-      "mirrorName": "mod--Wild-wild_green-1.78.0--wild_green-1.78.0.g1rcart",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wild-wild_green-1.78.0--wild_green-1.78.0.g1rcart",
+      "mirrorName": "mod--Wild-wild_green-1.79.0--wild_green-1.79.0.g1rcart",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wild-wild_green-1.79.0--wild_green-1.79.0.g1rcart",
       "kind": "cart",
       "available": true,
       "catalogSource": "gen1"
@@ -15472,7 +15541,7 @@
       "title": "WoobleDex",
       "author": "Wooble",
       "summary": "Data Only: All 1025 Pokémon in FireRed, LeafGreen, Ruby, Sapphire and Emerald. Catch, train, evolve and battle with every species from Turtwig to Pecharunt.",
-      "version": "1.26.1",
+      "version": "1.27.2",
       "categories": [
         "CONTENT"
       ],
@@ -15505,10 +15574,10 @@
       ],
       "repo": "https://github.com/poooooby/national_dex_gen3",
       "releasePage": "https://github.com/poooooby/national_dex_gen3",
-      "download": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.26.1/national_dex_gen3-1.26.1.zip",
-      "size": 22600496,
-      "mirrorName": "mod--Wooble-national_dex_gen3-1.26.1--national_dex_gen3-1.26.1.zip",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-national_dex_gen3-1.26.1--national_dex_gen3-1.26.1.zip",
+      "download": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.27.2/national_dex_gen3-1.27.2.zip",
+      "size": 22652779,
+      "mirrorName": "mod--Wooble-national_dex_gen3-1.27.2--national_dex_gen3-1.27.2.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-national_dex_gen3-1.27.2--national_dex_gen3-1.27.2.zip",
       "kind": "mod",
       "available": true,
       "catalogSource": "gen1"
@@ -15518,7 +15587,7 @@
       "title": "WoobleSpritePack",
       "author": "Wooble",
       "summary": "Animated, true-color battle, Pokedex and summary pics for every National Dex species (#1-1025) and party icons for #387-1025 on FireRed, LeafGreen, Ruby, Sapphire and Emerald. Drawn from packed atlase",
-      "version": "1.13.0",
+      "version": "1.13.1",
       "categories": [
         "OTHER"
       ],
@@ -15553,10 +15622,10 @@
       ],
       "repo": "https://github.com/poooooby/g9-battle-sprites-gen3",
       "releasePage": "https://github.com/poooooby/g9-battle-sprites-gen3",
-      "download": "https://github.com/poooooby/g9-battle-sprites-gen3/releases/download/v1.13.0/g9-battle-sprites-gen3-1.13.0.zip",
-      "size": 65746562,
-      "mirrorName": "mod--Wooble-g9-battle-sprites-gen3-1.13.0--g9-battle-sprites-gen3-1.13.0.zip",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-g9-battle-sprites-gen3-1.13.0--g9-battle-sprites-gen3-1.13.0.zip",
+      "download": "https://github.com/poooooby/g9-battle-sprites-gen3/releases/download/v1.13.1/g9-battle-sprites-gen3-1.13.1.zip",
+      "size": 65746777,
+      "mirrorName": "mod--Wooble-g9-battle-sprites-gen3-1.13.1--g9-battle-sprites-gen3-1.13.1.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-g9-battle-sprites-gen3-1.13.1--g9-battle-sprites-gen3-1.13.1.zip",
       "kind": "mod",
       "available": true,
       "catalogSource": "gen1"
@@ -15566,7 +15635,7 @@
       "title": "WoobOS",
       "author": "Wooble",
       "summary": "Every PC in a Pokémon Center, and the one in your bedroom, opens a desktop in a sleek monitor instead of a text menu.",
-      "version": "1.1.2",
+      "version": "1.3.0",
       "categories": [
         "UI"
       ],
@@ -15601,10 +15670,10 @@
       ],
       "repo": "https://github.com/poooooby/woob_os",
       "releasePage": "https://github.com/poooooby/woob_os",
-      "download": "https://github.com/poooooby/woob_os/releases/download/v1.1.2/woob_os-1.1.2.zip",
-      "size": 5455933,
-      "mirrorName": "mod--Wooble-woob_os-1.1.2--woob_os-1.1.2.zip",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-woob_os-1.1.2--woob_os-1.1.2.zip",
+      "download": "https://github.com/poooooby/woob_os/releases/download/v1.3.0/woob_os-1.3.0.zip",
+      "size": 4977676,
+      "mirrorName": "mod--Wooble-woob_os-1.3.0--woob_os-1.3.0.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-woob_os-1.3.0--woob_os-1.3.0.zip",
       "kind": "mod",
       "available": true,
       "catalogSource": "gen1"

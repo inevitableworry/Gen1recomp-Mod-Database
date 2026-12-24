@@ -1,3 +1,3 @@
 # Pokemon FireRed
 
-211 indexed mods. See `mods.json` for versions, compatibility, provenance, and downloads.
+212 indexed mods. See `mods.json` for versions, compatibility, provenance, and downloads.

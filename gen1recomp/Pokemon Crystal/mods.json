@@ -6697,7 +6697,7 @@
     "title": "Papermon",
     "author": "Nexhas28",
     "summary": "HD-2D field renderer for FireRed: 3D towns, interiors, water, shadows and depth of field. Includes a small Crystal preview.",
-    "version": "1.12.4",
+    "version": "1.12.6",
     "categories": [
       "ART"
     ],
@@ -6726,10 +6726,10 @@
     ],
     "repo": "https://github.com/Nexhas28/papermon",
     "releasePage": "https://github.com/Nexhas28/papermon",
-    "download": "https://github.com/Nexhas28/papermon/releases/download/v1.12.4/papermon-1.12.4.zip",
-    "size": 674005,
-    "mirrorName": "mod--Nexhas28-papermon-1.12.4--papermon-1.12.4.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Nexhas28-papermon-1.12.4--papermon-1.12.4.zip",
+    "download": "https://github.com/Nexhas28/papermon/releases/download/v1.12.6/papermon-1.12.6.zip",
+    "size": 677823,
+    "mirrorName": "mod--Nexhas28-papermon-1.12.6--papermon-1.12.6.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Nexhas28-papermon-1.12.6--papermon-1.12.6.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"
@@ -11139,7 +11139,7 @@
     "title": "Wild Crystal",
     "author": "Wild",
     "summary": "Johto with everything the Gen1Wild suite learned on Kanto: both halves pinned whole, all 251 in one save without trading, and Time Capsule trading with Wild Green.",
-    "version": "1.26.0",
+    "version": "1.27.0",
     "categories": [],
     "tags": [
       "cart",
@@ -11175,10 +11175,10 @@
     ],
     "repo": "https://github.com/wild1walker/Gen1WildCrystal",
     "releasePage": "https://github.com/wild1walker/Gen1WildCrystal",
-    "download": "https://github.com/wild1walker/Gen1WildCrystal/releases/download/v1.26.0/wild_crystal-1.26.0.g1rcart",
+    "download": "https://github.com/wild1walker/Gen1WildCrystal/releases/download/v1.27.0/wild_crystal-1.27.0.g1rcart",
     "size": 180920,
-    "mirrorName": "mod--Wild-wild_crystal-1.26.0--wild_crystal-1.26.0.g1rcart",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wild-wild_crystal-1.26.0--wild_crystal-1.26.0.g1rcart",
+    "mirrorName": "mod--Wild-wild_crystal-1.27.0--wild_crystal-1.27.0.g1rcart",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wild-wild_crystal-1.27.0--wild_crystal-1.27.0.g1rcart",
     "kind": "cart",
     "available": true,
     "catalogSource": "gen1"
@@ -11436,7 +11436,7 @@
     "title": "WoobleSpritePack",
     "author": "Wooble",
     "summary": "Animated, true-color battle, Pokedex and summary pics for every National Dex species (#1-1025) and party icons for #387-1025 on FireRed, LeafGreen, Ruby, Sapphire and Emerald. Drawn from packed atlase",
-    "version": "1.13.1",
+    "version": "1.13.2",
     "categories": [
       "OTHER"
     ],
@@ -11471,10 +11471,10 @@
     ],
     "repo": "https://github.com/poooooby/g9-battle-sprites-gen3",
     "releasePage": "https://github.com/poooooby/g9-battle-sprites-gen3",
-    "download": "https://github.com/poooooby/g9-battle-sprites-gen3/releases/download/v1.13.1/g9-battle-sprites-gen3-1.13.1.zip",
-    "size": 65746777,
-    "mirrorName": "mod--Wooble-g9-battle-sprites-gen3-1.13.1--g9-battle-sprites-gen3-1.13.1.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-g9-battle-sprites-gen3-1.13.1--g9-battle-sprites-gen3-1.13.1.zip",
+    "download": "https://github.com/poooooby/g9-battle-sprites-gen3/releases/download/v1.13.2/g9-battle-sprites-gen3-1.13.2.zip",
+    "size": 65746853,
+    "mirrorName": "mod--Wooble-g9-battle-sprites-gen3-1.13.2--g9-battle-sprites-gen3-1.13.2.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-g9-battle-sprites-gen3-1.13.2--g9-battle-sprites-gen3-1.13.2.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"

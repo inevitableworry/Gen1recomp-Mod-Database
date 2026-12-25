@@ -4093,7 +4093,7 @@
     "title": "Gen1BillsBox",
     "author": "Wild",
     "summary": "Bill's PC replaced by the box it was always standing in for: the party down the left, twenty visible slots on the right, and a cursor that picks a POKeMON up and puts it down.",
-    "version": "1.14.0",
+    "version": "1.14.1",
     "categories": [
       "UI",
       "QOL"
@@ -4126,10 +4126,10 @@
     ],
     "repo": "https://github.com/wild1walker/Gen1BillsBox",
     "releasePage": "https://github.com/wild1walker/Gen1BillsBox",
-    "download": "https://github.com/wild1walker/Gen1BillsBox/releases/download/v1.14.0/Gen1BillsBox-1.14.0.zip",
-    "size": 212767,
-    "mirrorName": "mod--Wild-Gen1BillsBox-1.14.0--Gen1BillsBox-1.14.0.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wild-Gen1BillsBox-1.14.0--Gen1BillsBox-1.14.0.zip",
+    "download": "https://github.com/wild1walker/Gen1BillsBox/releases/download/v1.14.1/Gen1BillsBox-1.14.1.zip",
+    "size": 215491,
+    "mirrorName": "mod--Wild-Gen1BillsBox-1.14.1--Gen1BillsBox-1.14.1.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wild-Gen1BillsBox-1.14.1--Gen1BillsBox-1.14.1.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"
@@ -4341,7 +4341,7 @@
     "title": "Gen1ModernBag",
     "author": "Wild",
     "summary": "Seven inventory pockets with an icon on every row, auto-sorting, Favorites, pinned items, quick search, TM/HM tools and no capacity limit. Derived from FAFF0x's Modern Bag.",
-    "version": "1.14.0",
+    "version": "1.14.1",
     "categories": [
       "UI",
       "QOL"
@@ -4375,10 +4375,10 @@
     ],
     "repo": "https://github.com/wild1walker/Gen1ModernBag",
     "releasePage": "https://github.com/wild1walker/Gen1ModernBag",
-    "download": "https://github.com/wild1walker/Gen1ModernBag/releases/download/v1.14.0/gen1_modern_bag_v1.14.0.zip",
-    "size": 148241,
-    "mirrorName": "mod--Wild-gen1_modern_bag-1.14.0--gen1_modern_bag_v1.14.0.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wild-gen1_modern_bag-1.14.0--gen1_modern_bag_v1.14.0.zip",
+    "download": "https://github.com/wild1walker/Gen1ModernBag/releases/download/v1.14.1/gen1_modern_bag_v1.14.1.zip",
+    "size": 150036,
+    "mirrorName": "mod--Wild-gen1_modern_bag-1.14.1--gen1_modern_bag_v1.14.1.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wild-gen1_modern_bag-1.14.1--gen1_modern_bag_v1.14.1.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"
@@ -4486,7 +4486,7 @@
     "title": "Gen1Party",
     "author": "Wild",
     "summary": "The party menu with every POKéMON in its own species colours instead of all six sharing one, and nothing left running off the right edge of the screen.",
-    "version": "1.9.1",
+    "version": "1.9.2",
     "categories": [
       "UI",
       "QOL"
@@ -4519,10 +4519,10 @@
     ],
     "repo": "https://github.com/wild1walker/Gen1Party",
     "releasePage": "https://github.com/wild1walker/Gen1Party",
-    "download": "https://github.com/wild1walker/Gen1Party/releases/download/v1.9.1/Gen1Party-1.9.1.zip",
-    "size": 74678,
-    "mirrorName": "mod--Wild-Gen1Party-1.9.1--Gen1Party-1.9.1.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wild-Gen1Party-1.9.1--Gen1Party-1.9.1.zip",
+    "download": "https://github.com/wild1walker/Gen1Party/releases/download/v1.9.2/Gen1Party-1.9.2.zip",
+    "size": 76457,
+    "mirrorName": "mod--Wild-Gen1Party-1.9.2--Gen1Party-1.9.2.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wild-Gen1Party-1.9.2--Gen1Party-1.9.2.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"
@@ -4726,7 +4726,7 @@
     "title": "Gen1WildQOL",
     "author": "Wild",
     "summary": "The quality-of-life half of the suite in one mod: sprinting, autosave, auto continue, sound, followers, all 151, EXP share, the move reminder and the mod manager.",
-    "version": "1.35.1",
+    "version": "1.35.2",
     "categories": [
       "QOL",
       "GAMEPLAY",
@@ -4760,10 +4760,10 @@
     ],
     "repo": "https://github.com/wild1walker/Gen1WildQOL",
     "releasePage": "https://github.com/wild1walker/Gen1WildQOL",
-    "download": "https://github.com/wild1walker/Gen1WildQOL/releases/download/v1.35.1/gen1_wild_qol-1.35.1.zip",
-    "size": 912776,
-    "mirrorName": "mod--Wild-gen1_wild_qol-1.35.1--gen1_wild_qol-1.35.1.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wild-gen1_wild_qol-1.35.1--gen1_wild_qol-1.35.1.zip",
+    "download": "https://github.com/wild1walker/Gen1WildQOL/releases/download/v1.35.2/gen1_wild_qol-1.35.2.zip",
+    "size": 913227,
+    "mirrorName": "mod--Wild-gen1_wild_qol-1.35.2--gen1_wild_qol-1.35.2.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wild-gen1_wild_qol-1.35.2--gen1_wild_qol-1.35.2.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"
@@ -4773,7 +4773,7 @@
     "title": "Gen1WildUI",
     "author": "Wild",
     "summary": "The visual half of the suite in one mod: battle backdrops and intro, the battle menus, the Pokédex, the box, the party menu, the bag, item icons and descriptions, the lift panel.",
-    "version": "1.44.1",
+    "version": "1.44.2",
     "categories": [
       "UI",
       "ART"
@@ -4806,10 +4806,10 @@
     ],
     "repo": "https://github.com/wild1walker/Gen1WildUI",
     "releasePage": "https://github.com/wild1walker/Gen1WildUI",
-    "download": "https://github.com/wild1walker/Gen1WildUI/releases/download/v1.44.1/gen1_wild_ui-1.44.1.zip",
-    "size": 2001073,
-    "mirrorName": "mod--Wild-gen1_wild_ui-1.44.1--gen1_wild_ui-1.44.1.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wild-gen1_wild_ui-1.44.1--gen1_wild_ui-1.44.1.zip",
+    "download": "https://github.com/wild1walker/Gen1WildUI/releases/download/v1.44.2/gen1_wild_ui-1.44.2.zip",
+    "size": 2002084,
+    "mirrorName": "mod--Wild-gen1_wild_ui-1.44.2--gen1_wild_ui-1.44.2.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wild-gen1_wild_ui-1.44.2--gen1_wild_ui-1.44.2.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"
@@ -12084,7 +12084,7 @@
     "title": "Wild Crystal",
     "author": "Wild",
     "summary": "Johto with everything the Gen1Wild suite learned on Kanto: both halves pinned whole, all 251 in one save without trading, and Time Capsule trading with Wild Green.",
-    "version": "1.26.0",
+    "version": "1.27.0",
     "categories": [],
     "tags": [
       "cart",
@@ -12120,10 +12120,10 @@
     ],
     "repo": "https://github.com/wild1walker/Gen1WildCrystal",
     "releasePage": "https://github.com/wild1walker/Gen1WildCrystal",
-    "download": "https://github.com/wild1walker/Gen1WildCrystal/releases/download/v1.26.0/wild_crystal-1.26.0.g1rcart",
+    "download": "https://github.com/wild1walker/Gen1WildCrystal/releases/download/v1.27.0/wild_crystal-1.27.0.g1rcart",
     "size": 180920,
-    "mirrorName": "mod--Wild-wild_crystal-1.26.0--wild_crystal-1.26.0.g1rcart",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wild-wild_crystal-1.26.0--wild_crystal-1.26.0.g1rcart",
+    "mirrorName": "mod--Wild-wild_crystal-1.27.0--wild_crystal-1.27.0.g1rcart",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wild-wild_crystal-1.27.0--wild_crystal-1.27.0.g1rcart",
     "kind": "cart",
     "available": true,
     "catalogSource": "gen1"
@@ -12381,7 +12381,7 @@
     "title": "WoobleSpritePack",
     "author": "Wooble",
     "summary": "Animated, true-color battle, Pokedex and summary pics for every National Dex species (#1-1025) and party icons for #387-1025 on FireRed, LeafGreen, Ruby, Sapphire and Emerald. Drawn from packed atlase",
-    "version": "1.13.1",
+    "version": "1.13.2",
     "categories": [
       "OTHER"
     ],
@@ -12416,10 +12416,10 @@
     ],
     "repo": "https://github.com/poooooby/g9-battle-sprites-gen3",
     "releasePage": "https://github.com/poooooby/g9-battle-sprites-gen3",
-    "download": "https://github.com/poooooby/g9-battle-sprites-gen3/releases/download/v1.13.1/g9-battle-sprites-gen3-1.13.1.zip",
-    "size": 65746777,
-    "mirrorName": "mod--Wooble-g9-battle-sprites-gen3-1.13.1--g9-battle-sprites-gen3-1.13.1.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-g9-battle-sprites-gen3-1.13.1--g9-battle-sprites-gen3-1.13.1.zip",
+    "download": "https://github.com/poooooby/g9-battle-sprites-gen3/releases/download/v1.13.2/g9-battle-sprites-gen3-1.13.2.zip",
+    "size": 65746853,
+    "mirrorName": "mod--Wooble-g9-battle-sprites-gen3-1.13.2--g9-battle-sprites-gen3-1.13.2.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-g9-battle-sprites-gen3-1.13.2--g9-battle-sprites-gen3-1.13.2.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"

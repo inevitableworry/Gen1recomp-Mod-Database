@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-25T12:24:15.163Z",
+  "generatedAt": "2026-12-26T11:47:31.514Z",
   "sources": [
     {
       "id": "gen1",
       "url": "https://raw.githubusercontent.com/bryanthaboi/gen1recomp-mod-index/main/site/data/index.json",
-      "generatedAt": "2026-12-25T05:11:12.930Z"
+      "generatedAt": "2026-12-26T05:09:17.873Z"
     },
     {
       "id": "gen2",
       "url": "https://raw.githubusercontent.com/DuskPromised/gen2recomp-mod-index/main/site/data/index.json",
-      "generatedAt": "2026-12-24T17:14:13.639717+00:00"
+      "generatedAt": "2026-12-25T17:13:29.163645+00:00"
     }
   ],
   "games": [
@@ -583,27 +583,27 @@
       "repo": "sofianeelhor/PKForge",
       "folder": "PKForge",
       "games": [],
-      "version": "v3.2.4",
-      "releaseName": "PKForge 3.2.4",
-      "publishedAt": "2026-12-07T15:23:21Z",
-      "releasePage": "https://github.com/sofianeelhor/PKForge/releases/tag/v3.2.4",
+      "version": "v3.3.1",
+      "releaseName": "PKForge 3.3.1",
+      "publishedAt": "2026-12-26T09:58:32Z",
+      "releasePage": "https://github.com/sofianeelhor/PKForge/releases/tag/v3.3.1",
       "assets": [
         {
-          "name": "PKForge-v3.2.4.apk",
-          "size": 86377573,
+          "name": "PKForge-v3.3.1.apk",
+          "size": 94017535,
           "contentType": "application/vnd.android.package-archive",
-          "download": "https://github.com/sofianeelhor/PKForge/releases/download/v3.2.4/PKForge-v3.2.4.apk",
-          "mirrorName": "pkforge--v3.2.4--PKForge-v3.2.4.apk",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/pkforge--v3.2.4--PKForge-v3.2.4.apk",
-          "digest": "sha256:59884241bc2cb95db0e75912a18b361e3380b0caf4668d4da13612562b1babed"
+          "download": "https://github.com/sofianeelhor/PKForge/releases/download/v3.3.1/PKForge-v3.3.1.apk",
+          "mirrorName": "pkforge--v3.3.1--PKForge-v3.3.1.apk",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/pkforge--v3.3.1--PKForge-v3.3.1.apk",
+          "digest": "sha256:9f5de9870b2c0ba654e0468a745ca5de7edadc584ab3b48daeef7cee422d1914"
         },
         {
           "name": "source.zip",
           "size": null,
           "contentType": "application/zip",
-          "download": "https://github.com/sofianeelhor/PKForge/archive/refs/tags/v3.2.4.zip",
-          "mirrorName": "pkforge--v3.2.4--source.zip",
-          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/pkforge--v3.2.4--source.zip",
+          "download": "https://github.com/sofianeelhor/PKForge/archive/refs/tags/v3.3.1.zip",
+          "mirrorName": "pkforge--v3.3.1--source.zip",
+          "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/pkforge--v3.3.1--source.zip",
           "digest": null,
           "source": true
         }
@@ -9710,7 +9710,7 @@
       "title": "Papermon",
       "author": "Nexhas28",
       "summary": "HD-2D field renderer for FireRed: 3D towns, interiors, water, shadows and depth of field. Includes a small Crystal preview.",
-      "version": "1.12.6",
+      "version": "1.12.9",
       "categories": [
         "ART"
       ],
@@ -9739,10 +9739,10 @@
       ],
       "repo": "https://github.com/Nexhas28/papermon",
       "releasePage": "https://github.com/Nexhas28/papermon",
-      "download": "https://github.com/Nexhas28/papermon/releases/download/v1.12.6/papermon-1.12.6.zip",
-      "size": 677823,
-      "mirrorName": "mod--Nexhas28-papermon-1.12.6--papermon-1.12.6.zip",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Nexhas28-papermon-1.12.6--papermon-1.12.6.zip",
+      "download": "https://github.com/Nexhas28/papermon/releases/download/v1.12.9/papermon-1.12.9.zip",
+      "size": 680937,
+      "mirrorName": "mod--Nexhas28-papermon-1.12.9--papermon-1.12.9.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Nexhas28-papermon-1.12.9--papermon-1.12.9.zip",
       "kind": "mod",
       "available": true,
       "catalogSource": "gen1"
@@ -11396,7 +11396,7 @@
       "title": "RBY MMO",
       "author": "alamops",
       "summary": "Play Kanto with friends: shared overworld presence, nameplates and chat, parties of two, co-op 2-on-2 battles, ranked PVP, and trade or battle requests from anywhere.",
-      "version": "1.5.12",
+      "version": "1.5.13",
       "categories": [
         "GAMEPLAY"
       ],
@@ -11438,10 +11438,10 @@
       ],
       "repo": "https://github.com/alamops/RBYMMOMod",
       "releasePage": "https://github.com/alamops/RBYMMOMod",
-      "download": "https://github.com/alamops/RBYMMOMod/releases/download/v1.5.12/rby_mmo-1.5.12.zip",
-      "size": 3890826,
-      "mirrorName": "mod--alamops-rby_mmo-1.5.12--rby_mmo-1.5.12.zip",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--alamops-rby_mmo-1.5.12--rby_mmo-1.5.12.zip",
+      "download": "https://github.com/alamops/RBYMMOMod/releases/download/v1.5.13/rby_mmo-1.5.13.zip",
+      "size": 3966957,
+      "mirrorName": "mod--alamops-rby_mmo-1.5.13--rby_mmo-1.5.13.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--alamops-rby_mmo-1.5.13--rby_mmo-1.5.13.zip",
       "kind": "mod",
       "available": true,
       "catalogSource": "gen1"
@@ -15339,7 +15339,7 @@
       "title": "Wild Green",
       "author": "Wild",
       "summary": "The definitive way to play Red: every quality-of-life and visual upgrade in the Gen1Wild suite that still feels like Red, and all 151 catchable in one save, on one version, without trading.",
-      "version": "1.79.0",
+      "version": "1.79.1",
       "categories": [],
       "tags": [
         "cart",
@@ -15375,10 +15375,10 @@
       ],
       "repo": "https://github.com/wild1walker/Gen1WildGreen",
       "releasePage": "https://github.com/wild1walker/Gen1WildGreen",
-      "download": "https://github.com/wild1walker/Gen1WildGreen/releases/download/v1.79.0/wild_green-1.79.0.g1rcart",
+      "download": "https://github.com/wild1walker/Gen1WildGreen/releases/download/v1.79.1/wild_green-1.79.1.g1rcart",
       "size": 143983,
-      "mirrorName": "mod--Wild-wild_green-1.79.0--wild_green-1.79.0.g1rcart",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wild-wild_green-1.79.0--wild_green-1.79.0.g1rcart",
+      "mirrorName": "mod--Wild-wild_green-1.79.1--wild_green-1.79.1.g1rcart",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wild-wild_green-1.79.1--wild_green-1.79.1.g1rcart",
       "kind": "cart",
       "available": true,
       "catalogSource": "gen1"

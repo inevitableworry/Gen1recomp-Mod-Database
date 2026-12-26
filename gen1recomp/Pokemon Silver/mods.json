@@ -7935,7 +7935,7 @@
     "title": "RBY MMO",
     "author": "alamops",
     "summary": "Play Kanto with friends: shared overworld presence, nameplates and chat, parties of two, co-op 2-on-2 battles, ranked PVP, and trade or battle requests from anywhere.",
-    "version": "1.5.12",
+    "version": "1.5.13",
     "categories": [
       "GAMEPLAY"
     ],
@@ -7977,10 +7977,10 @@
     ],
     "repo": "https://github.com/alamops/RBYMMOMod",
     "releasePage": "https://github.com/alamops/RBYMMOMod",
-    "download": "https://github.com/alamops/RBYMMOMod/releases/download/v1.5.12/rby_mmo-1.5.12.zip",
-    "size": 3890826,
-    "mirrorName": "mod--alamops-rby_mmo-1.5.12--rby_mmo-1.5.12.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--alamops-rby_mmo-1.5.12--rby_mmo-1.5.12.zip",
+    "download": "https://github.com/alamops/RBYMMOMod/releases/download/v1.5.13/rby_mmo-1.5.13.zip",
+    "size": 3966957,
+    "mirrorName": "mod--alamops-rby_mmo-1.5.13--rby_mmo-1.5.13.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--alamops-rby_mmo-1.5.13--rby_mmo-1.5.13.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"
@@ -11073,7 +11073,7 @@
     "title": "Wild Green",
     "author": "Wild",
     "summary": "The definitive way to play Red: every quality-of-life and visual upgrade in the Gen1Wild suite that still feels like Red, and all 151 catchable in one save, on one version, without trading.",
-    "version": "1.79.0",
+    "version": "1.79.1",
     "categories": [],
     "tags": [
       "cart",
@@ -11109,10 +11109,10 @@
     ],
     "repo": "https://github.com/wild1walker/Gen1WildGreen",
     "releasePage": "https://github.com/wild1walker/Gen1WildGreen",
-    "download": "https://github.com/wild1walker/Gen1WildGreen/releases/download/v1.79.0/wild_green-1.79.0.g1rcart",
+    "download": "https://github.com/wild1walker/Gen1WildGreen/releases/download/v1.79.1/wild_green-1.79.1.g1rcart",
     "size": 143983,
-    "mirrorName": "mod--Wild-wild_green-1.79.0--wild_green-1.79.0.g1rcart",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wild-wild_green-1.79.0--wild_green-1.79.0.g1rcart",
+    "mirrorName": "mod--Wild-wild_green-1.79.1--wild_green-1.79.1.g1rcart",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wild-wild_green-1.79.1--wild_green-1.79.1.g1rcart",
     "kind": "cart",
     "available": true,
     "catalogSource": "gen1"

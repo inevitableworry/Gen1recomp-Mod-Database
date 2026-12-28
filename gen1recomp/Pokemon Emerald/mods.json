@@ -9972,7 +9972,7 @@
     "title": "WoobleDex",
     "author": "Wooble",
     "summary": "Data Only: All 1025 Pokémon in FireRed, LeafGreen, Ruby, Sapphire and Emerald. Catch, train, evolve and battle with every species from Turtwig to Pecharunt.",
-    "version": "1.27.2",
+    "version": "1.27.3",
     "categories": [
       "CONTENT"
     ],
@@ -10005,10 +10005,10 @@
     ],
     "repo": "https://github.com/poooooby/national_dex_gen3",
     "releasePage": "https://github.com/poooooby/national_dex_gen3",
-    "download": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.27.2/national_dex_gen3-1.27.2.zip",
-    "size": 22652779,
-    "mirrorName": "mod--Wooble-national_dex_gen3-1.27.2--national_dex_gen3-1.27.2.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-national_dex_gen3-1.27.2--national_dex_gen3-1.27.2.zip",
+    "download": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.27.3/national_dex_gen3-1.27.3.zip",
+    "size": 22653282,
+    "mirrorName": "mod--Wooble-national_dex_gen3-1.27.3--national_dex_gen3-1.27.3.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-national_dex_gen3-1.27.3--national_dex_gen3-1.27.3.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"
@@ -10018,7 +10018,7 @@
     "title": "WoobleSpritePack",
     "author": "Wooble",
     "summary": "Animated, true-color battle, Pokedex and summary pics for every National Dex species (#1-1025) and party icons for #387-1025 on FireRed, LeafGreen, Ruby, Sapphire and Emerald. Drawn from packed atlase",
-    "version": "1.13.2",
+    "version": "1.13.3",
     "categories": [
       "OTHER"
     ],
@@ -10053,10 +10053,10 @@
     ],
     "repo": "https://github.com/poooooby/g9-battle-sprites-gen3",
     "releasePage": "https://github.com/poooooby/g9-battle-sprites-gen3",
-    "download": "https://github.com/poooooby/g9-battle-sprites-gen3/releases/download/v1.13.2/g9-battle-sprites-gen3-1.13.2.zip",
-    "size": 65746853,
-    "mirrorName": "mod--Wooble-g9-battle-sprites-gen3-1.13.2--g9-battle-sprites-gen3-1.13.2.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-g9-battle-sprites-gen3-1.13.2--g9-battle-sprites-gen3-1.13.2.zip",
+    "download": "https://github.com/poooooby/g9-battle-sprites-gen3/releases/download/v1.13.3/g9-battle-sprites-gen3-1.13.3.zip",
+    "size": 65747182,
+    "mirrorName": "mod--Wooble-g9-battle-sprites-gen3-1.13.3--g9-battle-sprites-gen3-1.13.3.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-g9-battle-sprites-gen3-1.13.3--g9-battle-sprites-gen3-1.13.3.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"
@@ -10066,7 +10066,7 @@
     "title": "WoobOS",
     "author": "Wooble",
     "summary": "Every PC in a Pokémon Center, and the one in your bedroom, opens a desktop in a sleek monitor instead of a text menu.",
-    "version": "1.4.0",
+    "version": "1.5.2",
     "categories": [
       "UI"
     ],
@@ -10101,10 +10101,10 @@
     ],
     "repo": "https://github.com/poooooby/woob_os",
     "releasePage": "https://github.com/poooooby/woob_os",
-    "download": "https://github.com/poooooby/woob_os/releases/download/v1.4.0/woob_os-1.4.0.zip",
-    "size": 4948801,
-    "mirrorName": "mod--Wooble-woob_os-1.4.0--woob_os-1.4.0.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-woob_os-1.4.0--woob_os-1.4.0.zip",
+    "download": "https://github.com/poooooby/woob_os/releases/download/v1.5.2/woob_os-1.5.2.zip",
+    "size": 4953316,
+    "mirrorName": "mod--Wooble-woob_os-1.5.2--woob_os-1.5.2.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-woob_os-1.5.2--woob_os-1.5.2.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"

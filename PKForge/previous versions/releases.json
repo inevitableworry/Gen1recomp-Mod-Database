@@ -1,5 +1,19 @@
 [
   {
+    "version": "v3.3.2",
+    "name": "PKForge 3.3.2",
+    "publishedAt": "2026-12-27T21:00:53Z",
+    "releasePage": "https://github.com/sofianeelhor/PKForge/releases/tag/v3.3.2",
+    "assets": [
+      {
+        "name": "PKForge-v3.3.2.apk",
+        "size": 94156799,
+        "download": "https://github.com/sofianeelhor/PKForge/releases/download/v3.3.2/PKForge-v3.3.2.apk",
+        "digest": "sha256:fa83ca668ad4e0f4fdce022390516fe17987ab6ccbe8e11a98742b08ae9b7aa0"
+      }
+    ]
+  },
+  {
     "version": "v3.3.1",
     "name": "PKForge 3.3.1",
     "publishedAt": "2026-12-26T09:58:32Z",

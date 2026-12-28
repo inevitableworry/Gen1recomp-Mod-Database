@@ -4,27 +4,27 @@
   "repo": "sofianeelhor/PKForge",
   "folder": "PKForge",
   "games": [],
-  "version": "v3.3.1",
-  "releaseName": "PKForge 3.3.1",
-  "publishedAt": "2026-12-26T09:58:32Z",
-  "releasePage": "https://github.com/sofianeelhor/PKForge/releases/tag/v3.3.1",
+  "version": "v3.3.2",
+  "releaseName": "PKForge 3.3.2",
+  "publishedAt": "2026-12-27T21:00:53Z",
+  "releasePage": "https://github.com/sofianeelhor/PKForge/releases/tag/v3.3.2",
   "assets": [
     {
-      "name": "PKForge-v3.3.1.apk",
-      "size": 94017535,
+      "name": "PKForge-v3.3.2.apk",
+      "size": 94156799,
       "contentType": "application/vnd.android.package-archive",
-      "download": "https://github.com/sofianeelhor/PKForge/releases/download/v3.3.1/PKForge-v3.3.1.apk",
-      "mirrorName": "pkforge--v3.3.1--PKForge-v3.3.1.apk",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/pkforge--v3.3.1--PKForge-v3.3.1.apk",
-      "digest": "sha256:9f5de9870b2c0ba654e0468a745ca5de7edadc584ab3b48daeef7cee422d1914"
+      "download": "https://github.com/sofianeelhor/PKForge/releases/download/v3.3.2/PKForge-v3.3.2.apk",
+      "mirrorName": "pkforge--v3.3.2--PKForge-v3.3.2.apk",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/pkforge--v3.3.2--PKForge-v3.3.2.apk",
+      "digest": "sha256:fa83ca668ad4e0f4fdce022390516fe17987ab6ccbe8e11a98742b08ae9b7aa0"
     },
     {
       "name": "source.zip",
       "size": null,
       "contentType": "application/zip",
-      "download": "https://github.com/sofianeelhor/PKForge/archive/refs/tags/v3.3.1.zip",
-      "mirrorName": "pkforge--v3.3.1--source.zip",
-      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/pkforge--v3.3.1--source.zip",
+      "download": "https://github.com/sofianeelhor/PKForge/archive/refs/tags/v3.3.2.zip",
+      "mirrorName": "pkforge--v3.3.2--source.zip",
+      "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/pkforge--v3.3.2--source.zip",
       "digest": null,
       "source": true
     }

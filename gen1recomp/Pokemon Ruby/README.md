@@ -1,3 +1,3 @@
 # Pokemon Ruby
 
-204 indexed mods. See `mods.json` for versions, compatibility, provenance, and downloads.
+209 indexed mods. See `mods.json` for versions, compatibility, provenance, and downloads.

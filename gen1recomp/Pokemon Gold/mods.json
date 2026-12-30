@@ -8252,7 +8252,7 @@
     "title": "RBY MMO",
     "author": "alamops",
     "summary": "Play Kanto with friends: shared overworld presence, nameplates and chat, parties of two, co-op 2-on-2 battles, ranked PVP, and trade or battle requests from anywhere.",
-    "version": "1.5.14",
+    "version": "1.5.20",
     "categories": [
       "GAMEPLAY"
     ],
@@ -8294,10 +8294,10 @@
     ],
     "repo": "https://github.com/alamops/RBYMMOMod",
     "releasePage": "https://github.com/alamops/RBYMMOMod",
-    "download": "https://github.com/alamops/RBYMMOMod/releases/download/v1.5.14/rby_mmo-1.5.14.zip",
-    "size": 4003453,
-    "mirrorName": "mod--alamops-rby_mmo-1.5.14--rby_mmo-1.5.14.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--alamops-rby_mmo-1.5.14--rby_mmo-1.5.14.zip",
+    "download": "https://github.com/alamops/RBYMMOMod/releases/download/v1.5.20/rby_mmo-1.5.20.zip",
+    "size": 4043392,
+    "mirrorName": "mod--alamops-rby_mmo-1.5.20--rby_mmo-1.5.20.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--alamops-rby_mmo-1.5.20--rby_mmo-1.5.20.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"
@@ -11030,7 +11030,7 @@
     "title": "Vivid Worlds",
     "author": "Wooble",
     "summary": "Visible, reactive wild Pokémon that live like their kind, plus a partner that follows, forages and battles. For Ruby, Sapphire, Emerald, FireRed and LeafGreen (formerly Wilds of Hoenn).",
-    "version": "2.4.5",
+    "version": "2.4.6",
     "categories": [
       "GAMEPLAY",
       "CONTENT",
@@ -11072,10 +11072,10 @@
     ],
     "repo": "https://github.com/poooooby/wilds-of-hoenn",
     "releasePage": "https://github.com/poooooby/wilds-of-hoenn",
-    "download": "https://github.com/poooooby/wilds-of-hoenn/releases/download/v2.4.5/vivid-worlds-v2.4.5.zip",
-    "size": 29026693,
-    "mirrorName": "mod--Wooble-wilds_of_hoenn-2.4.5--vivid-worlds-v2.4.5.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-wilds_of_hoenn-2.4.5--vivid-worlds-v2.4.5.zip",
+    "download": "https://github.com/poooooby/wilds-of-hoenn/releases/download/v2.4.6/vivid-worlds-v2.4.6.zip",
+    "size": 29046802,
+    "mirrorName": "mod--Wooble-wilds_of_hoenn-2.4.6--vivid-worlds-v2.4.6.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-wilds_of_hoenn-2.4.6--vivid-worlds-v2.4.6.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"
@@ -11640,7 +11640,7 @@
     "title": "WoobleDex",
     "author": "Wooble",
     "summary": "Data Only: All 1025 Pokémon in FireRed, LeafGreen, Ruby, Sapphire and Emerald. Catch, train, evolve and battle with every species from Turtwig to Pecharunt.",
-    "version": "1.27.3",
+    "version": "1.27.6",
     "categories": [
       "CONTENT"
     ],
@@ -11673,10 +11673,10 @@
     ],
     "repo": "https://github.com/poooooby/national_dex_gen3",
     "releasePage": "https://github.com/poooooby/national_dex_gen3",
-    "download": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.27.3/national_dex_gen3-1.27.3.zip",
-    "size": 22653282,
-    "mirrorName": "mod--Wooble-national_dex_gen3-1.27.3--national_dex_gen3-1.27.3.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-national_dex_gen3-1.27.3--national_dex_gen3-1.27.3.zip",
+    "download": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.27.6/national_dex_gen3-1.27.6.zip",
+    "size": 22655159,
+    "mirrorName": "mod--Wooble-national_dex_gen3-1.27.6--national_dex_gen3-1.27.6.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-national_dex_gen3-1.27.6--national_dex_gen3-1.27.6.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"
@@ -11734,7 +11734,7 @@
     "title": "WoobOS",
     "author": "Wooble",
     "summary": "Every PC in a Pokémon Center, and the one in your bedroom, opens a desktop in a sleek monitor instead of a text menu.",
-    "version": "1.5.5",
+    "version": "1.5.6",
     "categories": [
       "UI"
     ],
@@ -11769,10 +11769,10 @@
     ],
     "repo": "https://github.com/poooooby/woob_os",
     "releasePage": "https://github.com/poooooby/woob_os",
-    "download": "https://github.com/poooooby/woob_os/releases/download/v1.5.5/woob_os-1.5.5.zip",
-    "size": 4954926,
-    "mirrorName": "mod--Wooble-woob_os-1.5.5--woob_os-1.5.5.zip",
-    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-woob_os-1.5.5--woob_os-1.5.5.zip",
+    "download": "https://github.com/poooooby/woob_os/releases/download/v1.5.6/woob_os-1.5.6.zip",
+    "size": 4957298,
+    "mirrorName": "mod--Wooble-woob_os-1.5.6--woob_os-1.5.6.zip",
+    "mirror": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/archive-current/mod--Wooble-woob_os-1.5.6--woob_os-1.5.6.zip",
     "kind": "mod",
     "available": true,
     "catalogSource": "gen1"
